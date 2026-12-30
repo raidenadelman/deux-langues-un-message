@@ -24,6 +24,16 @@ The House publishes each sitting's official record, Hansard, in English and in F
 The dataset covers 1,171 sittings, from December 2015 to November 2026. The deciding test uses the **44th Parliament**: 133,917 paragraphs, 32,594 of them spoken in French, by 109 MPs.
 An MP counts as bilingual if they said at least 1,000 words in each language in that Parliament. Paragraphs under 20 words are left out, because many are only courtesies.
 
+The next two charts are background, not results. They cover all MPs from December 2015 to November 2026, not only the 109 in the test.
+
+![French share of each party's words by year, 2015 to 2026](outputs/french_share_by_party_year.png)
+
+Bloc Québécois MPs speak almost only French, so none of them meet the 1,000-word rule in both languages.
+
+![French share of MPs' words by type of business](outputs/french_share_by_order_of_business.png)
+
+French is most common in oral questions: 34% of words, against 25% overall. The model below allows for this by accounting for the type of business.
+
 ## Method
 - **Each MP is compared with themselves.** The model also compares paragraphs under the same subject heading, and allows for the type of business and the previous speaker's language.
 - **Word lists** decide whether a paragraph mentions Quebec, Canadians or provinces, or attacks a rival. Everyone is measured on the English text, so one list judges both languages.
