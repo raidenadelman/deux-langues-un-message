@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up test fixture, not real Hansard. Mimics the structure of the official files. -->
+<Hansard xml:lang="EN">
+  <ExtractedInformation>
+    <ExtractedItem Name="MetaDateNumYear">2023</ExtractedItem>
+    <ExtractedItem Name="MetaDateNumMonth">05</ExtractedItem>
+    <ExtractedItem Name="MetaDateNumDay">12</ExtractedItem>
+  </ExtractedInformation>
+  <HansardBody>
+    <Intro><ParaText id="1">The House met at 10 a.m.</ParaText></Intro>
+    <OrderOfBusiness id="100" Rubric="Other">
+      <OrderOfBusinessTitle>Government Orders</OrderOfBusinessTitle>
+      <SubjectOfBusiness id="200">
+        <Timestamp Hr="10" Mn="00">(1000)</Timestamp>
+        <FloorLanguage language="FR">[Translation]</FloorLanguage>
+        <SubjectOfBusinessTitle>Test Bill</SubjectOfBusinessTitle>
+        <SubjectOfBusinessContent>
+          <Intervention Type="Debate" id="300">
+            <PersonSpeaking><Affiliation DbId="9001" Type="4">Hon. Ann Minister (Minister of Tests, Lib.)</Affiliation></PersonSpeaking>
+            <Content>
+              <ParaText id="10">First paragraph, spoken in French.</ParaText>
+              <ParaText id="11">Second paragraph, still French.</ParaText>
+              <FloorLanguage language="EN.">[English]</FloorLanguage>
+              <ParaText id="12">Third paragraph, switched to English.</ParaText>
+              <ParaText id="13"><B>Some hon. members:</B> Oh, oh!</ParaText>
+              <ParaText id="14"><B>Hon. Ann Minister:</B> As I was saying, English again.</ParaText>
+              <ParaText id="15"><Quote><QuotePara>A quoted passage only.</QuotePara></Quote></ParaText>
+            </Content>
+          </Intervention>
+          <Intervention Type="Debate" id="301">
+            <PersonSpeaking><Affiliation DbId="9002" Type="2">Mr. Bob Member (Testville, CPC)</Affiliation></PersonSpeaking>
+            <Content>
+              <ParaText id="20">No marker here, so the language carries over: English.</ParaText>
+              <ParaText id="21"><B>The Speaker:</B> Order, please.</ParaText>
+              <ParaText id="21">Same id as the previous paragraph (ids are not unique).</ParaText>
+            </Content>
+          </Intervention>
+          <FloorLanguage language="FR">[Translation]</FloorLanguage>
+          <Intervention Type="Debate" id="302">
+            <PersonSpeaking><Affiliation DbId="9003" Type="2">Mrs. Claire Député (Ville-Test, BQ)</Affiliation></PersonSpeaking>
+            <Content>
+              <ParaText id="30">A French speech with a <Quote><QuotePara>short quote</QuotePara></Quote> inside.</ParaText>
+            </Content>
+          </Intervention>
+          <Division id="400"><DivisionNumber>1</DivisionNumber></Division>
+        </SubjectOfBusinessContent>
+      </SubjectOfBusiness>
+    </OrderOfBusiness>
+  </HansardBody>
+</Hansard>

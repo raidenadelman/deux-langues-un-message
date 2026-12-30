@@ -1,0 +1,13 @@
+hypothesis,measure,version,effect,se,low,high,mps,n,margin,p,p_holm,raw_rate_english,raw_rate_french,rule_outcome
+H1,quebec,main,8.5698,0.80664,6.9709,10.169,109,133917,1,1.7692e-18,7.0767e-18,0.8241,13.272,supported
+H1,quebec,french_file,8.3468,0.80577,6.7497,9.944,109,133917,1,,,,,
+H1,quebec,same_speech,3.601,0.74193,2.1302,5.0718,108,21914,1,,,,,
+H2,canadians,main,-6.1547,1.0864,-8.3082,-4.0013,109,133917,2,1.23e-07,3.69e-07,21.005,17.859,supported
+H2,canadians,french_file,-7.9523,1.0449,-10.023,-5.8812,109,133917,2,,,,,
+H2,canadians,same_speech,-4.1098,0.91293,-5.9196,-2.3,108,21914,2,,,,,
+H3,provinces,main,1.0402,0.33179,0.38251,1.6978,109,133917,1,0.0022135,0.0044269,4.4916,6.3601,inconclusive
+H3,provinces,french_file,0.95903,0.30896,0.34663,1.5714,109,133917,1,,,,,
+H3,provinces,same_speech,-0.76823,0.42277,-1.6063,0.069868,108,21914,1,,,,,
+H4,attack,main,-6.1072,0.86272,-7.8173,-4.3971,109,133917,2,1,1,28.6,21.538,wrong
+H4,attack,french_file,-7.4964,0.79615,-9.0745,-5.9183,109,133917,2,,,,,
+H4,attack,same_speech,-3.1028,0.60667,-4.3055,-1.9002,108,21914,2,,,,,

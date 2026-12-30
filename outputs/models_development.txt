@@ -1,0 +1,23 @@
+DEVELOPMENT SAMPLE ONLY (42nd-43rd). These results decide nothing.
+Usable MP paragraphs: 624,415; kept 231,737; left out 392,678 (MP not bilingual in that Parliament, or under 20 words)
+231,737 paragraphs, 73,499 in French, 144 MPs, 3,088 headings; previous speaker: {'EN': 174686, 'FR': 55394, 'none': 1657}
+
+hypothesis   measure     version  effect     se     low    high  mps      n  margin      p  p_holm  raw_rate_english  raw_rate_french               rule_outcome
+        H1    quebec        main  3.2769 0.3161  2.6521  3.9017  144 231737     1.0 0.0000     0.0            0.9928           6.4627                  supported
+        H1    quebec french_file  3.2223 0.3159  2.5977  3.8468  144 231737     1.0    NaN     NaN               NaN              NaN                           
+        H1    quebec same_speech  1.5551 0.2373  1.0859  2.0242  144  52782     1.0    NaN     NaN               NaN              NaN                           
+        H2 canadians        main -3.0811 0.5666 -4.2010 -1.9612  144 231737     2.0 0.0000     0.0           19.1142          16.2097                  supported
+        H2 canadians french_file -4.6768 0.6475 -5.9567 -3.3969  144 231737     2.0    NaN     NaN               NaN              NaN                           
+        H2 canadians same_speech -3.2849 0.5481 -4.3683 -2.2015  144  52782     2.0    NaN     NaN               NaN              NaN                           
+        H3 provinces        main -0.0286 0.1753 -0.3751  0.3179  144 231737     1.0 0.8706     1.0            4.5040           4.5810 wrong: too small to matter
+        H3 provinces french_file -0.1162 0.1727 -0.4577  0.2253  144 231737     1.0    NaN     NaN               NaN              NaN                           
+        H3 provinces same_speech -0.3911 0.2477 -0.8808  0.0986  144  52782     1.0    NaN     NaN               NaN              NaN                           
+        H4    attack        main -3.8463 0.4811 -4.7973 -2.8953  144 231737     2.0 1.0000     1.0           23.3117          22.1051                      wrong
+        H4    attack french_file -4.7086 0.4388 -5.5759 -3.8412  144 231737     2.0    NaN     NaN               NaN              NaN                           
+        H4    attack same_speech -2.6489 0.4347 -3.5081 -1.7897  144  52782     2.0    NaN     NaN               NaN              NaN                           
+
+Second solver, main model:
+  H1 quebec: 3.2769
+  H2 canadians: -3.0811
+  H3 provinces: -0.0286
+  H4 attack: -3.8463

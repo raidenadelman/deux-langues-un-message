@@ -1,0 +1,1391 @@
+parliament,speaker_id,words_en,words_fr,speaker_name,party,province,riding,words_total,french_share,balance,bilingual
+42,88453,10831,12974,Anju Dhillon,Liberal,Quebec,Dorval—Lachine—LaSalle,23805,0.545011552194917,0.9099768956101659,True
+42,88504,46286,55652,David de Burgh Graham,Liberal,Quebec,Laurentides—Labelle,101938,0.5459396888304656,0.9081206223390688,True
+42,88360,9303,7587,Pat Finnigan,Liberal,New Brunswick,Miramichi—Grand Lake,16890,0.4492007104795737,0.8984014209591474,True
+42,10524,38124,30518,Marc Garneau,Liberal,Quebec,Notre-Dame-de-Grâce—Westmount,68642,0.4445966026630926,0.8891932053261852,True
+42,89408,21033,27192,Jean-Yves Duclos,Liberal,Quebec,Québec,48225,0.5638569206842924,0.8722861586314152,True
+42,71482,26015,20111,Romeo Saganash,NDP,Quebec,Abitibi—Baie-James—Nunavik—Eeyou,46126,0.43600138750379397,0.8720027750075879,True
+42,88364,40166,30720,Ginette Petitpas Taylor,Liberal,New Brunswick,Moncton—Riverview—Dieppe,70886,0.4333718928984567,0.8667437857969134,True
+42,88756,21962,29204,Francis Drouin,Liberal,Ontario,Glengarry—Prescott—Russell,51166,0.5707696517218466,0.8584606965563069,True
+42,88567,1350,964,Rachel Bendayan,Liberal,Quebec,Outremont,2314,0.41659464131374246,0.8331892826274849,False
+42,96350,3821,5372,Emmanuella Lambropoulos,Liberal,Quebec,Saint-Laurent,9193,0.5843576634395736,0.8312846731208527,True
+42,88633,42373,61380,François-Philippe Champagne,Liberal,Quebec,Saint-Maurice—Champlain,103753,0.5915973514018872,0.8168052971962256,True
+42,88468,29054,42216,Steven MacKinnon,Liberal,Quebec,Gatineau,71270,0.592338992563491,0.815322014873018,True
+42,88874,13325,9079,Marc Serré,Liberal,Ontario,Nickel Belt,22404,0.40524013569005535,0.8104802713801107,True
+42,88660,28556,18948,Marc Miller,Liberal,Quebec,Ville-Marie—Le Sud-Ouest—Île-des-Soeurs,47504,0.39887167396429773,0.7977433479285955,True
+42,58621,10734,16619,Alexandra Mendès,Liberal,Quebec,Brossard—Saint-Lambert,27353,0.6075750374730376,0.7848499250539247,True
+42,26684,51296,31668,Thomas Mulcair,NDP,Quebec,Outremont,82964,0.3817077286533918,0.7634154573067836,True
+42,88501,85054,52289,David Lametti,Liberal,Quebec,LaSalle—Émard—Verdun,137343,0.38071834749495786,0.7614366949899157,True
+42,1760,862,527,Geoff Regan,Liberal,Nova Scotia,Halifax West,1389,0.37940964722822174,0.7588192944564435,False
+42,58733,204771,117288,Justin Trudeau,Liberal,Quebec,Papineau,322059,0.36418171825659273,0.7283634365131855,True
+42,88649,30814,17504,Peter Schiefke,Liberal,Quebec,Vaudreuil—Soulanges,48318,0.36226665010968995,0.7245333002193799,True
+42,460,20269,11164,Stéphane Dion,Liberal,Quebec,Saint-Laurent,31433,0.35516813539910286,0.7103362707982057,True
+42,88442,10556,19599,Brenda Shanahan,Liberal,Quebec,Châteauguay—Lacolle,30155,0.6499419665063837,0.7001160669872326,True
+42,88384,11005,20991,Mélanie Joly,Liberal,Quebec,Ahuntsic-Cartierville,31996,0.656050756344543,0.687898487310914,True
+42,873,1206,632,Mauril Bélanger,Liberal,Ontario,Ottawa—Vanier,1838,0.3438520130576714,0.6877040261153428,False
+42,89527,24526,12717,William Amos,Liberal,Quebec,Pontiac,37243,0.3414601401605671,0.6829202803211342,True
+42,88532,63364,128320,Joël Lightbound,Liberal,Quebec,Louis-Hébert,191684,0.6694351119550928,0.6611297760898145,True
+42,96356,5346,11118,Mona Fortier,Liberal,Ontario,Ottawa—Vanier,16464,0.6752915451895044,0.6494169096209912,True
+42,88973,31089,14740,Paul Lefebvre,Liberal,Ontario,Sudbury,45829,0.32163040869318554,0.6432608173863711,True
+42,88521,24125,11204,Sherry Romanado,Liberal,Quebec,Longueuil—Charles-LeMoyne,35329,0.3171332333210677,0.6342664666421354,True
+42,71588,11645,5155,Jagmeet Singh,NDP,British Columbia,Burnaby South,16800,0.3068452380952381,0.6136904761904762,True
+42,88478,19948,45101,Greg Fergus,Liberal,Quebec,Hull—Aylmer,65049,0.6933388676228689,0.6133222647542622,True
+42,88627,6009,13656,Nicola Di Iorio,Liberal,Quebec,Saint-Léonard—Saint-Michel,19665,0.6944317315026697,0.6111365369946606,True
+42,84665,45219,17813,Chrystia Freeland,Liberal,Ontario,University—Rosedale,63032,0.2826024876253332,0.5652049752506664,True
+42,71368,64997,165999,Matthew Dubé,NDP,Quebec,Beloeil—Chambly,230996,0.7186228332958147,0.5627543334083707,True
+42,1813,40562,15089,Dominic LeBlanc,Liberal,New Brunswick,Beauséjour,55651,0.2711361880289662,0.5422723760579324,True
+42,88515,3720,10006,Fayçal El-Khoury,Liberal,Quebec,Laval—Les Îles,13726,0.7289814949730439,0.5420370100539122,True
+42,88333,55475,17949,Darrell Samson,Liberal,Nova Scotia,Sackville—Preston—Chezzetcook,73424,0.24445685334495532,0.48891370668991063,True
+42,88992,135307,42159,Bill Morneau,Liberal,Ontario,Toronto Centre,177466,0.2375609975995402,0.4751219951990804,True
+42,89147,69024,21331,Randy Boissonnault,Liberal,Alberta,Edmonton Centre,90355,0.23607990703336837,0.4721598140667367,True
+42,25453,37825,11269,Francis Scarpaleggia,Liberal,Quebec,Lac-Saint-Louis,49094,0.22953925123232982,0.45907850246465964,True
+42,88578,21213,6289,Frank Baylis,Liberal,Quebec,Pierrefonds—Dollard,27502,0.22867427823431022,0.4573485564686204,True
+42,71337,4707,16771,Angelo Iacono,Liberal,Quebec,Alfred-Pellan,21478,0.7808455163423037,0.4383089673153926,True
+42,88355,66974,18688,Matt DeCourcey,Liberal,New Brunswick,Fredericton,85662,0.21815974411057412,0.4363194882211483,True
+42,25451,6839,24584,Pablo Rodriguez,Liberal,Quebec,Honoré-Mercier,31423,0.7823568723546447,0.43528625529071063,True
+42,88894,27302,7347,Andrew Leslie,Liberal,Ontario,Orléans,34649,0.21204075153684088,0.42408150307368175,True
+42,71357,11399,43080,Ruth Ellen Brosseau,NDP,Quebec,Berthier—Maskinongé,54479,0.7907634134253566,0.4184731731492868,True
+42,23915,34392,135868,Guy Caron,NDP,Quebec,Rimouski-Neigette—Témiscouata—Les Basques,170260,0.7980030541524726,0.40399389169505473,True
+42,89272,21406,5271,Carla Qualtrough,Liberal,British Columbia,Delta,26677,0.19758593545001313,0.39517187090002626,True
+42,88892,91371,21427,Catherine McKenna,Liberal,Ontario,Ottawa Centre,112798,0.18995904182698276,0.3799180836539655,True
+42,71270,56181,12925,Sean Casey,Liberal,Prince Edward Island,Charlottetown,69106,0.18703151680027782,0.3740630336005557,True
+42,89000,142163,32147,Bardish Chagger,Liberal,Ontario,Waterloo,174310,0.18442430153175376,0.36884860306350753,True
+42,88715,44294,9545,Karina Gould,Liberal,Ontario,Burlington,53839,0.1772878396701276,0.35457567934025525,True
+42,25454,94894,20012,Andrew Scheer,Conservative,Saskatchewan,Regina—Qu'Appelle,114906,0.1741597479679042,0.34831949593580847,True
+42,89045,41395,8462,Dan Vandal,Liberal,Manitoba,Saint Boniface—Saint Vital,49857,0.16972541468600197,0.339450829372004,True
+42,88852,26996,5444,Sven Spengemann,Liberal,Ontario,Mississauga—Lakeshore,32440,0.16781750924784217,0.33563501849568433,True
+42,71434,11457,56856,Hélène Laverdière,NDP,Quebec,Laurier—Sainte-Marie,68313,0.8322866804268587,0.33542663914628257,True
+42,71529,6549,33217,Michel Picard,Liberal,Quebec,Montarville,39766,0.8353115727002968,0.32937685459940647,True
+42,71738,27022,5260,Anita Vandenbeld,Liberal,Ontario,Ottawa West—Nepean,32282,0.16293909918840221,0.32587819837680443,True
+42,31289,12717,2388,Carol Hughes,NDP,Ontario,Algoma—Manitoulin—Kapuskasing,15105,0.15809334657398214,0.3161866931479642,True
+42,88449,3075,16539,Marie-Claude Bibeau,Liberal,Quebec,Compton—Stanstead,19614,0.8432242275925359,0.3135515448149282,True
+42,25452,2227,400,Anthony Rota,Liberal,Ontario,Nipissing—Timiskaming,2627,0.15226494099733537,0.3045298819946707,False
+42,35950,60438,10425,Joyce Murray,Liberal,British Columbia,Vancouver Quadra,70863,0.14711485542525718,0.2942297108505143,True
+42,16399,109796,18530,Peter Julian,NDP,British Columbia,New Westminster—Burnaby,128326,0.14439786169599303,0.288795723391986,True
+42,88910,149158,24335,Arif Virani,Liberal,Ontario,Parkdale—High Park,173493,0.1402650251018773,0.28053005020375466,True
+42,35724,1661,265,Bruce Stanton,Conservative,Ontario,Simcoe North,1926,0.1375908618899273,0.2751817237798546,False
+42,25447,58987,9009,Rona Ambrose,Conservative,Alberta,Sturgeon River—Parkland,67996,0.13249308782869582,0.2649861756573917,True
+42,1825,7539,1141,Joe Peschisolido,Liberal,British Columbia,Steveston—Richmond East,8680,0.1314516129032258,0.26290322580645165,True
+42,58806,2821,18661,Eva Nassif,Liberal,Quebec,Vimy,21482,0.8686807559817522,0.2626384880364956,True
+42,88558,71270,10516,Anthony Housefather,Liberal,Quebec,Mount Royal,81786,0.12857946347785684,0.25715892695571374,True
+42,1302,16939,2493,Jason Kenney,Conservative,Alberta,Calgary Midnapore,19432,0.1282935364347468,0.25658707286949367,True
+42,35309,2470,17847,Maxime Bernier,People's Party,Quebec,Beauce,20317,0.8784269331102033,0.2431461337795935,True
+42,992,32945,4419,Carolyn Bennett,Liberal,Ontario,Toronto—St. Paul's,37364,0.11826892195696392,0.23653784391392785,True
+42,1817,19475,2563,John McCallum,Liberal,Ontario,Markham—Thornhill,22038,0.11629911970233234,0.23259823940466462,True
+42,88535,35237,273556,Gérard Deltell,Conservative,Quebec,Louis-Saint-Laurent,308793,0.8858879573047317,0.22822408539053662,True
+42,74,43416,5575,Scott Brison,Liberal,Nova Scotia,Kings—Hants,48991,0.11379641158580148,0.2275928231716029,True
+42,35389,8319,66045,Steven Blaney,Conservative,Quebec,Bellechasse—Les Etchemins—Lévis,74364,0.8881313538809101,0.22373729223817973,True
+42,88394,3291,26362,Stéphane Lauzon,Liberal,Quebec,Argenteuil—La Petite-Nation,29653,0.8890162884025226,0.22196742319495488,True
+42,88738,83002,10008,Marco Mendicino,Liberal,Ontario,Eglinton—Lawrence,93010,0.10760133318997957,0.2152026663799591,True
+42,88671,45911,5418,Leona Alleslev,Conservative,Ontario,Aurora—Oak Ridges—Richmond Hill,51329,0.10555436497886185,0.21110872995772367,True
+42,1796,65205,7685,Larry Bagnell,Liberal,Yukon,Yukon,72890,0.10543284401152421,0.2108656880230484,True
+42,88994,58870,6666,Julie Dabrusin,Liberal,Ontario,Toronto—Danforth,65536,0.101715087890625,0.20343017578125,True
+42,88835,52227,5817,Jane Philpott,Independent,Ontario,Markham—Stouffville,58044,0.10021707670043416,0.20043415340086834,True
+42,71602,88583,9846,Karen McCrimmon,Liberal,Ontario,Kanata—Carleton,98429,0.10003149478304159,0.20006298956608315,True
+42,88807,24121,2626,Raj Saini,Liberal,Ontario,Kitchener Centre,26747,0.09817923505439863,0.19635847010879726,True
+42,38633,2657,24760,Denis Lebel,Conservative,Quebec,Lac-Saint-Jean,27417,0.9030893241419558,0.1938213517160885,True
+42,36037,48329,4386,Niki Ashton,NDP,Manitoba,Churchill—Keewatinook Aski,52715,0.08320212463245756,0.16640424926491515,True
+42,89466,86307,7313,Robert-Falcon Ouellette,Liberal,Manitoba,Winnipeg Centre,93620,0.07811365092928861,0.15622730185857725,True
+42,88404,10536,125401,Alupa Clarke,Conservative,Quebec,Beauport—Limoilou,135937,0.9224935080220985,0.15501298395580299,True
+42,88296,66341,5532,Nick Whalen,Liberal,Newfoundland and Labrador,St. John's East,71873,0.07696909827056057,0.15393819654112118,True
+42,88999,95587,7525,Francesco Sorbara,Liberal,Ontario,Vaughan—Woodbridge,103112,0.07297889673364885,0.14595779346729776,True
+42,88299,23891,1858,Seamus O'Regan,Liberal,Newfoundland and Labrador,St. John's South—Mount Pearl,25749,0.07215814206376947,0.14431628412753894,True
+42,89300,65520,5018,Jonathan Wilkinson,Liberal,British Columbia,North Vancouver,70538,0.07113896056026539,0.14227792112053073,True
+42,89383,979,12817,René Arseneault,Liberal,New Brunswick,Madawaska—Restigouche,13796,0.9290374021455494,0.14192519570890116,False
+42,58877,7404,550,Kirsty Duncan,Liberal,Ontario,Etobicoke North,7954,0.06914759869248177,0.13829519738496354,False
+42,25471,56735,4002,Navdeep Bains,Liberal,Ontario,Mississauga—Malton,60737,0.06589064326522548,0.13178128653045096,True
+42,88357,30810,2128,Alaina Lockhart,Liberal,New Brunswick,Fundy Royal,32938,0.06460622988645334,0.12921245977290674,True
+42,88346,30166,1976,Colin Fraser,Liberal,Nova Scotia,West Nova,32142,0.06147719494742082,0.12295438989484164,True
+42,88350,4230,66407,Serge Cormier,Liberal,New Brunswick,Acadie—Bathurst,70637,0.9401163696079958,0.11976726078400834,True
+42,59293,20192,1284,Ron McKinnon,Liberal,British Columbia,Coquitlam—Port Coquitlam,21476,0.059787669957161484,0.11957533991432301,True
+42,96367,44755,2770,Stephanie Kusie,Conservative,Alberta,Calgary Midnapore,47525,0.05828511309836928,0.11657022619673851,True
+42,15975,35962,2130,Tony Clement,Independent,Ontario,Parry Sound—Muskoka,38092,0.05591725296650215,0.11183450593300426,True
+42,88938,185455,10520,Marilyn Gladu,Conservative,Ontario,Sarnia—Lambton,195975,0.05368031636688353,0.10736063273376706,True
+42,89136,248314,13717,Tom Kmiec,Conservative,Alberta,Calgary Shepard,262031,0.05234876789387515,0.10469753578775032,True
+42,88292,13587,750,Gudie Hutchings,Liberal,Newfoundland and Labrador,Long Range Mountains,14337,0.052312199204854574,0.10462439840970916,False
+42,88601,3898,72702,Linda Lapointe,Liberal,Quebec,Rivière-des-Mille-Îles,76600,0.94911227154047,0.10177545691906009,True
+42,88953,15514,805,Shaun Chen,Liberal,Ontario,Scarborough North,16319,0.049329003002634965,0.09865800600526997,False
+42,88917,87351,4522,John Nater,Conservative,Ontario,Perth—Wellington,91873,0.049220119077422096,0.09844023815484415,True
+42,58858,31463,1595,Robert Oliphant,Liberal,Ontario,Don Valley West,33058,0.04824853288160203,0.09649706576320405,True
+42,88397,2266,45535,Rémi Massé,Liberal,Quebec,Avignon—La Mitis—Matane—Matapédia,47801,0.9525951339930127,0.09480973201397469,True
+42,96352,9120,419,Mary Ng,Liberal,Ontario,Markham—Thornhill,9539,0.04392493972114477,0.0878498794422895,False
+42,198,633,13957,Denis Paradis,Liberal,Quebec,Brome—Missisquoi,14590,0.9566141192597669,0.08677176148046617,False
+42,58775,7571,168806,Alexandre Boulerice,NDP,Quebec,Rosemont—La Petite-Patrie,176377,0.9570749020563906,0.08585019588721887,True
+42,88799,29916,1309,Deborah Schulte,Liberal,Ontario,King—Vaughan,31225,0.041921537229783826,0.08384307445956762,True
+42,88370,24250,957,T.J. Harvey,Liberal,New Brunswick,Tobique—Mactaquac,25207,0.03796564446383941,0.07593128892767886,False
+42,71786,28369,1039,K. Kellie Leitch,Conservative,Ontario,Simcoe—Grey,29408,0.03533052230685528,0.07066104461371059,True
+42,25449,35561,1301,Yasmin Ratansi,Liberal,Ontario,Don Valley East,36862,0.03529379849167164,0.07058759698334327,True
+42,98747,2882,101,Jean Yip,Liberal,Ontario,Scarborough—Agincourt,2983,0.033858531679517266,0.06771706335903449,False
+42,89449,62115,2033,Gary Anandasangaree,Liberal,Ontario,Scarborough—Rouge Park,64148,0.03169233647190871,0.06338467294381744,True
+42,89020,41939,1357,Ahmed Hussen,Liberal,Ontario,York South—Weston,43296,0.03134238728750924,0.06268477457501853,True
+42,2897,299085,9624,Elizabeth May,Green,British Columbia,Saanich—Gulf Islands,308709,0.031174990039163096,0.06234998007832615,True
+42,89370,79802,2219,Pamela Goldsmith-Jones,Liberal,British Columbia,West Vancouver—Sunshine Coast—Sea to Sky Country,82021,0.027054047134270492,0.05410809426854102,True
+42,89304,31739,865,Dan Ruimy,Liberal,British Columbia,Pitt Meadows—Maple Ridge,32604,0.026530487056802846,0.05306097411360566,False
+42,25470,137485,3578,Charlie Angus,NDP,Ontario,Timmins—James Bay,141063,0.0253645534264832,0.05072910685296639,True
+42,89059,63506,1634,Jim Carr,Liberal,Manitoba,Winnipeg South Centre,65140,0.025084433527786307,0.05016886705557266,True
+42,25524,292281,6670,Pierre Poilievre,Conservative,Ontario,Carleton,298951,0.022311348682560017,0.044622697365120034,True
+42,25488,26490,588,Michael Chong,Conservative,Ontario,Wellington—Halton Hills,27078,0.021715045424329713,0.04343009084865945,False
+42,88325,50977,1131,Andy Fillmore,Liberal,Nova Scotia,Halifax,52108,0.021704920549627697,0.043409841099255386,True
+42,84660,296,13371,Emmanuel Dubourg,Liberal,Quebec,Bourassa,13667,0.97834199165874,0.04331601668251994,False
+42,25468,31103,685,Borys Wrzesnewskyj,Liberal,Ontario,Etobicoke Centre,31788,0.02154901220586385,0.04309802441172772,False
+42,86786,72639,1588,Celina Caesar-Chavannes,Independent,Ontario,Whitby,74227,0.02139383243294219,0.04278766486588437,True
+42,25508,66675,1455,Mark Holland,Liberal,Ontario,Ajax,68130,0.02135623073535887,0.04271246147071772,True
+42,71395,1506,71296,Marjolaine Boutin-Sweet,NDP,Quebec,Hochelaga,72802,0.9793137551166177,0.041372489766764664,True
+42,89032,226399,4556,Daniel Blaikie,NDP,Manitoba,Elmwood—Transcona,230955,0.01972678660345089,0.03945357320690179,True
+42,88827,29947,545,Peter Fragiskatos,Liberal,Ontario,London North Centre,30492,0.017873540600813326,0.03574708120162662,False
+42,88984,50172,852,Patty Hajdu,Liberal,Ontario,Thunder Bay—Superior North,51024,0.01669802445907808,0.033396048918156174,False
+42,88721,62301,989,Julie Dzerowicz,Liberal,Ontario,Davenport,63290,0.01562648127666298,0.03125296255332599,False
+42,232,1900,122850,Christine Moore,NDP,Quebec,Abitibi—Témiscamingue,124750,0.9847695390781563,0.030460921843687316,True
+42,25493,172545,2664,Nathan Cullen,NDP,British Columbia,Skeena—Bulkley Valley,175209,0.015204698388781399,0.030409396777562825,True
+42,1589,35078,496,Hedy Fry,Liberal,British Columbia,Vancouver Centre,35574,0.013942767189520436,0.027885534379040844,False
+42,89226,563957,7961,Garnett Genuis,Conservative,Alberta,Sherwood Park—Fort Saskatchewan,571918,0.013919827667602698,0.027839655335205382,True
+42,1265,96912,1306,Ralph Goodale,Liberal,Saskatchewan,Regina—Wascana,98218,0.013296951678918324,0.026593903357836624,True
+42,88460,488,37106,Diane Lebouthillier,Liberal,Quebec,Gaspésie—Les Îles-de-la-Madeleine,37594,0.9870192051923179,0.02596158961536421,False
+42,9486,20287,245,David McGuinty,Liberal,Ontario,Ottawa South,20532,0.011932593025521137,0.023865186051042264,False
+42,71454,1786,150315,Pierre Paul-Hus,Conservative,Quebec,Charlesbourg—Haute-Saint-Charles,152101,0.9882578023813124,0.02348439523737511,True
+42,1827,79735,920,Scott Reid,Conservative,Ontario,Lanark—Frontenac—Kingston,80655,0.01140660839377596,0.022813216787551882,False
+42,31796,84263,935,Erin Weir,CCF,Saskatchewan,Regina—Lewvan,85198,0.010974436019624874,0.021948872039249778,False
+42,88541,2608,239111,Luc Berthold,Conservative,Quebec,Mégantic—L'Érable,241719,0.9892106123225729,0.021578775354854196,True
+42,72029,161829,1731,Dan Albas,Conservative,British Columbia,Central Okanagan—Similkameen—Nicola,163560,0.01058327219369039,0.021166544387380748,True
+42,957,63699,669,John McKay,Liberal,Ontario,Scarborough—Guildwood,64368,0.010393363161819538,0.020786726323639093,False
+42,88623,538,54797,Jean Rioux,Liberal,Quebec,Saint-Jean,55335,0.9902774012830938,0.019445197433812345,False
+42,54434,182271,1576,Adam Vaughan,Liberal,Ontario,Spadina—Fort York,183847,0.008572345482928739,0.017144690965857468,True
+42,88308,8230,71,Robert Morrissey,Liberal,Prince Edward Island,Egmont,8301,0.008553186363088784,0.017106372726177543,False
+42,88316,142422,1212,Sean Fraser,Liberal,Nova Scotia,Central Nova,143634,0.008438113538577216,0.016876227077154415,True
+42,71718,61288,516,Kim Rudd,Liberal,Ontario,Northumberland—Peterborough South,61804,0.00834897417642871,0.016697948352857428,False
+42,89037,29531,246,MaryAnn Mihychuk,Liberal,Manitoba,Kildonan—St. Paul,29777,0.008261409812942875,0.016522819625885754,False
+42,71702,50784,411,Kyle Peterson,Liberal,Ontario,Newmarket—Aurora,51195,0.008028127746850279,0.0160562554937006,False
+42,88922,38451,299,Maryam Monsef,Liberal,Ontario,Peterborough—Kawartha,38750,0.007716129032258065,0.015432258064516091,False
+42,88617,120,15677,Yves Robillard,Liberal,Quebec,Marc-Aurèle-Fortin,15797,0.9924036209406849,0.01519275811863019,False
+42,88775,21258,158,Bob Bratina,Liberal,Ontario,Hamilton East—Stoney Creek,21416,0.007377661561449383,0.014755323122898734,False
+42,98075,32,4384,Richard Hébert,Liberal,Quebec,Lac-Saint-Jean,4416,0.9927536231884058,0.01449275362318847,False
+42,89258,46308,298,John Aldag,Liberal,British Columbia,Cloverdale—Langley City,46606,0.006394026520190534,0.012788053040381109,False
+42,31119,46198,280,Terry Duguid,Liberal,Manitoba,Winnipeg South,46478,0.006024355609105383,0.012048711218210717,False
+42,60078,180728,1080,Murray Rankin,NDP,British Columbia,Victoria,181808,0.005940332658628884,0.011880665317257733,True
+42,63908,308,53143,Bernard Généreux,Conservative,Quebec,Montmagny—L'Islet—Kamouraska—Rivière-du-Loup,53451,0.9942377130455932,0.011524573908813673,False
+42,71447,482,84631,Pierre Nantel,NDP,Quebec,Longueuil—Saint-Hubert,85113,0.9943369403028914,0.011326119394217127,False
+42,25516,9926,51,Guy Lauzon,Conservative,Ontario,Stormont—Dundas—South Glengarry,9977,0.005111757041194748,0.010223514082389529,False
+42,89236,36630,186,Terry Beech,Liberal,British Columbia,Burnaby North—Seymour,36816,0.005052151238591917,0.010104302477183857,False
+42,72773,259178,1138,Erin O'Toole,Conservative,Ontario,Durham,260316,0.004371609889518893,0.008743219779037803,True
+42,59235,72980,315,Blake Richards,Conservative,Alberta,Banff—Airdrie,73295,0.004297701071014394,0.008595402142028807,False
+42,69488,64984,276,Robert Sopuck,Conservative,Manitoba,Dauphin—Swan River—Neepawa,65260,0.004229236898559608,0.00845847379711917,False
+42,89111,27295,113,Kent Hehr,Liberal,Alberta,Calgary Centre,27408,0.00412288382953882,0.008245767659077696,False
+42,25483,14944,58,Gordon Brown,Conservative,Ontario,Leeds—Grenville—Thousand Islands and Rideau Lakes,15002,0.0038661511798426876,0.007732302359685361,False
+42,89010,32303,124,Ali Ehsassi,Liberal,Ontario,Willowdale,32427,0.003823973848953033,0.00764794769790611,False
+42,88674,156855,594,John Brassard,Conservative,Ontario,Barrie—Innisfil,157449,0.003772650191490578,0.007545300382981179,False
+42,35351,493,132055,François Choquette,NDP,Quebec,Drummond,132548,0.9962805926909497,0.0074388146181005865,False
+42,89374,19846,61,Michael McLeod,Liberal,Northwest Territories,Northwest Territories,19907,0.0030642487567187422,0.00612849751343747,False
+42,820,57639,174,Rob Nicholson,Conservative,Ontario,Niagara Falls,57813,0.003009703699859893,0.006019407399719734,False
+42,25501,32967,98,Diane Finley,Conservative,Ontario,Haldimand—Norfolk,33065,0.0029638590654770904,0.005927718130954163,False
+42,88283,22168,62,Ken McDonald,Liberal,Newfoundland and Labrador,Avalon,22230,0.0027890238416554206,0.005578047683310827,False
+42,59110,146518,405,Candice Bergen,Conservative,Manitoba,Portage—Lisgar,146923,0.002756545945835574,0.005513091891671151,False
+42,88784,36998,100,Filomena Tassi,Liberal,Ontario,Hamilton West—Ancaster—Dundas,37098,0.0026955631031322443,0.005391126206264474,False
+42,71553,480,181449,Pierre-Luc Dusseault,NDP,Quebec,Sherbrooke,181929,0.9973616080998632,0.005276783800273632,False
+42,71350,373,142419,Anne Minh-Thu Quach,NDP,Quebec,Salaberry—Suroît,142792,0.9973878088408314,0.005224382318337106,False
+42,88961,91220,227,Bill Blair,Liberal,Ontario,Scarborough Southwest,91447,0.0024823121589554607,0.004964624317910893,False
+42,89018,22916,53,Michael Levitt,Liberal,Ontario,York Centre,22969,0.0023074578780094912,0.004614915756019022,False
+42,1287,42430,96,Deepak Obhrai,Conservative,Alberta,Calgary Forest Lawn,42526,0.0022574425057611813,0.004514885011522418,False
+42,88419,41,18127,Ramez Ayoub,Liberal,Quebec,Thérèse-De Blainville,18168,0.9977432848965213,0.004513430206957381,False
+42,88761,84362,182,Lloyd Longfield,Liberal,Ontario,Guelph,84544,0.0021527252081756246,0.00430545041635122,False
+42,88365,24582,49,Karen Ludwig,Liberal,New Brunswick,New Brunswick Southwest,24631,0.00198936299784824,0.003978725995696486,False
+42,35699,98431,194,Peter Kent,Conservative,Ontario,Thornhill,98625,0.0019670468948035486,0.003934093789607074,False
+42,88802,122380,239,Mark Gerretsen,Liberal,Ontario,Kingston and the Islands,122619,0.001949126970534746,0.0038982539410694628,False
+42,71986,93336,175,Mark Strahl,Conservative,British Columbia,Chilliwack—Hope,93511,0.0018714375848830618,0.0037428751697661244,False
+42,88813,28454,52,Marwan Tabbara,Liberal,Ontario,Kitchener South—Hespeler,28506,0.001824177366168526,0.0036483547323370447,False
+42,88340,30021,52,Bernadette Jordan,Liberal,Nova Scotia,South Shore—St. Margarets,30073,0.0017291257939015064,0.0034582515878029962,False
+42,88881,45796,78,John Oliver,Liberal,Ontario,Oakville,45874,0.0017003095435322842,0.0034006190870645714,False
+42,89497,88182,149,Harjit S. Sajjan,Liberal,British Columbia,Vancouver South,88331,0.0016868370107889642,0.003373674021577955,False
+42,58519,6387,10,Judy Foote,Liberal,Newfoundland and Labrador,Bonavista—Burin—Trinity,6397,0.001563232765358762,0.0031264655307174927,False
+42,35873,142624,193,Linda Duncan,NDP,Alberta,Edmonton Strathcona,142817,0.0013513797377062956,0.0027027594754125417,False
+42,88742,119942,146,Karen Vecchio,Conservative,Ontario,Elgin—Middlesex—London,120088,0.001215775098261275,0.002431550196522525,False
+42,54325,78721,90,Lisa Raitt,Conservative,Ontario,Milton,78811,0.001141972567281217,0.002283945134562426,False
+42,89163,44807,46,Amarjeet Sohi,Liberal,Alberta,Edmonton Mill Woods,44853,0.0010255724254787863,0.002051144850957587,False
+42,88884,80423,79,Pam Damoff,Liberal,Ontario,Oakville North—Burlington,80502,0.0009813420784576781,0.001962684156915362,False
+42,88832,42352,40,Kate Young,Liberal,Ontario,London West,42392,0.0009435742592942064,0.0018871485185883996,False
+42,88679,71561,64,Alexander Nuttall,Conservative,Ontario,Barrie—Springwater—Oro-Medonte,71625,0.000893542757417103,0.0017870855148341969,False
+42,88934,54308,48,Chris Bittle,Liberal,Ontario,St. Catharines,54356,0.000883067186695121,0.001766134373390238,False
+42,88323,27172,24,Darren Fisher,Liberal,Nova Scotia,Dartmouth—Cole Harbour,27196,0.0008824827180467715,0.0017649654360935019,False
+42,71599,18576,15,Bryan May,Liberal,Ontario,Cambridge,18591,0.0008068420203324189,0.0016136840406648645,False
+42,1665,16548,13,Hunter Tootoo,Independent,Nunavut,Nunavut,16561,0.0007849767526115572,0.001569953505223154,False
+42,25465,76511,51,Peter Van Loan,Conservative,Ontario,York—Simcoe,76562,0.0006661267991954233,0.0013322535983908423,False
+42,88950,32335,21,Salma Zahid,Liberal,Ontario,Scarborough Centre,32356,0.000649029546297441,0.0012980590925948388,False
+42,71902,248564,153,Michelle Rempel,Conservative,Alberta,Calgary Nose Hill,248717,0.0006151569856503576,0.0012303139713006894,False
+42,71692,44365,27,Peter Fonseca,Liberal,Ontario,Mississauga East—Cooksville,44392,0.0006082176968823211,0.0012164353937645922,False
+42,30552,775125,466,Kevin Lamoureux,Liberal,Manitoba,Winnipeg North,775591,0.0006008321396199801,0.0012016642792399557,False
+42,88698,29381,17,Ruby Sahota,Liberal,Ontario,Brampton North,29398,0.0005782706306551466,0.0011565412613102621,False
+42,33,17581,10,Lawrence MacAulay,Liberal,Prince Edward Island,Cardigan,17591,0.000568472514353931,0.0011369450287078697,False
+42,89109,74150,37,Martin Shields,Conservative,Alberta,Bow River,74187,0.0004987396713709949,0.0009974793427419693,False
+42,88651,7,14632,Michel Boudrias,Bloc Québécois,Quebec,Terrebonne,14639,0.9995218252612883,0.0009563494774234016,False
+42,9137,145937,67,Brian Masse,NDP,Ontario,Windsor West,146004,0.0004588915372181584,0.0009177830744363513,False
+42,59325,164119,72,Don Davies,NDP,British Columbia,Vancouver Kingsway,164191,0.00043851368223593254,0.0008770273644718163,False
+42,89494,82175,36,Jody Wilson-Raybould,Independent,British Columbia,Vancouver Granville,82211,0.0004378976049433774,0.0008757952098867872,False
+42,88745,169803,73,Tracey Ramsey,NDP,Ontario,Essex,169876,0.0004297252113306176,0.0008594504226612232,False
+42,88605,12,31266,Rhéal Fortin,Bloc Québécois,Quebec,Rivière-du-Nord,31278,0.9996163437559946,0.0007673124880107629,False
+42,89535,35979,13,Omar Alghabra,Liberal,Ontario,Mississauga Centre,35992,0.0003611913758613025,0.00072238275172265,False
+42,89116,36080,13,Len Webber,Conservative,Alberta,Calgary Confederation,36093,0.0003601806444462915,0.0007203612888926347,False
+42,31098,35934,12,Sukh Dhaliwal,Liberal,British Columbia,Surrey—Newton,35946,0.00033383408446002337,0.0006676681689200548,False
+42,53569,58,175976,Brigitte Sansoucy,NDP,Quebec,Saint-Hyacinthe—Bagot,176034,0.9996705181953486,0.0006589636093028428,False
+42,88867,27471,9,Vance Badawey,Liberal,Ontario,Niagara Centre,27480,0.0003275109170305677,0.0006550218340611869,False
+42,89274,26590,8,Ken Hardie,Liberal,British Columbia,Fleetwood—Port Kells,26598,0.0003007744943228814,0.0006015489886457281,False
+42,59226,52556,14,Earl Dreeshen,Conservative,Alberta,Red Deer—Mountain View,52570,0.0002663115845539281,0.0005326231691078487,False
+42,71560,26,131314,Robert Aubin,NDP,Quebec,Trois-Rivières,131340,0.9998020405055581,0.0003959189888838033,False
+42,35320,11,83252,Sylvie Boucher,Conservative,Quebec,Beauport—Côte-de-Beaupré—Île d'Orléans—Charlevoix,83263,0.9998678884978922,0.0002642230042155802,False
+42,89249,196542,24,Todd Doherty,Conservative,British Columbia,Cariboo—Prince George,196566,0.00012209639510393455,0.00024419279020782003,False
+42,89130,90842,11,Pat Kelly,Conservative,Alberta,Calgary Rocky Ridge,90853,0.00012107470309180765,0.00024214940618361158,False
+42,88600,9,114173,Alain Rayes,Conservative,Quebec,Richmond—Arthabaska,114182,0.999921178469461,0.0001576430610779056,False
+42,89407,6,76269,Joël Godin,Conservative,Quebec,Portneuf—Jacques-Cartier,76275,0.99992133726647,0.00015732546705993222,False
+42,88687,41192,3,Nathaniel Erskine-Smith,Liberal,Ontario,Beaches—East York,41195,7.282437188979245e-05,0.00014564874377953618,False
+42,89327,132312,4,Richard Cannings,NDP,British Columbia,South Okanagan—West Kootenay,132316,3.0230659935306387e-05,6.0461319870586117e-05,False
+42,59156,96888,1,Kelly Block,Conservative,Saskatchewan,Carlton Trail—Eagle Creek,96889,1.032108908131986e-05,2.0642178162666447e-05,False
+42,1832,97232,1,Kevin Sorenson,Conservative,Alberta,Battle River—Crowfoot,97233,1.0284574167206606e-05,2.0569148334370624e-05,False
+42,89198,129627,1,Shannon Stubbs,Conservative,Alberta,Lakeland,129628,7.714382695096739e-06,1.5428765390179677e-05,False
+42,89219,130515,1,Michael Cooper,Conservative,Alberta,St. Albert—Edmonton,130516,7.661895859511477e-06,1.5323791718979685e-05,False
+42,43,34216,0,Wayne Easter,Liberal,Prince Edward Island,Malpeque,34216,0.0,0.0,False
+42,51,22937,0,Bill Casey,Liberal,Nova Scotia,Cumberland—Colchester,22937,0.0,0.0,False
+42,376,0,21333,Mario Beaulieu,Bloc Québécois,Quebec,La Pointe-de-l'Île,21333,1.0,0.0,False
+42,413,0,14496,Louis Plamondon,Bloc Québécois,Quebec,Bécancour—Nicolet—Saurel,14496,1.0,0.0,False
+42,709,28422,0,Robert Nault,Liberal,Ontario,Kenora,28422,0.0,0.0,False
+42,764,78811,0,Irene Mathyssen,NDP,Ontario,London—Fanshawe,78811,0.0,0.0,False
+42,891,13850,0,Dave MacKenzie,Conservative,Ontario,Oxford,13850,0.0,0.0,False
+42,1209,21598,0,Gerry Ritz,Conservative,Saskatchewan,Battlefords—Lloydminster,21598,0.0,0.0,False
+42,1787,44397,0,Judy A. Sgro,Liberal,Ontario,Humber River—Black Creek,44397,0.0,0.0,False
+42,1795,97584,0,David Anderson,Conservative,Saskatchewan,Cypress Hills—Grasslands,97584,0.0,0.0,False
+42,1804,61106,0,Rodger Cuzner,Liberal,Nova Scotia,Cape Breton—Canso,61106,0.0,0.0,False
+42,1806,22546,0,Mark Eyking,Liberal,Nova Scotia,Sydney—Victoria,22546,0.0,0.0,False
+42,1809,113719,0,Cheryl Gallant,Conservative,Ontario,Renfrew—Nipissing—Pembroke,113719,0.0,0.0,False
+42,7251,94803,0,Larry Maguire,Conservative,Manitoba,Brandon—Souris,94803,0.0,0.0,False
+42,13218,75574,0,Yvonne Jones,Liberal,Newfoundland and Labrador,Labrador,75574,0.0,0.0,False
+42,25446,42548,0,Dean Allison,Conservative,Ontario,Niagara West,42548,0.0,0.0,False
+42,25456,45490,0,Scott Simms,Liberal,Newfoundland and Labrador,Coast of Bays—Central—Notre Dame,45490,0.0,0.0,False
+42,25461,9486,0,David Tilson,Conservative,Ontario,Dufferin—Caledon,9486,0.0,0.0,False
+42,25462,33329,0,Brad Trost,Conservative,Saskatchewan,Saskatoon—University,33329,0.0,0.0,False
+42,25467,73250,0,Mark Warawa,Conservative,British Columbia,Langley—Aldergrove,73250,0.0,0.0,False
+42,25475,151798,0,James Bezan,Conservative,Manitoba,Selkirk—Interlake—Eastman,151798,0.0,0.0,False
+42,25486,88461,0,Colin Carrie,Conservative,Ontario,Oshawa,88461,0.0,0.0,False
+42,25489,23463,0,David Christopherson,NDP,Ontario,Hamilton Centre,23463,0.0,0.0,False
+42,25520,42159,0,Tom Lukiwski,Conservative,Saskatchewan,Moose Jaw—Lake Centre—Lanigan,42159,0.0,0.0,False
+42,25522,47975,0,Larry Miller,Conservative,Ontario,Bruce—Grey—Owen Sound,47975,0.0,0.0,False
+42,30812,32984,0,Alice Wong,Conservative,British Columbia,Richmond Centre,32984,0.0,0.0,False
+42,31664,22440,0,Bev Shipley,Conservative,Ontario,Lambton—Kent—Middlesex,22440,0.0,0.0,False
+42,31701,51500,0,Kennedy Stewart,NDP,British Columbia,Burnaby South,51500,0.0,0.0,False
+42,31715,48899,0,David Sweet,Conservative,Ontario,Flamborough—Glanbrook,48899,0.0,0.0,False
+42,31765,25106,0,Dave Van Kesteren,Conservative,Ontario,Chatham-Kent—Leamington,25106,0.0,0.0,False
+42,35397,0,64745,Jacques Gourde,Conservative,Quebec,Lévis—Lotbinière,64745,1.0,0.0,False
+42,35539,53852,0,Phil McColeman,Conservative,Ontario,Brantford—Brant,53852,0.0,0.0,False
+42,35600,25988,0,Ben Lobb,Conservative,Ontario,Huron—Bruce,25988,0.0,0.0,False
+42,35607,124322,0,Harold Albrecht,Conservative,Ontario,Kitchener—Conestoga,124322,0.0,0.0,False
+42,35857,31660,0,Mike Lake,Conservative,Alberta,Edmonton—Wetaskiwin,31660,0.0,0.0,False
+42,35886,16963,0,Chris Warkentin,Conservative,Alberta,Grande Prairie—Mackenzie,16963,0.0,0.0,False
+42,35897,102147,0,Blaine Calkins,Conservative,Alberta,Red Deer—Lacombe,102147,0.0,0.0,False
+42,35904,104676,0,Ed Fast,Conservative,British Columbia,Abbotsford,104676,0.0,0.0,False
+42,48292,96551,0,Jim Eglinski,Conservative,Alberta,Yellowhead,96551,0.0,0.0,False
+42,58707,0,12561,Pierre Breton,Liberal,Quebec,Shefford,12561,1.0,0.0,False
+42,58878,49464,0,Bob Saroya,Conservative,Ontario,Markham—Unionville,49464,0.0,0.0,False
+42,59148,54182,0,Randy Hoback,Conservative,Saskatchewan,Prince Albert,54182,0.0,0.0,False
+42,59265,174124,0,Cathy McLeod,Conservative,British Columbia,Kamloops—Thompson—Cariboo,174124,0.0,0.0,False
+42,63592,48317,0,Fin Donnelly,NDP,British Columbia,Port Moody—Coquitlam,48317,0.0,0.0,False
+42,71945,168,0,Jim Hillyer,Conservative,Alberta,Medicine Hat—Cardston—Warner,168,0.0,0.0,False
+42,71995,108272,0,Randall Garrison,NDP,British Columbia,Esquimalt—Saanich—Sooke,108272,0.0,0.0,False
+42,72035,39507,0,Bob Zimmer,Conservative,British Columbia,Prince George—Peace River—Northern Rockies,39507,0.0,0.0,False
+42,84672,51571,0,Ted Falk,Conservative,Manitoba,Provencher,51571,0.0,0.0,False
+42,86010,8045,0,Gordie Hogg,Liberal,British Columbia,South Surrey—White Rock,8045,0.0,0.0,False
+42,86249,28569,0,Arnold Chan,Liberal,Ontario,Scarborough—Agincourt,28569,0.0,0.0,False
+42,86260,20854,0,David Yurdiga,Conservative,Alberta,Fort McMurray—Cold Lake,20854,0.0,0.0,False
+42,86261,137291,0,John Barlow,Conservative,Alberta,Foothills,137291,0.0,0.0,False
+42,88368,34016,0,Wayne Long,Liberal,New Brunswick,Saint John—Rothesay,34016,0.0,0.0,False
+42,88422,0,30866,Xavier Barsalou-Duval,Bloc Québécois,Quebec,Pierre-Boucher—Les Patriotes—Verchères,30866,1.0,0.0,False
+42,88446,0,4839,Denis Lemieux,Liberal,Quebec,Chicoutimi—Le Fjord,4839,1.0,0.0,False
+42,88485,0,89922,Gabriel Ste-Marie,Bloc Québécois,Quebec,Joliette,89922,1.0,0.0,False
+42,88488,0,103003,Karine Trudel,NDP,Quebec,Jonquière,103003,1.0,0.0,False
+42,88493,0,46709,Jean-Claude Poissant,Liberal,Quebec,La Prairie,46709,1.0,0.0,False
+42,88538,0,19707,Marilène Gill,Bloc Québécois,Quebec,Manicouagan,19707,1.0,0.0,False
+42,88544,0,15833,Simon Marcil,Bloc Québécois,Quebec,Mirabel,15833,1.0,0.0,False
+42,88552,0,49372,Luc Thériault,Bloc Québécois,Quebec,Montcalm,49372,1.0,0.0,False
+42,88595,0,48228,Monique Pauzé,Bloc Québécois,Quebec,Repentigny,48228,1.0,0.0,False
+42,88683,11228,0,Neil Ellis,Liberal,Ontario,Bay of Quinte,11228,0.0,0.0,False
+42,88692,16825,0,Ramesh Sangha,Liberal,Ontario,Brampton Centre,16825,0.0,0.0,False
+42,88694,41111,0,Raj Grewal,Independent,Ontario,Brampton East,41111,0.0,0.0,False
+42,88703,30240,0,Sonia Sidhu,Liberal,Ontario,Brampton South,30240,0.0,0.0,False
+42,88705,69846,0,Kamal Khera,Liberal,Ontario,Brampton West,69846,0.0,0.0,False
+42,88726,6631,0,Geng Tan,Liberal,Ontario,Don Valley North,6631,0.0,0.0,False
+42,88748,11030,0,James Maloney,Liberal,Ontario,Etobicoke—Lakeshore,11030,0.0,0.0,False
+42,88770,85806,0,Jamie Schmale,Conservative,Ontario,Haliburton—Kawartha Lakes—Brock,85806,0.0,0.0,False
+42,88780,48598,0,Scott Duvall,NDP,Ontario,Hamilton Mountain,48598,0.0,0.0,False
+42,88786,37945,0,Mike Bossio,Liberal,Ontario,Hastings—Lennox and Addington,37945,0.0,0.0,False
+42,88849,21550,0,Iqra Khalid,Liberal,Ontario,Mississauga—Erin Mills,21550,0.0,0.0,False
+42,88858,21431,0,Gagan Sikand,Liberal,Ontario,Mississauga—Streetsville,21431,0.0,0.0,False
+42,88860,19607,0,Chandra Arya,Liberal,Ontario,Nepean,19607,0.0,0.0,False
+42,88925,41193,0,Jennifer O'Connell,Liberal,Ontario,Pickering—Uxbridge,41193,0.0,0.0,False
+42,88929,30341,0,Majid Jowhari,Liberal,Ontario,Richmond Hill,30341,0.0,0.0,False
+42,88944,15627,0,Terry Sheehan,Liberal,Ontario,Sault Ste. Marie,15627,0.0,0.0,False
+42,88982,15103,0,Don Rusnak,Liberal,Ontario,Thunder Bay—Rainy River,15103,0.0,0.0,False
+42,89012,89854,0,Cheryl Hardcastle,NDP,Ontario,Windsor—Tecumseh,89854,0.0,0.0,False
+42,89027,27122,0,Doug Eyolfson,Liberal,Manitoba,Charleswood—St. James—Assiniboia—Headingley,27122,0.0,0.0,False
+42,89065,43102,0,Georgina Jolibois,NDP,Saskatchewan,Desnethé—Missinippi—Churchill River,43102,0.0,0.0,False
+42,89084,83261,0,Kevin Waugh,Conservative,Saskatchewan,Saskatoon—Grasswood,83261,0.0,0.0,False
+42,89090,114864,0,Sheri Benson,NDP,Saskatchewan,Saskatoon West,114864,0.0,0.0,False
+42,89095,60891,0,Robert Kitchen,Conservative,Saskatchewan,Souris—Moose Mountain,60891,0.0,0.0,False
+42,89098,88913,0,Cathay Wagantall,Conservative,Saskatchewan,Yorkton—Melville,88913,0.0,0.0,False
+42,89139,36570,0,Ron Liepert,Conservative,Alberta,Calgary Signal Hill,36570,0.0,0.0,False
+42,89144,8255,0,Darshan Singh Kang,Independent,Alberta,Calgary Skyview,8255,0.0,0.0,False
+42,89150,15920,0,Kerry Diotte,Conservative,Alberta,Edmonton Griesbach,15920,0.0,0.0,False
+42,89156,50549,0,Ziad Aboultaif,Conservative,Alberta,Edmonton Manning,50549,0.0,0.0,False
+42,89167,37223,0,Matt Jeneroux,Conservative,Alberta,Edmonton Riverbend,37223,0.0,0.0,False
+42,89179,174813,0,Kelly McCauley,Conservative,Alberta,Edmonton West,174813,0.0,0.0,False
+42,89200,124289,0,Rachael Harder,Conservative,Alberta,Lethbridge,124289,0.0,0.0,False
+42,89211,113401,0,Arnold Viersen,Conservative,Alberta,Peace River—Westlock,113401,0.0,0.0,False
+42,89263,163629,0,Gord Johns,NDP,British Columbia,Courtenay—Alberni,163629,0.0,0.0,False
+42,89269,205210,0,Alistair MacGregor,NDP,British Columbia,Cowichan—Malahat—Langford,205210,0.0,0.0,False
+42,89279,8248,0,Stephen Fuhr,Liberal,British Columbia,Kelowna—Lake Country,8248,0.0,0.0,False
+42,89281,83022,0,Wayne Stetski,NDP,British Columbia,Kootenay—Columbia,83022,0.0,0.0,False
+42,89288,8642,0,Jati Sidhu,Liberal,British Columbia,Mission—Matsqui—Fraser Canyon,8642,0.0,0.0,False
+42,89294,65707,0,Mel Arnold,Conservative,British Columbia,North Okanagan—Shuswap,65707,0.0,0.0,False
+42,89333,51289,0,Dianne L. Watts,Conservative,British Columbia,South Surrey—White Rock,51289,0.0,0.0,False
+42,89339,42982,0,Randeep Sarai,Liberal,British Columbia,Surrey Centre,42982,0.0,0.0,False
+42,89346,173732,0,Jenny Kwan,NDP,British Columbia,Vancouver East,173732,0.0,0.0,False
+42,89354,146630,0,Rachel Blaney,NDP,British Columbia,North Island—Powell River,146630,0.0,0.0,False
+42,89485,7695,0,Paul Manly,Green,British Columbia,Nanaimo—Ladysmith,7695,0.0,0.0,False
+42,89486,186842,0,Sheila Malcolmson,NDP,British Columbia,Nanaimo—Ladysmith,186842,0.0,0.0,False
+42,94305,67449,0,Glen Motz,Conservative,Alberta,Medicine Hat—Cardston—Warner,67449,0.0,0.0,False
+42,96361,8355,0,Bob Benzen,Conservative,Alberta,Calgary Heritage,8355,0.0,0.0,False
+42,98079,30441,0,Dane Lloyd,Conservative,Alberta,Sturgeon River—Parkland,30441,0.0,0.0,False
+42,98744,7399,0,Churence Rogers,Liberal,Newfoundland and Labrador,Bonavista—Burin—Trinity,7399,0.0,0.0,False
+42,98749,19528,0,Rosemarie Falk,Conservative,Saskatchewan,Battlefords—Lloydminster,19528,0.0,0.0,False
+42,100521,0,15261,Richard Martel,Conservative,Quebec,Chicoutimi—Le Fjord,15261,1.0,0.0,False
+42,102275,25417,0,Michael Barrett,Conservative,Ontario,Leeds—Grenville—Thousand Islands and Rideau Lakes,25417,0.0,0.0,False
+42,102653,2842,0,Scot Davidson,Conservative,Ontario,York—Simcoe,2842,0.0,0.0,False
+43,96356,13654,13866,Mona Fortier,Liberal,Ontario,Ottawa—Vanier,27520,0.5038517441860465,0.992296511627907,True
+43,104957,3523,3639,Patricia Lattanzio,Liberal,Quebec,Saint-Léonard—Saint-Michel,7162,0.5080982965652052,0.9838034068695896,True
+43,92209,14820,16243,Marie-France Lalonde,Liberal,Ontario,Orléans,31063,0.5229050639023919,0.9541898721952162,True
+43,105009,3794,4387,Annie Koutrakis,Liberal,Quebec,Vimy,8181,0.5362425131402029,0.9275149737195942,True
+43,35950,178,226,Joyce Murray,Liberal,British Columbia,Vancouver Quadra,404,0.5594059405940595,0.8811881188118811,False
+43,88756,13187,16915,Francis Drouin,Liberal,Ontario,Glengarry—Prescott—Russell,30102,0.5619227958275198,0.8761544083449604,True
+43,88468,11212,14690,Steven MacKinnon,Liberal,Quebec,Gatineau,25902,0.5671376727665818,0.8657246544668364,True
+43,58733,103238,71405,Justin Trudeau,Liberal,Quebec,Papineau,174643,0.4088626512370951,0.8177253024741902,True
+43,89527,11090,7399,William Amos,Liberal,Quebec,Pontiac,18489,0.4001838931256423,0.8003677862512846,True
+43,88973,21465,13555,Paul Lefebvre,Liberal,Ontario,Sudbury,35020,0.38706453455168477,0.7741290691033695,True
+43,14171,14738,23389,Steven Guilbeault,Liberal,Quebec,Laurier—Sainte-Marie,38127,0.6134497862407218,0.7731004275185565,True
+43,88633,11555,7180,François-Philippe Champagne,Liberal,Quebec,Saint-Maurice—Champlain,18735,0.38323992527355216,0.7664798505471043,True
+43,88874,9984,6160,Marc Serré,Liberal,Ontario,Nickel Belt,16144,0.3815659068384539,0.7631318136769079,True
+43,88449,4067,6729,Marie-Claude Bibeau,Liberal,Quebec,Compton—Stanstead,10796,0.6232864023712487,0.7534271952575027,True
+43,88567,27610,15662,Rachel Bendayan,Liberal,Quebec,Outremont,43272,0.36194305786651876,0.7238861157330375,True
+43,96350,17926,10160,Emmanuella Lambropoulos,Liberal,Quebec,Saint-Laurent,28086,0.3617460656554867,0.7234921313109735,True
+43,25453,15653,8849,Francis Scarpaleggia,Liberal,Quebec,Lac-Saint-Louis,24502,0.3611541914945719,0.7223083829891438,True
+43,58621,676,1245,Alexandra Mendès,Liberal,Quebec,Brossard—Saint-Lambert,1921,0.6480999479437792,0.7038001041124415,False
+43,1813,7155,3782,Dominic LeBlanc,Liberal,New Brunswick,Beauséjour,10937,0.3457986650818323,0.6915973301636646,True
+43,10524,18591,9781,Marc Garneau,Liberal,Quebec,Notre-Dame-de-Grâce—Westmount,28372,0.3447412942337516,0.6894825884675032,True
+43,89408,5541,10767,Jean-Yves Duclos,Liberal,Quebec,Québec,16308,0.6602281089036056,0.6795437821927888,True
+43,88333,25905,13138,Darrell Samson,Liberal,Nova Scotia,Sackville—Preston—Chezzetcook,39043,0.33650078118997,0.67300156237994,True
+43,84665,50516,25486,Chrystia Freeland,Liberal,Ontario,University—Rosedale,76002,0.3353332807031394,0.6706665614062788,True
+43,25452,524,263,Anthony Rota,Liberal,Ontario,Nipissing—Timiskaming,787,0.3341804320203304,0.6683608640406608,False
+43,88501,27904,13948,David Lametti,Liberal,Quebec,LaSalle—Émard—Verdun,41852,0.3332696167447195,0.666539233489439,True
+43,88892,3980,1893,Catherine McKenna,Liberal,Ontario,Ottawa Centre,5873,0.32232249276349395,0.6446449855269879,True
+43,88478,7200,15697,Greg Fergus,Liberal,Quebec,Hull—Aylmer,22897,0.6855483251080927,0.6289033497838146,True
+43,88364,4387,1948,Ginette Petitpas Taylor,Liberal,New Brunswick,Moncton—Riverview—Dieppe,6335,0.3074980268350434,0.6149960536700868,True
+43,88738,7490,3156,Marco Mendicino,Liberal,Ontario,Eglinton—Lawrence,10646,0.2964493706556453,0.5928987413112906,True
+43,1760,1803,722,Geoff Regan,Liberal,Nova Scotia,Halifax West,2525,0.2859405940594059,0.5718811881188118,False
+43,88442,3414,8736,Brenda Shanahan,Liberal,Quebec,Châteauguay—Lacolle,12150,0.7190123456790124,0.5619753086419752,True
+43,25451,15819,42737,Pablo Rodriguez,Liberal,Quebec,Honoré-Mercier,58556,0.7298483502971514,0.5403032994056971,True
+43,88515,1012,2758,Fayçal El-Khoury,Liberal,Quebec,Laval—Les Îles,3770,0.7315649867374006,0.5368700265251989,True
+43,88649,21042,7308,Peter Schiefke,Liberal,Quebec,Vaudreuil—Soulanges,28350,0.2577777777777778,0.5155555555555555,True
+43,88992,12631,4355,Bill Morneau,Liberal,Ontario,Toronto Centre,16986,0.2563876133286236,0.5127752266572472,True
+43,88453,2917,8822,Anju Dhillon,Liberal,Quebec,Dorval—Lachine—LaSalle,11739,0.7515120538376352,0.4969758923247296,True
+43,88521,9330,3041,Sherry Romanado,Liberal,Quebec,Longueuil—Charles-LeMoyne,12371,0.24581682968232155,0.4916336593646431,True
+43,88558,21953,6918,Anthony Housefather,Liberal,Quebec,Mount Royal,28871,0.2396176093657996,0.47923521873159913,True
+43,16399,65651,20678,Peter Julian,NDP,British Columbia,New Westminster—Burnaby,86329,0.239525536030766,0.47905107206153197,True
+43,88715,8263,2532,Karina Gould,Liberal,Ontario,Burlington,10795,0.23455303381194997,0.46910606762389995,True
+43,88360,4624,1391,Pat Finnigan,Liberal,New Brunswick,Miramichi—Grand Lake,6015,0.2312551953449709,0.4625103906899418,True
+43,89045,3514,988,Dan Vandal,Liberal,Manitoba,Saint Boniface—Saint Vital,4502,0.21945801865837405,0.4389160373167481,False
+43,72773,66930,18054,Erin O'Toole,Conservative,Ontario,Durham,84984,0.212439988703756,0.42487997740751204,True
+43,89272,24752,6675,Carla Qualtrough,Liberal,British Columbia,Delta,31427,0.21239698348553793,0.42479396697107585,True
+43,31289,2194,585,Carol Hughes,NDP,Ontario,Algoma—Manitoulin—Kapuskasing,2779,0.21050737675422815,0.4210147535084563,False
+43,71588,70676,18330,Jagmeet Singh,NDP,British Columbia,Burnaby South,89006,0.20594117250522437,0.41188234501044874,True
+43,9486,3605,919,David McGuinty,Liberal,Ontario,Ottawa South,4524,0.20313881520778074,0.40627763041556153,False
+43,89000,14666,3483,Bardish Chagger,Liberal,Ontario,Waterloo,18149,0.19191140007713925,0.3838228001542785,True
+43,88660,15530,3650,Marc Miller,Liberal,Quebec,Ville-Marie—Le Sud-Ouest—Île-des-Soeurs,19180,0.1903023983315954,0.3806047966631908,True
+43,89300,18488,4038,Jonathan Wilkinson,Liberal,British Columbia,North Vancouver,22526,0.17925952232975229,0.35851904465950457,True
+43,35724,2252,481,Bruce Stanton,Conservative,Ontario,Simcoe North,2733,0.1759970728137578,0.3519941456275155,False
+43,49344,21638,4451,Chris d'Entremont,Conservative,Nova Scotia,West Nova,26089,0.17060830234964927,0.3412166046992986,True
+43,96081,15691,3164,Anita Anand,Liberal,Ontario,Oakville,18855,0.16780694775921506,0.3356138955184301,True
+43,88384,4219,21474,Mélanie Joly,Liberal,Quebec,Ahuntsic-Cartierville,25693,0.8357918499202117,0.32841630015957657,True
+43,71738,28266,5481,Anita Vandenbeld,Liberal,Ontario,Ottawa West—Nepean,33747,0.1624144368388301,0.3248288736776602,True
+43,54157,2664,469,Sameer Zuberi,Liberal,Quebec,Pierrefonds—Dollard,3133,0.14969677625279285,0.29939355250558575,False
+43,88535,15841,92277,Gérard Deltell,Conservative,Quebec,Louis-Saint-Laurent,108118,0.8534841561997077,0.2930316876005845,True
+43,71337,1175,6976,Angelo Iacono,Liberal,Quebec,Alfred-Pellan,8151,0.8558459084774874,0.28830818304502515,True
+43,72029,62532,9767,Dan Albas,Conservative,British Columbia,Central Okanagan—Similkameen—Nicola,72299,0.13509177167042422,0.2701835433408484,True
+43,88910,65966,9897,Arif Virani,Liberal,Ontario,Parkdale—High Park,75863,0.13045885345952574,0.2609177069190515,True
+43,89383,1000,6972,René Arseneault,Liberal,New Brunswick,Madawaska—Restigouche,7972,0.8745609633718013,0.2508780732563973,True
+43,105121,4823,654,Yvan Baker,Liberal,Ontario,Etobicoke Centre,5477,0.11940843527478547,0.2388168705495709,False
+43,88350,568,4250,Serge Cormier,Liberal,New Brunswick,Acadie—Bathurst,4818,0.8821087588210876,0.23578248235782473,False
+43,88852,3762,492,Sven Spengemann,Liberal,Ontario,Mississauga—Lakeshore,4254,0.1156558533145275,0.23131170662905498,False
+43,992,13840,1731,Carolyn Bennett,Liberal,Ontario,Toronto—St. Paul's,15571,0.11116819728983367,0.22233639457966736,True
+43,71270,3124,388,Sean Casey,Liberal,Prince Edward Island,Charlottetown,3512,0.11047835990888383,0.22095671981776766,False
+43,25454,42147,5154,Andrew Scheer,Conservative,Saskatchewan,Regina—Qu'Appelle,47301,0.10896175556542145,0.21792351113084285,True
+43,25471,8049,948,Navdeep Bains,Liberal,Ontario,Mississauga—Malton,8997,0.10536845615205068,0.2107369123041014,False
+43,36037,17814,2044,Niki Ashton,NDP,Manitoba,Churchill—Keewatinook Aski,19858,0.10293080874206868,0.20586161748413734,True
+43,25508,1109,125,Mark Holland,Liberal,Ontario,Ajax,1234,0.1012965964343598,0.20259319286871957,False
+43,25524,83127,8859,Pierre Poilievre,Conservative,Ontario,Carleton,91986,0.0963081338464549,0.19261626769290974,True
+43,88532,2018,19505,Joël Lightbound,Liberal,Quebec,Louis-Hébert,21523,0.906239836454026,0.1875203270919481,True
+43,25488,26981,2676,Michael Chong,Conservative,Ontario,Wellington—Halton Hills,29657,0.09023164851468456,0.18046329702936914,True
+43,88994,15102,1494,Julie Dabrusin,Liberal,Ontario,Toronto—Danforth,16596,0.09002169197396963,0.18004338394793928,True
+43,88999,65906,5987,Francesco Sorbara,Liberal,Ontario,Vaughan—Woodbridge,71893,0.08327653596316749,0.16655307192633495,True
+43,96367,38148,3205,Stephanie Kusie,Conservative,Alberta,Calgary Midnapore,41353,0.07750344594104418,0.15500689188208838,True
+43,88671,25266,1987,Leona Alleslev,Conservative,Ontario,Aurora—Oak Ridges—Richmond Hill,27253,0.07290940446923275,0.14581880893846555,True
+43,89136,47597,3425,Tom Kmiec,Conservative,Alberta,Calgary Shepard,51022,0.06712790560934499,0.13425581121869,True
+43,35909,15137,1034,Marc Dalton,Conservative,British Columbia,Pitt Meadows—Maple Ridge,16171,0.06394162389462618,0.12788324778925242,True
+43,2897,120176,7616,Elizabeth May,Green,British Columbia,Saanich—Gulf Islands,127792,0.05959684487291849,0.119193689745837,True
+43,89020,11528,644,Ahmed Hussen,Liberal,Ontario,York South—Weston,12172,0.05290831416365429,0.10581662832730854,False
+43,89032,79936,4448,Daniel Blaikie,NDP,Manitoba,Elmwood—Transcona,84384,0.052711414486158514,0.10542282897231703,True
+43,88953,797,44,Shaun Chen,Liberal,Ontario,Scarborough North,841,0.052318668252080855,0.10463733650416174,False
+43,35389,1599,29380,Steven Blaney,Conservative,Quebec,Bellechasse—Les Etchemins—Lévis,30979,0.9483843894250944,0.1032312211498112,True
+43,104756,1405,29401,Soraya Martinez Ferrada,Liberal,Quebec,Hochelaga,30806,0.954392001558138,0.09121599688372406,True
+43,105242,23820,1137,Adam van Koeverden,Liberal,Ontario,Milton,24957,0.04555836037985335,0.09111672075970667,True
+43,71602,8800,415,Karen McCrimmon,Liberal,Ontario,Kanata—Carleton,9215,0.04503526858383071,0.09007053716766145,False
+43,96352,21227,907,Mary Ng,Liberal,Ontario,Markham—Thornhill,22134,0.0409776813951387,0.08195536279027738,False
+43,104586,51839,2209,Jenica Atwin,Green,New Brunswick,Fredericton,54048,0.040871077560686794,0.08174215512137362,True
+43,71820,19011,808,Irek Kusmierczyk,Liberal,Ontario,Windsor—Tecumseh,19819,0.04076895907967102,0.08153791815934208,False
+43,88922,15789,629,Maryam Monsef,Liberal,Ontario,Peterborough—Kawartha,16418,0.03831160920940431,0.07662321841880859,False
+43,88299,17947,650,Seamus O'Regan,Liberal,Newfoundland and Labrador,St. John's South—Mount Pearl,18597,0.0349518739581653,0.06990374791633058,False
+43,89059,1655,59,Jim Carr,Liberal,Manitoba,Winnipeg South Centre,1714,0.03442240373395566,0.06884480746791133,False
+43,88308,7161,240,Robert Morrissey,Liberal,Prince Edward Island,Egmont,7401,0.032428050263477906,0.06485610052695578,False
+43,105521,39554,1261,Raquel Dancho,Conservative,Manitoba,Kildonan—St. Paul,40815,0.030895504103883375,0.06179100820776673,True
+43,84660,180,5833,Emmanuel Dubourg,Liberal,Quebec,Bourassa,6013,0.9700648594711458,0.05987028105770831,False
+43,58858,35460,1062,Robert Oliphant,Liberal,Ontario,Don Valley West,36522,0.029078363725973385,0.05815672745194678,True
+43,59235,19026,567,Blake Richards,Conservative,Alberta,Banff—Airdrie,19593,0.028938906752411574,0.05787781350482313,False
+43,25449,10781,310,Yasmin Ratansi,Independent,Ontario,Don Valley East,11091,0.027950590568929762,0.05590118113785958,False
+43,88938,45754,1309,Marilyn Gladu,Conservative,Ontario,Sarnia—Lambton,47063,0.02781378152688949,0.05562756305377903,True
+43,1827,7734,221,Scott Reid,Conservative,Ontario,Lanark—Frontenac—Kingston,7955,0.027781269641734756,0.05556253928346955,False
+43,88325,14253,404,Andy Fillmore,Liberal,Nova Scotia,Halifax,14657,0.02756362147779218,0.055127242955584355,False
+43,71323,19082,537,John Williamson,Conservative,New Brunswick,New Brunswick Southwest,19619,0.027371425658800144,0.05474285131760026,False
+43,104694,162,6062,Lyne Bessette,Liberal,Quebec,Brome—Missisquoi,6224,0.9739717223650386,0.05205655526992281,False
+43,25470,79831,1960,Charlie Angus,NDP,Ontario,Timmins—James Bay,81791,0.023963516768348597,0.04792703353669725,True
+43,105623,43849,1035,Greg McLean,Conservative,Alberta,Calgary Centre,44884,0.023059442117458338,0.046118884234916724,True
+43,104555,44290,1013,Kody Blois,Liberal,Nova Scotia,Kings—Hants,45303,0.022360550073946536,0.0447211001478931,True
+43,88984,87434,1990,Patty Hajdu,Liberal,Ontario,Thunder Bay—Superior North,89424,0.02225353372696368,0.04450706745392741,True
+43,89226,205076,4579,Garnett Genuis,Conservative,Alberta,Sherwood Park—Fort Saskatchewan,209655,0.021840642961055066,0.04368128592211018,True
+43,88292,14155,302,Gudie Hutchings,Liberal,Newfoundland and Labrador,Long Range Mountains,14457,0.020889534481566024,0.041779068963132104,False
+43,59293,6331,133,Ron McKinnon,Liberal,British Columbia,Coquitlam—Port Coquitlam,6464,0.02057549504950495,0.04115099009900991,False
+43,105918,27138,519,Patrick Weiler,Liberal,British Columbia,West Vancouver—Sunshine Coast—Sea to Sky Country,27657,0.01876559279748346,0.03753118559496693,False
+43,88674,33038,607,John Brassard,Conservative,Ontario,Barrie—Innisfil,33645,0.018041313716748403,0.03608262743349677,False
+43,88917,14741,255,John Nater,Conservative,Ontario,Perth—Wellington,14996,0.017004534542544678,0.03400906908508938,False
+43,104977,348,20856,Élisabeth Brière,Liberal,Quebec,Sherbrooke,21204,0.9835880022637238,0.032823995472552436,False
+43,35699,18293,302,Peter Kent,Conservative,Ontario,Thornhill,18595,0.016240924979833288,0.03248184995966663,False
+43,89289,44210,657,Brad Vis,Conservative,British Columbia,Mission—Matsqui—Fraser Canyon,44867,0.014643279024672922,0.02928655804934588,False
+43,88721,38135,562,Julie Dzerowicz,Liberal,Ontario,Davenport,38697,0.014523089645192134,0.029046179290384222,False
+43,89080,7912,116,Michael Kram,Conservative,Saskatchewan,Regina—Wascana,8028,0.014449427005480818,0.028898854010961594,False
+43,88784,11246,162,Filomena Tassi,Liberal,Ontario,Hamilton West—Ancaster—Dundas,11408,0.014200561009817671,0.028401122019635294,False
+43,89407,384,30975,Joël Godin,Conservative,Quebec,Portneuf—Jacques-Cartier,31359,0.9877547115660575,0.024490576867884917,False
+43,88849,14985,161,Iqra Khalid,Liberal,Ontario,Mississauga—Erin Mills,15146,0.010629869272415158,0.02125973854483032,False
+43,88541,969,99492,Luc Berthold,Conservative,Quebec,Mégantic—L'Érable,100461,0.990354465912145,0.019291068175709913,False
+43,1589,15035,126,Hedy Fry,Liberal,British Columbia,Vancouver Centre,15161,0.008310797440802058,0.016621594881604085,False
+43,88316,68130,570,Sean Fraser,Liberal,Nova Scotia,Central Nova,68700,0.008296943231441048,0.016593886462882068,False
+43,88813,6035,47,Marwan Tabbara,Independent,Ontario,Kitchener South—Hespeler,6082,0.007727721144360408,0.015455442288720866,False
+43,88775,5309,37,Bob Bratina,Liberal,Ontario,Hamilton East—Stoney Creek,5346,0.006921062476618032,0.013842124953236112,False
+43,88832,10482,64,Kate Young,Liberal,Ontario,London West,10546,0.006068651621467855,0.012137303242935715,False
+43,25501,5218,31,Diane Finley,Conservative,Ontario,Haldimand—Norfolk,5249,0.005905886835587731,0.011811773671175474,False
+43,88810,6581,39,Tim Louis,Liberal,Ontario,Kitchener—Conestoga,6620,0.005891238670694864,0.011782477341389708,False
+43,105070,20115,119,Alex Ruff,Conservative,Ontario,Bruce—Grey—Owen Sound,20234,0.0058811900761095185,0.011762380152219087,False
+43,107097,1916,11,Marci Ien,Liberal,Ontario,Toronto Centre,1927,0.005708354955889984,0.01141670991178001,False
+43,89010,8334,45,Ali Ehsassi,Liberal,Ontario,Willowdale,8379,0.0053705692803437165,0.01074113856068748,False
+43,105422,38498,204,Eric Duncan,Conservative,Ontario,Stormont—Dundas—South Glengarry,38702,0.0052710454240090954,0.01054209084801816,False
+43,88394,80,15101,Stéphane Lauzon,Liberal,Quebec,Argenteuil—La Petite-Nation,15181,0.9947302549239181,0.010539490152163822,False
+43,71986,22167,117,Mark Strahl,Conservative,British Columbia,Chilliwack—Hope,22284,0.005250403877221325,0.01050080775444262,False
+43,88799,7431,39,Deb Schulte,Liberal,Ontario,King—Vaughan,7470,0.005220883534136547,0.010441767068273045,False
+43,105437,5270,26,Marcus Powlowski,Liberal,Ontario,Thunder Bay—Rainy River,5296,0.004909365558912387,0.00981873111782472,False
+43,89535,12000,52,Omar Alghabra,Liberal,Ontario,Mississauga Centre,12052,0.00431463657484235,0.008629273149684646,False
+43,25486,25203,105,Colin Carrie,Conservative,Ontario,Oshawa,25308,0.0041488857278330965,0.008297771455666236,False
+43,20878,25468,98,Kerry-Lynne Findlay,Conservative,British Columbia,South Surrey—White Rock,25566,0.003833215989986701,0.007666431979973409,False
+43,105291,43954,147,Philip Lawrence,Conservative,Ontario,Northumberland—Peterborough South,44101,0.0033332577492573867,0.0066665154985148245,False
+43,89236,8224,26,Terry Beech,Liberal,British Columbia,Burnaby North—Seymour,8250,0.0031515151515151517,0.006303030303030255,False
+43,88600,126,42142,Alain Rayes,Conservative,Quebec,Richmond—Arthabaska,42268,0.9970190214819722,0.005961957036055621,False
+43,105229,5161,14,Helena Jaczek,Liberal,Ontario,Markham—Stouffville,5175,0.002705314009661836,0.005410628019323682,False
+43,89449,30374,73,Gary Anandasangaree,Liberal,Ontario,Scarborough—Rouge Park,30447,0.002397608959831839,0.004795217919663641,False
+43,105689,68087,145,Heather McPherson,NDP,Alberta,Edmonton Strathcona,68232,0.0021251025911595734,0.004250205182319111,False
+43,1796,26445,56,Larry Bagnell,Liberal,Yukon,Yukon,26501,0.002113127806497868,0.004226255612995722,False
+43,102275,75675,148,Michael Barrett,Conservative,Ontario,Leeds—Grenville—Thousand Islands and Rideau Lakes,75823,0.0019519143267873863,0.003903828653574748,False
+43,105802,41189,75,Tracy Gray,Conservative,British Columbia,Kelowna—Lake Country,41264,0.0018175649476541295,0.003635129895308231,False
+43,88761,16657,30,Lloyd Longfield,Liberal,Ontario,Guelph,16687,0.0017978066758554563,0.00359561335171088,False
+43,104669,129,80825,Yves-François Blanchet,Bloc Québécois,Quebec,Beloeil—Chambly,80954,0.9984065024581862,0.0031869950836276306,False
+43,59110,32052,51,Candice Bergen,Conservative,Manitoba,Portage—Lisgar,32103,0.0015886365760209326,0.0031772731520418596,False
+43,88323,33423,52,Darren Fisher,Liberal,Nova Scotia,Dartmouth—Cole Harbour,33475,0.0015533980582524273,0.003106796116504884,False
+43,89327,45317,66,Richard Cannings,NDP,British Columbia,South Okanagan—West Kootenay,45383,0.001454289050966221,0.0029085781019324575,False
+43,104544,22055,31,Lenore Zann,Liberal,Nova Scotia,Cumberland—Colchester,22086,0.0014036040930906456,0.002807208186181298,False
+43,957,19547,27,John McKay,Liberal,Ontario,Scarborough—Guildwood,19574,0.0013793808112802697,0.0027587616225605016,False
+43,88884,41737,57,Pam Damoff,Liberal,Ontario,Oakville North—Burlington,41794,0.001363832129013734,0.0027276642580275068,False
+43,89179,19362,24,Kelly McCauley,Conservative,Alberta,Edmonton West,19386,0.0012380068090374497,0.0024760136180749237,False
+43,105186,28526,33,Eric Melillo,Conservative,Ontario,Kenora,28559,0.0011555026436499878,0.002311005287299994,False
+43,71454,62,58787,Pierre Paul-Hus,Conservative,Quebec,Charlesbourg—Haute-Saint-Charles,58849,0.9989464561844721,0.002107087631055826,False
+43,89095,13828,11,Robert Kitchen,Conservative,Saskatchewan,Souris—Moose Mountain,13839,0.0007948551195895657,0.0015897102391790874,False
+43,105210,15243,12,Lianne Rood,Conservative,Ontario,Lambton—Kent—Middlesex,15255,0.0007866273352999017,0.0015732546705997663,False
+43,88538,44,61967,Marilène Gill,Bloc Québécois,Quebec,Manicouagan,62011,0.9992904484688201,0.0014191030623598166,False
+43,104786,36,52391,Alexis Brunelle-Duceppe,Bloc Québécois,Quebec,Lac-Saint-Jean,52427,0.9993133309172755,0.001373338165449045,False
+43,89130,18193,12,Pat Kelly,Conservative,Alberta,Calgary Rocky Ridge,18205,0.0006591595715462785,0.00131831914309255,False
+43,89485,89057,38,Paul Manly,Green,British Columbia,Nanaimo—Ladysmith,89095,0.0004265110275548572,0.0008530220551097312,False
+43,86261,42695,17,John Barlow,Conservative,Alberta,Foothills,42712,0.00039801460947743025,0.0007960292189548301,False
+43,58775,33,102767,Alexandre Boulerice,NDP,Quebec,Rosemont—La Petite-Patrie,102800,0.9996789883268482,0.0006420233463035885,False
+43,54434,44611,13,Adam Vaughan,Liberal,Ontario,Spadina—Fort York,44624,0.0002913230548583722,0.0005826461097167002,False
+43,104783,10,63135,Alain Therrien,Bloc Québécois,Quebec,La Prairie,63145,0.9998416343336765,0.0003167313326470911,False
+43,496,4,45086,Stéphane Bergeron,Bloc Québécois,Quebec,Montarville,45090,0.999911288534043,0.00017742293191402858,False
+43,104947,6,72664,Christine Normandin,Bloc Québécois,Quebec,Saint-Jean,72670,0.9999174349800468,0.00016513003990636932,False
+43,33,3403,0,Lawrence MacAulay,Liberal,Prince Edward Island,Cardigan,3403,0.0,0.0,False
+43,43,18811,0,Wayne Easter,Liberal,Prince Edward Island,Malpeque,18811,0.0,0.0,False
+43,376,0,25228,Mario Beaulieu,Bloc Québécois,Quebec,La Pointe-de-l'Île,25228,1.0,0.0,False
+43,413,0,5226,Louis Plamondon,Bloc Québécois,Quebec,Bécancour—Nicolet—Saurel,5226,1.0,0.0,False
+43,891,614,0,Dave MacKenzie,Conservative,Ontario,Oxford,614,0.0,0.0,False
+43,1787,22616,0,Judy A. Sgro,Liberal,Ontario,Humber River—Black Creek,22616,0.0,0.0,False
+43,1809,33470,0,Cheryl Gallant,Conservative,Ontario,Renfrew—Nipissing—Pembroke,33470,0.0,0.0,False
+43,3306,8867,0,Dan Mazier,Conservative,Manitoba,Dauphin—Swan River—Neepawa,8867,0.0,0.0,False
+43,3633,48433,0,Jack Harris,NDP,Newfoundland and Labrador,St. John's East,48433,0.0,0.0,False
+43,7251,32142,0,Larry Maguire,Conservative,Manitoba,Brandon—Souris,32142,0.0,0.0,False
+43,9137,46666,0,Brian Masse,NDP,Ontario,Windsor West,46666,0.0,0.0,False
+43,13218,21841,0,Yvonne Jones,Liberal,Newfoundland and Labrador,Labrador,21841,0.0,0.0,False
+43,17210,17441,0,Rob Moore,Conservative,New Brunswick,Fundy Royal,17441,0.0,0.0,False
+43,25446,9450,0,Dean Allison,Conservative,Ontario,Niagara West,9450,0.0,0.0,False
+43,25456,4670,0,Scott Simms,Liberal,Newfoundland and Labrador,Coast of Bays—Central—Notre Dame,4670,0.0,0.0,False
+43,25475,33675,0,James Bezan,Conservative,Manitoba,Selkirk—Interlake—Eastman,33675,0.0,0.0,False
+43,25520,1772,0,Tom Lukiwski,Conservative,Saskatchewan,Moose Jaw—Lake Centre—Lanigan,1772,0.0,0.0,False
+43,30330,20104,0,Tony Baldinelli,Conservative,Ontario,Niagara Falls,20104,0.0,0.0,False
+43,30552,332120,0,Kevin Lamoureux,Liberal,Manitoba,Winnipeg North,332120,0.0,0.0,False
+43,30645,10840,0,Tim Uppal,Conservative,Alberta,Edmonton Mill Woods,10840,0.0,0.0,False
+43,30812,4372,0,Alice Wong,Conservative,British Columbia,Richmond Centre,4372,0.0,0.0,False
+43,31098,14901,0,Sukh Dhaliwal,Liberal,British Columbia,Surrey—Newton,14901,0.0,0.0,False
+43,31119,16777,0,Terry Duguid,Liberal,Manitoba,Winnipeg South,16777,0.0,0.0,False
+43,31715,12283,0,David Sweet,Conservative,Ontario,Flamborough—Glanbrook,12283,0.0,0.0,False
+43,35315,0,37331,Claude DeBellefeuille,Bloc Québécois,Quebec,Salaberry—Suroît,37331,1.0,0.0,False
+43,35397,0,16984,Jacques Gourde,Conservative,Quebec,Lévis—Lotbinière,16984,1.0,0.0,False
+43,35539,4382,0,Phil McColeman,Conservative,Ontario,Brantford—Brant,4382,0.0,0.0,False
+43,35600,9313,0,Ben Lobb,Conservative,Ontario,Huron—Bruce,9313,0.0,0.0,False
+43,35857,10755,0,Mike Lake,Conservative,Alberta,Edmonton—Wetaskiwin,10755,0.0,0.0,False
+43,35886,3141,0,Chris Warkentin,Conservative,Alberta,Grande Prairie—Mackenzie,3141,0.0,0.0,False
+43,35897,23148,0,Blaine Calkins,Conservative,Alberta,Red Deer—Lacombe,23148,0.0,0.0,False
+43,35904,39477,0,Ed Fast,Conservative,British Columbia,Abbotsford,39477,0.0,0.0,False
+43,58841,15939,0,Kyle Seeback,Conservative,Ontario,Dufferin—Caledon,15939,0.0,0.0,False
+43,58877,9057,0,Kirsty Duncan,Liberal,Ontario,Etobicoke North,9057,0.0,0.0,False
+43,58878,10454,0,Bob Saroya,Conservative,Ontario,Markham—Unionville,10454,0.0,0.0,False
+43,59148,26188,0,Randy Hoback,Conservative,Saskatchewan,Prince Albert,26188,0.0,0.0,False
+43,59156,17004,0,Kelly Block,Conservative,Saskatchewan,Carlton Trail—Eagle Creek,17004,0.0,0.0,False
+43,59226,14889,0,Earl Dreeshen,Conservative,Alberta,Red Deer—Mountain View,14889,0.0,0.0,False
+43,59265,38224,0,Cathy McLeod,Conservative,British Columbia,Kamloops—Thompson—Cariboo,38224,0.0,0.0,False
+43,59325,55257,0,Don Davies,NDP,British Columbia,Vancouver Kingsway,55257,0.0,0.0,False
+43,63908,0,22602,Bernard Généreux,Conservative,Quebec,Montmagny—L'Islet—Kamouraska—Rivière-du-Loup,22602,1.0,0.0,False
+43,71599,4209,0,Bryan May,Liberal,Ontario,Cambridge,4209,0.0,0.0,False
+43,71692,11269,0,Peter Fonseca,Liberal,Ontario,Mississauga East—Cooksville,11269,0.0,0.0,False
+43,71902,77147,0,Michelle Rempel Garner,Conservative,Alberta,Calgary Nose Hill,77147,0.0,0.0,False
+43,71995,39207,0,Randall Garrison,NDP,British Columbia,Esquimalt—Saanich—Sooke,39207,0.0,0.0,False
+43,72035,12635,0,Bob Zimmer,Conservative,British Columbia,Prince George—Peace River—Northern Rockies,12635,0.0,0.0,False
+43,84672,27928,0,Ted Falk,Conservative,Manitoba,Provencher,27928,0.0,0.0,False
+43,84882,14528,0,Corey Tochor,Conservative,Saskatchewan,Saskatoon—University,14528,0.0,0.0,False
+43,86260,1022,0,David Yurdiga,Conservative,Alberta,Fort McMurray—Cold Lake,1022,0.0,0.0,False
+43,87121,37543,0,Leah Gazan,NDP,Manitoba,Winnipeg Centre,37543,0.0,0.0,False
+43,88283,4015,0,Ken McDonald,Liberal,Newfoundland and Labrador,Avalon,4015,0.0,0.0,False
+43,88340,22151,0,Bernadette Jordan,Liberal,Nova Scotia,South Shore—St. Margarets,22151,0.0,0.0,False
+43,88368,3609,0,Wayne Long,Liberal,New Brunswick,Saint John—Rothesay,3609,0.0,0.0,False
+43,88369,20057,0,Richard Bragdon,Conservative,New Brunswick,Tobique—Mactaquac,20057,0.0,0.0,False
+43,88418,0,63756,Yves Perron,Bloc Québécois,Quebec,Berthier—Maskinongé,63756,1.0,0.0,False
+43,88422,0,34557,Xavier Barsalou-Duval,Bloc Québécois,Quebec,Pierre-Boucher—Les Patriotes—Verchères,34557,1.0,0.0,False
+43,88460,0,4626,Diane Lebouthillier,Liberal,Quebec,Gaspésie—Les Îles-de-la-Madeleine,4626,1.0,0.0,False
+43,88485,0,86393,Gabriel Ste-Marie,Bloc Québécois,Quebec,Joliette,86393,1.0,0.0,False
+43,88530,0,32631,Denis Trudel,Bloc Québécois,Quebec,Longueuil—Saint-Hubert,32631,1.0,0.0,False
+43,88544,0,4133,Simon Marcil,Bloc Québécois,Quebec,Mirabel,4133,1.0,0.0,False
+43,88552,0,45836,Luc Thériault,Bloc Québécois,Quebec,Montcalm,45836,1.0,0.0,False
+43,88595,0,64083,Monique Pauzé,Bloc Québécois,Quebec,Repentigny,64083,1.0,0.0,False
+43,88605,0,34353,Rhéal Fortin,Bloc Québécois,Quebec,Rivière-du-Nord,34353,1.0,0.0,False
+43,88617,0,7621,Yves Robillard,Liberal,Quebec,Marc-Aurèle-Fortin,7621,1.0,0.0,False
+43,88651,0,4237,Michel Boudrias,Bloc Québécois,Quebec,Terrebonne,4237,1.0,0.0,False
+43,88683,4666,0,Neil Ellis,Liberal,Ontario,Bay of Quinte,4666,0.0,0.0,False
+43,88687,25065,0,Nathaniel Erskine-Smith,Liberal,Ontario,Beaches—East York,25065,0.0,0.0,False
+43,88692,1886,0,Ramesh Sangha,Independent,Ontario,Brampton Centre,1886,0.0,0.0,False
+43,88698,12039,0,Ruby Sahota,Liberal,Ontario,Brampton North,12039,0.0,0.0,False
+43,88703,16072,0,Sonia Sidhu,Liberal,Ontario,Brampton South,16072,0.0,0.0,False
+43,88705,12698,0,Kamal Khera,Liberal,Ontario,Brampton West,12698,0.0,0.0,False
+43,88742,46557,0,Karen Vecchio,Conservative,Ontario,Elgin—Middlesex—London,46557,0.0,0.0,False
+43,88748,9515,0,James Maloney,Liberal,Ontario,Etobicoke—Lakeshore,9515,0.0,0.0,False
+43,88770,28202,0,Jamie Schmale,Conservative,Ontario,Haliburton—Kawartha Lakes—Brock,28202,0.0,0.0,False
+43,88780,23270,0,Scott Duvall,NDP,Ontario,Hamilton Mountain,23270,0.0,0.0,False
+43,88802,176608,0,Mark Gerretsen,Liberal,Ontario,Kingston and the Islands,176608,0.0,0.0,False
+43,88807,5941,0,Raj Saini,Liberal,Ontario,Kitchener Centre,5941,0.0,0.0,False
+43,88827,4042,0,Peter Fragiskatos,Liberal,Ontario,London North Centre,4042,0.0,0.0,False
+43,88858,5775,0,Gagan Sikand,Liberal,Ontario,Mississauga—Streetsville,5775,0.0,0.0,False
+43,88860,5598,0,Chandra Arya,Liberal,Ontario,Nepean,5598,0.0,0.0,False
+43,88867,10128,0,Vance Badawey,Liberal,Ontario,Niagara Centre,10128,0.0,0.0,False
+43,88925,28043,0,Jennifer O'Connell,Liberal,Ontario,Pickering—Uxbridge,28043,0.0,0.0,False
+43,88929,29135,0,Majid Jowhari,Liberal,Ontario,Richmond Hill,29135,0.0,0.0,False
+43,88934,34867,0,Chris Bittle,Liberal,Ontario,St. Catharines,34867,0.0,0.0,False
+43,88944,6358,0,Terry Sheehan,Liberal,Ontario,Sault Ste. Marie,6358,0.0,0.0,False
+43,88950,11831,0,Salma Zahid,Liberal,Ontario,Scarborough Centre,11831,0.0,0.0,False
+43,88961,32818,0,Bill Blair,Liberal,Ontario,Scarborough Southwest,32818,0.0,0.0,False
+43,89018,1946,0,Michael Levitt,Liberal,Ontario,York Centre,1946,0.0,0.0,False
+43,89084,26246,0,Kevin Waugh,Conservative,Saskatchewan,Saskatoon—Grasswood,26246,0.0,0.0,False
+43,89098,46507,0,Cathay Wagantall,Conservative,Saskatchewan,Yorkton—Melville,46507,0.0,0.0,False
+43,89109,18971,0,Martin Shields,Conservative,Alberta,Bow River,18971,0.0,0.0,False
+43,89116,8989,0,Len Webber,Conservative,Alberta,Calgary Confederation,8989,0.0,0.0,False
+43,89139,4912,0,Ron Liepert,Conservative,Alberta,Calgary Signal Hill,4912,0.0,0.0,False
+43,89150,7645,0,Kerry Diotte,Conservative,Alberta,Edmonton Griesbach,7645,0.0,0.0,False
+43,89156,20475,0,Ziad Aboultaif,Conservative,Alberta,Edmonton Manning,20475,0.0,0.0,False
+43,89167,16679,0,Matt Jeneroux,Conservative,Alberta,Edmonton Riverbend,16679,0.0,0.0,False
+43,89198,44434,0,Shannon Stubbs,Conservative,Alberta,Lakeland,44434,0.0,0.0,False
+43,89200,45151,0,Rachael Harder,Conservative,Alberta,Lethbridge,45151,0.0,0.0,False
+43,89211,56947,0,Arnold Viersen,Conservative,Alberta,Peace River—Westlock,56947,0.0,0.0,False
+43,89219,31675,0,Michael Cooper,Conservative,Alberta,St. Albert—Edmonton,31675,0.0,0.0,False
+43,89249,32022,0,Todd Doherty,Conservative,British Columbia,Cariboo—Prince George,32022,0.0,0.0,False
+43,89263,94333,0,Gord Johns,NDP,British Columbia,Courtenay—Alberni,94333,0.0,0.0,False
+43,89269,85133,0,Alistair MacGregor,NDP,British Columbia,Cowichan—Malahat—Langford,85133,0.0,0.0,False
+43,89274,9716,0,Ken Hardie,Liberal,British Columbia,Fleetwood—Port Kells,9716,0.0,0.0,False
+43,89294,15205,0,Mel Arnold,Conservative,British Columbia,North Okanagan—Shuswap,15205,0.0,0.0,False
+43,89334,19755,0,Kenny Chiu,Conservative,British Columbia,Steveston—Richmond East,19755,0.0,0.0,False
+43,89339,26132,0,Randeep Sarai,Liberal,British Columbia,Surrey Centre,26132,0.0,0.0,False
+43,89346,61080,0,Jenny Kwan,NDP,British Columbia,Vancouver East,61080,0.0,0.0,False
+43,89354,55792,0,Rachel Blaney,NDP,British Columbia,North Island—Powell River,55792,0.0,0.0,False
+43,89374,3985,0,Michael McLeod,Liberal,Northwest Territories,Northwest Territories,3985,0.0,0.0,False
+43,89472,39526,0,James Cumming,Conservative,Alberta,Edmonton Centre,39526,0.0,0.0,False
+43,89494,6421,0,Jody Wilson-Raybould,Independent,British Columbia,Vancouver Granville,6421,0.0,0.0,False
+43,89497,24974,0,Harjit S. Sajjan,Liberal,British Columbia,Vancouver South,24974,0.0,0.0,False
+43,93023,29912,0,Matthew Green,NDP,Ontario,Hamilton Centre,29912,0.0,0.0,False
+43,94305,16340,0,Glen Motz,Conservative,Alberta,Medicine Hat—Cardston—Warner,16340,0.0,0.0,False
+43,96361,764,0,Bob Benzen,Conservative,Alberta,Calgary Heritage,764,0.0,0.0,False
+43,98079,29960,0,Dane Lloyd,Conservative,Alberta,Sturgeon River—Parkland,29960,0.0,0.0,False
+43,98744,3392,0,Churence Rogers,Liberal,Newfoundland and Labrador,Bonavista—Burin—Trinity,3392,0.0,0.0,False
+43,98747,1504,0,Jean Yip,Liberal,Ontario,Scarborough—Agincourt,1504,0.0,0.0,False
+43,98749,30932,0,Rosemarie Falk,Conservative,Saskatchewan,Battlefords—Lloydminster,30932,0.0,0.0,False
+43,100521,0,19999,Richard Martel,Conservative,Quebec,Chicoutimi—Le Fjord,19999,1.0,0.0,False
+43,102653,8885,0,Scot Davidson,Conservative,Ontario,York—Simcoe,8885,0.0,0.0,False
+43,104531,5545,0,Mike Kelloway,Liberal,Nova Scotia,Cape Breton—Canso,5545,0.0,0.0,False
+43,104571,15686,0,Jaime Battiste,Liberal,Nova Scotia,Sydney—Victoria,15686,0.0,0.0,False
+43,104622,0,16473,Sylvie Bérubé,Bloc Québécois,Quebec,Abitibi—Baie-James—Nunavik—Eeyou,16473,1.0,0.0,False
+43,104630,0,70149,Sébastien Lemire,Bloc Québécois,Quebec,Abitibi—Témiscamingue,70149,1.0,0.0,False
+43,104648,0,94852,Kristina Michaud,Bloc Québécois,Quebec,Avignon—La Mitis—Matane—Matapédia,94852,1.0,0.0,False
+43,104653,0,14316,Richard Lehoux,Conservative,Quebec,Beauce,14316,1.0,0.0,False
+43,104656,0,32398,Julie Vignola,Bloc Québécois,Quebec,Beauport—Limoilou,32398,1.0,0.0,False
+43,104678,0,44504,Louise Chabot,Bloc Québécois,Quebec,Thérèse-De Blainville,44504,1.0,0.0,False
+43,104705,0,19654,Maxime Blanchette-Joncas,Bloc Québécois,Quebec,Rimouski-Neigette—Témiscouata—Les Basques,19654,1.0,0.0,False
+43,104715,0,22250,Caroline Desbiens,Bloc Québécois,Quebec,Beauport—Côte-de-Beaupré—Île d'Orléans—Charlevoix,22250,1.0,0.0,False
+43,104741,0,43746,Martin Champoux,Bloc Québécois,Quebec,Drummond,43746,1.0,0.0,False
+43,104773,0,64907,Mario Simard,Bloc Québécois,Quebec,Jonquière,64907,1.0,0.0,False
+43,104806,0,25810,Marie-Hélène Gaudreau,Bloc Québécois,Quebec,Laurentides—Labelle,25810,1.0,0.0,False
+43,104922,0,19648,Luc Desilets,Bloc Québécois,Quebec,Rivière-des-Mille-Îles,19648,1.0,0.0,False
+43,104944,0,64257,Simon-Pierre Savard-Tremblay,Bloc Québécois,Quebec,Saint-Hyacinthe—Bagot,64257,1.0,0.0,False
+43,104973,0,98737,Andréanne Larouche,Bloc Québécois,Quebec,Shefford,98737,1.0,0.0,False
+43,104994,0,7256,Louise Charbonneau,Bloc Québécois,Quebec,Trois-Rivières,7256,1.0,0.0,False
+43,105031,7513,0,Doug Shipley,Conservative,Ontario,Barrie—Springwater—Oro-Medonte,7513,0.0,0.0,False
+43,105045,11180,0,Maninder Sidhu,Liberal,Ontario,Brampton East,11180,0.0,0.0,False
+43,105082,9540,0,Dave Epp,Conservative,Ontario,Chatham-Kent—Leamington,9540,0.0,0.0,False
+43,105091,3742,0,Han Dong,Liberal,Ontario,Don Valley North,3742,0.0,0.0,False
+43,105120,16358,0,Chris Lewis,Conservative,Ontario,Essex,16358,0.0,0.0,False
+43,105178,11076,0,Derek Sloan,Independent,Ontario,Hastings—Lennox and Addington,11076,0.0,0.0,False
+43,105221,52703,0,Lindsay Mathyssen,NDP,Ontario,London—Fanshawe,52703,0.0,0.0,False
+43,105270,16122,0,Tony Van Bynen,Liberal,Ontario,Newmarket—Aurora,16122,0.0,0.0,False
+43,105340,8769,0,Scott Aitchison,Conservative,Ontario,Parry Sound—Muskoka,8769,0.0,0.0,False
+43,105410,5819,0,Terry Dowdall,Conservative,Ontario,Simcoe—Grey,5819,0.0,0.0,False
+43,105480,12548,0,Ryan Turnbull,Liberal,Ontario,Whitby,12548,0.0,0.0,False
+43,105511,21716,0,Marty Morantz,Conservative,Manitoba,Charleswood—St. James—Assiniboia—Headingley,21716,0.0,0.0,False
+43,105559,36748,0,Jeremy Patzer,Conservative,Saskatchewan,Cypress Hills—Grasslands,36748,0.0,0.0,False
+43,105562,27653,0,Gary Vidal,Conservative,Saskatchewan,Desnethé—Missinippi—Churchill River,27653,0.0,0.0,False
+43,105581,50505,0,Warren Steinley,Conservative,Saskatchewan,Regina—Lewvan,50505,0.0,0.0,False
+43,105598,24176,0,Brad Redekopp,Conservative,Saskatchewan,Saskatoon West,24176,0.0,0.0,False
+43,105614,62600,0,Damien Kurek,Conservative,Alberta,Battle River—Crowfoot,62600,0.0,0.0,False
+43,105630,11008,0,Jasraj Singh Hallan,Conservative,Alberta,Calgary Forest Lawn,11008,0.0,0.0,False
+43,105665,21734,0,Jag Sahota,Conservative,Alberta,Calgary Skyview,21734,0.0,0.0,False
+43,105751,17175,0,Gerald Soroka,Conservative,Alberta,Yellowhead,17175,0.0,0.0,False
+43,105774,35472,0,Tamara Jansen,Conservative,British Columbia,Cloverdale—Langley City,35472,0.0,0.0,False
+43,105807,6651,0,Rob Morrison,Conservative,British Columbia,Kootenay—Columbia,6651,0.0,0.0,False
+43,105811,28200,0,Tako Van Popta,Conservative,British Columbia,Langley—Aldergrove,28200,0.0,0.0,False
+43,105835,27538,0,Nelly Shin,Conservative,British Columbia,Port Moody—Coquitlam,27538,0.0,0.0,False
+43,105854,33485,0,Taylor Bachrach,NDP,British Columbia,Skeena—Bulkley Valley,33485,0.0,0.0,False
+43,105908,34507,0,Laurel Collins,NDP,British Columbia,Victoria,34507,0.0,0.0,False
+43,105927,6026,0,Mumilaaq Qaqqaq,NDP,Nunavut,Nunavut,6026,0.0,0.0,False
+43,107099,1880,0,Ya'ara Saks,Liberal,Ontario,York Centre,1880,0.0,0.0,False
+44,88453,10843,10899,Anju Dhillon,Liberal,Quebec,Dorval—Lachine—LaSalle,21742,0.5012878300064392,0.9974243399871217,True
+44,10524,3670,3698,Marc Garneau,Liberal,Quebec,Notre-Dame-de-Grâce—Westmount,7368,0.501900108577633,0.996199782844734,True
+44,14171,33433,35048,Steven Guilbeault,Liberal,Quebec,Laurier—Sainte-Marie,68481,0.5117915918283904,0.9764168163432192,True
+44,92209,21604,23477,Marie-France Lalonde,Liberal,Ontario,Orléans,45081,0.5207737184179588,0.9584525631640823,True
+44,88649,10057,9233,Peter Schiefke,Liberal,Quebec,Vaudreuil—Soulanges,19290,0.4786417833074132,0.9572835666148264,True
+44,1813,28427,25864,Dominic LeBlanc,Liberal,New Brunswick,Beauséjour,54291,0.4763957193641672,0.9527914387283344,True
+44,88468,25564,28127,Steven MacKinnon,Liberal,Quebec,Gatineau,53691,0.5238680598238066,0.9522638803523868,True
+44,88633,35302,30017,François-Philippe Champagne,Liberal,Quebec,Saint-Maurice—Champlain,65319,0.45954469603025155,0.9190893920605031,True
+44,88660,18857,22654,Marc Miller,Liberal,Quebec,Ville-Marie—Le Sud-Ouest—Île-des-Soeurs,41511,0.5457348654573486,0.9085302690853028,True
+44,88567,45339,37161,Rachel Bendayan,Liberal,Quebec,Outremont,82500,0.45043636363636363,0.9008727272727273,True
+44,88756,25787,20500,Francis Drouin,Liberal,Ontario,Glengarry—Prescott—Russell,46287,0.4428889320975652,0.8857778641951304,True
+44,115736,1422,1024,Anna Gainey,Liberal,Quebec,Notre-Dame-de-Grâce—Westmount,2446,0.4186426819296811,0.8372853638593623,True
+44,88384,16904,10843,Mélanie Joly,Liberal,Quebec,Ahuntsic-Cartierville,27747,0.3907809853317476,0.7815619706634952,True
+44,105009,14937,9569,Annie Koutrakis,Liberal,Quebec,Vimy,24506,0.39047580184444625,0.7809516036888925,True
+44,25452,793,494,Anthony Rota,Liberal,Ontario,Nipissing—Timiskaming,1287,0.3838383838383838,0.7676767676767676,False
+44,58733,206065,126790,Justin Trudeau,Liberal,Quebec,Papineau,332855,0.38091661534301724,0.7618332306860345,True
+44,96356,8112,13396,Mona Fortier,Liberal,Ontario,Ottawa—Vanier,21508,0.622838013762321,0.7543239724753581,True
+44,88874,8265,13855,Marc Serré,Liberal,Ontario,Nickel Belt,22120,0.6263562386980108,0.7472875226039783,True
+44,25453,55507,29207,Francis Scarpaleggia,Liberal,Quebec,Lac-Saint-Louis,84714,0.3447718204783153,0.6895436409566306,True
+44,89408,25882,51680,Jean-Yves Duclos,Liberal,Quebec,Québec,77562,0.6663056651453031,0.6673886697093938,True
+44,88501,37549,17791,David Lametti,Liberal,Quebec,LaSalle—Émard—Verdun,55340,0.3214853632092519,0.6429707264185038,True
+44,84665,81331,36121,Chrystia Freeland,Liberal,Ontario,University—Rosedale,117452,0.30753839866498656,0.6150767973299731,True
+44,71337,4626,10681,Angelo Iacono,Liberal,Quebec,Alfred-Pellan,15307,0.6977853269745868,0.6044293460508263,True
+44,89147,60403,25401,Randy Boissonnault,Liberal,Alberta,Edmonton Centre,85804,0.2960351498764626,0.5920702997529252,True
+44,88738,62425,26185,Marco Mendicino,Liberal,Ontario,Eglinton—Lawrence,88610,0.29550840762893577,0.5910168152578715,True
+44,96350,11278,4706,Emmanuella Lambropoulos,Liberal,Quebec,Saint-Laurent,15984,0.2944194194194194,0.5888388388388388,True
+44,58621,1483,3622,Alexandra Mendès,Liberal,Quebec,Brossard—Saint-Lambert,5105,0.7095004897159647,0.5809990205680706,True
+44,88515,2086,5394,Fayçal El-Khoury,Liberal,Quebec,Laval—Les Îles,7480,0.7211229946524064,0.5577540106951873,True
+44,104977,16752,44494,Élisabeth Brière,Liberal,Quebec,Sherbrooke,61246,0.7264800966593736,0.5470398066812527,True
+44,88333,44379,16683,Darrell Samson,Liberal,Nova Scotia,Sackville—Preston—Chezzetcook,61062,0.27321411024859976,0.5464282204971995,True
+44,25451,10286,27841,Pablo Rodriguez,Independent,Quebec,Honoré-Mercier,38127,0.7302174312167231,0.5395651375665538,True
+44,110663,12824,4551,Viviane Lapointe,Liberal,Ontario,Sudbury,17375,0.2619280575539568,0.5238561151079136,True
+44,110502,25588,9049,Arielle Kayabaga,Liberal,Ontario,London West,34637,0.26125241793457865,0.5225048358691573,True
+44,88521,26064,8799,Sherry Romanado,Liberal,Quebec,Longueuil—Charles-LeMoyne,34863,0.2523879184235436,0.5047758368470872,True
+44,25524,298625,99825,Pierre Poilievre,Conservative,Ontario,Carleton,398450,0.2505333166018321,0.5010666332036642,True
+44,88364,6610,20058,Ginette Petitpas Taylor,Liberal,New Brunswick,Moncton—Riverview—Dieppe,26668,0.7521373931303434,0.4957252137393131,True
+44,104957,9083,2878,Patricia Lattanzio,Liberal,Quebec,Saint-Léonard—Saint-Michel,11961,0.24061533316612324,0.48123066633224654,True
+44,88478,6323,20492,Greg Fergus,Liberal,Quebec,Hull—Aylmer,26815,0.764199142271117,0.4716017154577661,True
+44,16399,240703,71220,Peter Julian,NDP,British Columbia,New Westminster—Burnaby,311923,0.2283255803515611,0.4566511607031223,True
+44,88442,8772,30167,Brenda Shanahan,Liberal,Quebec,Châteauguay—Lacolle,38939,0.7747245691979763,0.45055086160404745,True
+44,49344,4762,1380,Chris d'Entremont,Conservative,Nova Scotia,West Nova,6142,0.22468251383914034,0.4493650276782807,True
+44,71588,85590,22813,Jagmeet Singh,NDP,British Columbia,Burnaby South,108403,0.2104462053633202,0.4208924107266404,True
+44,96081,15634,4107,Anita Anand,Liberal,Ontario,Oakville,19741,0.2080441720277595,0.416088344055519,True
+44,89272,12498,2786,Carla Qualtrough,Liberal,British Columbia,Delta,15284,0.18228212509814185,0.3645642501962837,True
+44,109915,33722,7451,Lena Metlege Diab,Liberal,Nova Scotia,Halifax West,41173,0.18096811016928568,0.3619362203385714,True
+44,88852,2231,475,Sven Spengemann,Liberal,Ontario,Mississauga—Lakeshore,2706,0.17553584626755359,0.35107169253510717,False
+44,36037,67013,14047,Niki Ashton,NDP,Manitoba,Churchill—Keewatinook Aski,81060,0.1732913890944979,0.34658277818899585,True
+44,88715,70110,14680,Karina Gould,Liberal,Ontario,Burlington,84790,0.17313362424814246,0.346267248496285,True
+44,88558,27204,5513,Anthony Housefather,Liberal,Quebec,Mount Royal,32717,0.16850566983525384,0.33701133967050767,True
+44,88999,188166,37192,Francesco Sorbara,Liberal,Ontario,Vaughan—Woodbridge,225358,0.1650351884557016,0.3300703769114032,True
+44,35950,16996,2907,Joyce Murray,Liberal,British Columbia,Vancouver Quadra,19903,0.14605838315831784,0.29211676631663575,True
+44,71738,22184,3790,Anita Vandenbeld,Liberal,Ontario,Ottawa West—Nepean,25974,0.14591514591514593,0.29183029183029185,True
+44,31289,10783,1825,Carol Hughes,NDP,Ontario,Algoma—Manitoulin—Kapuskasing,12608,0.1447493654822335,0.289498730964467,True
+44,89045,12838,2127,Dan Vandal,Liberal,Manitoba,Saint Boniface—Saint Vital,14965,0.14213164049448715,0.28426328098897424,True
+44,72773,30488,4733,Erin O'Toole,Conservative,Ontario,Durham,35221,0.13438005735214786,0.2687601147042957,True
+44,88910,111045,16715,Arif Virani,Liberal,Ontario,Parkdale—High Park,127760,0.13083124608641203,0.2616624921728241,True
+44,25508,108299,15420,Mark Holland,Liberal,Ontario,Ajax,123719,0.124637282874902,0.249274565749804,True
+44,88316,64833,8943,Sean Fraser,Liberal,Nova Scotia,Central Nova,73776,0.12121828236824984,0.24243656473649966,True
+44,88449,1869,13614,Marie-Claude Bibeau,Liberal,Quebec,Compton—Stanstead,15483,0.8792869598914939,0.24142608021701228,True
+44,111109,36332,4908,Brendan Hanley,Liberal,Yukon,Yukon,41240,0.11901066925315228,0.23802133850630458,True
+44,104555,157315,21161,Kody Blois,Liberal,Nova Scotia,Kings—Hants,178476,0.11856496111521997,0.23712992223043994,True
+44,88532,1278,9548,Joël Lightbound,Liberal,Quebec,Louis-Hébert,10826,0.8819508590430445,0.23609828191391102,True
+44,89383,1189,9008,René Arseneault,Liberal,New Brunswick,Madawaska—Restigouche,10197,0.8833970775718348,0.23320584485633034,True
+44,104756,6073,48335,Soraya Martinez Ferrada,Liberal,Quebec,Hochelaga,54408,0.8883803852374651,0.2232392295250698,True
+44,992,14876,1780,Carolyn Bennett,Liberal,Ontario,Toronto—St. Paul's,16656,0.1068683957732949,0.21373679154658975,True
+44,89300,43537,5044,Jonathan Wilkinson,Liberal,British Columbia,North Vancouver,48581,0.10382659887610382,0.20765319775220759,True
+44,89136,151999,17391,Tom Kmiec,Conservative,Alberta,Calgary Shepard,169390,0.102668398370624,0.20533679674124805,True
+44,110538,16225,1795,Rechie Valdez,Liberal,Ontario,Mississauga—Streetsville,18020,0.09961154273029967,0.1992230854605993,True
+44,54157,21471,2354,Sameer Zuberi,Liberal,Quebec,Pierrefonds—Dollard,23825,0.09880377754459602,0.19760755508919203,True
+44,88535,18467,176094,Gérard Deltell,Conservative,Quebec,Louis-Saint-Laurent,194561,0.9050837526534095,0.1898324946931811,True
+44,84660,461,4577,Emmanuel Dubourg,Liberal,Quebec,Bourassa,5038,0.9084954346963081,0.18300913060738377,False
+44,88994,60928,5997,Julie Dabrusin,Liberal,Ontario,Toronto—Danforth,66925,0.08960776989166978,0.1792155397833396,True
+44,88350,802,8632,Serge Cormier,Liberal,New Brunswick,Acadie—Bathurst,9434,0.9149883400466398,0.17002331990672048,False
+44,89000,42388,3932,Bardish Chagger,Liberal,Ontario,Waterloo,46320,0.08488773747841105,0.1697754749568221,True
+44,35909,44862,4100,Marc Dalton,Conservative,British Columbia,Pitt Meadows—Maple Ridge,48962,0.08373840937870185,0.16747681875740372,True
+44,96352,13815,1262,Mary Ng,Liberal,Ontario,Markham—Thornhill,15077,0.08370365457319096,0.1674073091463819,True
+44,105229,3983,359,Helena Jaczek,Liberal,Ontario,Markham—Stouffville,4342,0.08268079226163058,0.16536158452326122,False
+44,110225,1055,12191,Sophie Chatel,Liberal,Quebec,Pontiac,13246,0.9203533142080628,0.15929337158387447,True
+44,115744,22305,1861,Ben Carr,Liberal,Manitoba,Winnipeg South Centre,24166,0.07700902093850864,0.1540180418770173,True
+44,110446,30800,2409,Lisa Hepfner,Liberal,Ontario,Hamilton Mountain,33209,0.0725405763497847,0.14508115269956945,True
+44,72023,52515,3862,Taleeb Noormohamed,Liberal,British Columbia,Vancouver Granville,56377,0.0685031129716019,0.13700622594320377,True
+44,71270,19105,1380,Sean Casey,Liberal,Prince Edward Island,Charlottetown,20485,0.06736636563339028,0.13473273126678054,True
+44,105242,203149,14625,Adam van Koeverden,Liberal,Ontario,Milton,217774,0.06715677720940057,0.1343135544188011,True
+44,96367,76982,5194,Stephanie Kusie,Conservative,Alberta,Calgary Midnapore,82176,0.06320580218068536,0.12641160436137078,True
+44,88938,93151,6170,Marilyn Gladu,Conservative,Ontario,Sarnia—Lambton,99321,0.062121807070005336,0.12424361414001073,True
+44,88299,25145,1583,Seamus O'Regan,Liberal,Newfoundland and Labrador,St. John's South—Mount Pearl,26728,0.059226279557018854,0.11845255911403774,True
+44,2897,280201,17618,Elizabeth May,Green,British Columbia,Saanich—Gulf Islands,297819,0.059156736138392785,0.11831347227678557,True
+44,110044,880,14876,Pascale St-Onge,Liberal,Quebec,Brome—Missisquoi,15756,0.9441482609799442,0.1117034780401116,False
+44,105121,22787,1334,Yvan Baker,Liberal,Ontario,Etobicoke Centre,24121,0.05530450644666473,0.11060901289332947,True
+44,89032,209166,11453,Daniel Blaikie,NDP,Manitoba,Elmwood—Transcona,220619,0.051913026529899965,0.10382605305979997,True
+44,9486,7349,392,David McGuinty,Liberal,Ontario,Ottawa South,7741,0.05063945226714895,0.10127890453429789,False
+44,110572,52913,2777,Yasir Naqvi,Liberal,Ontario,Ottawa Centre,55690,0.04986532591129467,0.09973065182258933,True
+44,88617,45,890,Yves Robillard,Liberal,Quebec,Marc-Aurèle-Fortin,935,0.9518716577540107,0.09625668449197855,False
+44,105918,56285,2792,Patrick Weiler,Liberal,British Columbia,West Vancouver—Sunshine Coast—Sea to Sky Country,59077,0.047260355129745926,0.09452071025949182,True
+44,110918,67624,3292,Laila Goodridge,Conservative,Alberta,Fort McMurray—Cold Lake,70916,0.04642111794235433,0.09284223588470863,True
+44,71323,35907,1680,John Williamson,Conservative,New Brunswick,New Brunswick Southwest,37587,0.04469630457338974,0.08939260914677949,True
+44,59293,8928,389,Ron McKinnon,Liberal,British Columbia,Coquitlam—Port Coquitlam,9317,0.04175163679295911,0.08350327358591825,False
+44,25488,80066,3247,Michael Chong,Conservative,Ontario,Wellington—Halton Hills,83313,0.03897350953632686,0.07794701907265367,True
+44,107097,9253,368,Marci Ien,Liberal,Ontario,Toronto Centre,9621,0.03824966219727679,0.07649932439455354,False
+44,105623,110042,4269,Greg McLean,Conservative,Alberta,Calgary Centre,114311,0.03734548731093246,0.07469097462186491,True
+44,88917,80060,2847,John Nater,Conservative,Ontario,Perth—Wellington,82907,0.03433968181215096,0.06867936362430194,True
+44,88460,351,10411,Diane Lebouthillier,Liberal,Quebec,Gaspésie—Les Îles-de-la-Madeleine,10762,0.9673852443783684,0.06522951124326326,False
+44,89020,35840,1203,Ahmed Hussen,Liberal,Ontario,York South—Weston,37043,0.03247577140080447,0.06495154280160897,True
+44,58858,46974,1346,Robert Oliphant,Liberal,Ontario,Don Valley West,48320,0.027855960264900663,0.05571192052980134,True
+44,72029,100179,2829,Dan Albas,Conservative,British Columbia,Central Okanagan—Similkameen—Nicola,103008,0.027463886300093197,0.05492777260018644,True
+44,110476,124502,3463,Mike Morrice,Green,Ontario,Kitchener Centre,127965,0.02706208728949322,0.05412417457898644,True
+44,1827,52494,1298,Scott Reid,Conservative,Ontario,Lanark—Frontenac—Kingston,53792,0.02412998215348007,0.04825996430696011,True
+44,104586,53988,1273,Jenica Atwin,Liberal,New Brunswick,Fredericton,55261,0.023036137601563488,0.046072275203126956,True
+44,88541,3871,178319,Luc Berthold,Conservative,Quebec,Mégantic—L'Érable,182190,0.9787529502168066,0.04249409956638672,True
+44,59235,40647,881,Blake Richards,Conservative,Alberta,Banff—Airdrie,41528,0.02121460219610865,0.04242920439221731,False
+44,89449,70551,1529,Gary Anandasangaree,Liberal,Ontario,Scarborough—Rouge Park,72080,0.021212541620421754,0.042425083240843486,True
+44,1589,21847,456,Hedy Fry,Liberal,British Columbia,Vancouver Centre,22303,0.020445679953369503,0.04089135990673898,False
+44,89289,128816,2657,Brad Vis,Conservative,British Columbia,Mission—Matsqui—Fraser Canyon,131473,0.020209472667391783,0.04041894533478352,True
+44,110459,26339,518,Jenna Sudds,Liberal,Ontario,Kanata—Carleton,26857,0.019287336634769333,0.03857467326953867,False
+44,88984,28343,540,Patty Hajdu,Liberal,Ontario,Thunder Bay—Superior North,28883,0.018696118824221862,0.03739223764844368,False
+44,111023,88840,1640,Lisa Marie Barron,NDP,British Columbia,Nanaimo—Ladysmith,90480,0.018125552608311227,0.03625110521662245,True
+44,109905,108663,1658,Stephen Ellis,Conservative,Nova Scotia,Cumberland—Colchester,110321,0.01502887029667969,0.030057740593359417,True
+44,88674,160757,2425,John Brassard,Conservative,Ontario,Barrie—Innisfil,163182,0.014860707676091725,0.029721415352183422,True
+44,88953,5701,85,Shaun Chen,Liberal,Ontario,Scarborough North,5786,0.014690632561354994,0.02938126512271,False
+44,105521,118873,1699,Raquel Dancho,Conservative,Manitoba,Kildonan—St. Paul,120572,0.014091165444713533,0.02818233088942712,True
+44,25454,132042,1863,Andrew Scheer,Conservative,Saskatchewan,Regina—Qu'Appelle,133905,0.013912848661364401,0.02782569732272877,True
+44,88810,16793,215,Tim Louis,Liberal,Ontario,Kitchener—Conestoga,17008,0.012641110065851365,0.02528222013170278,False
+44,88827,69775,884,Peter Fragiskatos,Liberal,Ontario,London North Centre,70659,0.01251079126509008,0.025021582530180164,False
+44,88325,33719,425,Andy Fillmore,Liberal,Nova Scotia,Halifax,34144,0.012447282099343955,0.024894564198687963,False
+44,71820,52973,578,Irek Kusmierczyk,Liberal,Ontario,Windsor—Tecumseh,53551,0.010793449235308398,0.02158689847061679,False
+44,25470,177219,1855,Charlie Angus,NDP,Ontario,Timmins—James Bay,179074,0.010358846063638495,0.020717692127277032,True
+44,105908,99703,1034,Laurel Collins,NDP,British Columbia,Victoria,100737,0.010264351727766362,0.020528703455532704,True
+44,105024,52112,519,Leah Taylor Roy,Liberal,Ontario,Aurora—Oak Ridges—Richmond Hill,52631,0.009861108472193195,0.01972221694438636,False
+44,88721,76272,748,Julie Dzerowicz,Liberal,Ontario,Davenport,77020,0.009711763178395222,0.019423526356790455,False
+44,88784,19089,177,Filomena Tassi,Liberal,Ontario,Hamilton West—Ancaster—Dundas,19266,0.009187169106197447,0.01837433821239487,False
+44,957,39140,353,John McKay,Liberal,Ontario,Scarborough—Guildwood,39493,0.008938292862026182,0.017876585724052374,False
+44,105070,73358,603,Alex Ruff,Conservative,Ontario,Bruce—Grey—Owen Sound,73961,0.008152945471261882,0.01630589094252377,False
+44,105689,184795,1254,Heather McPherson,NDP,Alberta,Edmonton Strathcona,186049,0.006740159850362001,0.013480319700724053,True
+44,20878,70544,450,Kerry-Lynne Findlay,Conservative,British Columbia,South Surrey—White Rock,70994,0.006338563822294842,0.012677127644589725,False
+44,110454,47329,289,Shelby Kramp-Neuman,Conservative,Ontario,Hastings—Lennox and Addington,47618,0.006069133520937461,0.012138267041874928,False
+44,88394,162,31958,Stéphane Lauzon,Liberal,Quebec,Argenteuil—La Petite-Nation,32120,0.9949564134495641,0.010087173100871816,False
+44,89535,13146,65,Omar Alghabra,Liberal,Ontario,Mississauga Centre,13211,0.004920142305654379,0.009840284611308814,False
+44,89407,224,47581,Joël Godin,Conservative,Quebec,Portneuf—Jacques-Cartier,47805,0.995314297667608,0.009371404664783922,False
+44,89226,431712,1900,Garnett Genuis,Conservative,Alberta,Sherwood Park—Fort Saskatchewan,433612,0.004381797551728273,0.00876359510345659,True
+44,88292,6430,28,Gudie Hutchings,Liberal,Newfoundland and Labrador,Long Range Mountains,6458,0.004335707649427067,0.00867141529885418,False
+44,105221,85592,343,Lindsay Mathyssen,NDP,Ontario,London—Fanshawe,85935,0.00399138884040263,0.007982777680805242,False
+44,105422,99742,395,Eric Duncan,Conservative,Ontario,Stormont—Dundas—South Glengarry,100137,0.003944595903612052,0.007889191807224138,False
+44,88698,29073,115,Ruby Sahota,Liberal,Ontario,Brampton North,29188,0.003939975332328354,0.007879950664656743,False
+44,59110,26751,103,Candice Bergen,Conservative,Manitoba,Portage—Lisgar,26854,0.0038355552245475533,0.0076711104490950754,False
+44,88369,48562,182,Richard Bragdon,Conservative,New Brunswick,Tobique—Mactaquac,48744,0.00373379287707205,0.007467585754144079,False
+44,105837,116527,412,Bonita Zarrillo,NDP,British Columbia,Port Moody—Coquitlam,116939,0.0035232044057158006,0.007046408811431593,False
+44,105437,20864,67,Marcus Powlowski,Liberal,Ontario,Thunder Bay—Rainy River,20931,0.0032009937413405953,0.006401987482681171,False
+44,110009,153,49008,Dominique Vien,Conservative,Quebec,Bellechasse—Les Etchemins—Lévis,49161,0.9968877768963202,0.006224446207359513,False
+44,89059,11595,36,Jim Carr,Liberal,Manitoba,Winnipeg South Centre,11631,0.003095176683002321,0.006190353366004597,False
+44,31119,57939,165,Terry Duguid,Liberal,Manitoba,Winnipeg South,58104,0.0028397356464270962,0.005679471292854177,False
+44,110665,150414,390,Melissa Lantsman,Conservative,Ontario,Thornhill,150804,0.002586138298718867,0.005172276597437686,False
+44,88849,45673,111,Iqra Khalid,Liberal,Ontario,Mississauga—Erin Mills,45784,0.0024244277476847807,0.0048488554953695084,False
+44,87121,109163,230,Leah Gazan,NDP,Manitoba,Winnipeg Centre,109393,0.0021025111295969578,0.004205022259193947,False
+44,89327,108147,210,Richard Cannings,NDP,British Columbia,South Okanagan—West Kootenay,108357,0.0019380381516653285,0.0038760763033306445,False
+44,89080,32452,59,Michael Kram,Conservative,Saskatchewan,Regina—Wascana,32511,0.0018147703854080157,0.003629540770816009,False
+44,89258,36518,58,John Aldag,Liberal,British Columbia,Cloverdale—Langley City,36576,0.0015857392825896763,0.0031714785651792976,False
+44,88961,24974,36,Bill Blair,Liberal,Ontario,Scarborough Southwest,25010,0.0014394242303078768,0.0028788484606157017,False
+44,105340,47657,63,Scott Aitchison,Conservative,Ontario,Parry Sound—Muskoka,47720,0.0013202011735121543,0.00264040234702434,False
+44,59325,115700,151,Don Davies,NDP,British Columbia,Vancouver Kingsway,115851,0.0013033983306143236,0.0026067966612286497,False
+44,105291,103752,133,Philip Lawrence,Conservative,Ontario,Northumberland—Peterborough South,103885,0.0012802618279828656,0.0025605236559657074,False
+44,118689,20340,26,Jamil Jivani,Conservative,Ontario,Durham,20366,0.0012766375331434744,0.0025532750662869974,False
+44,89156,64155,79,Ziad Aboultaif,Conservative,Alberta,Edmonton Manning,64234,0.0012298782576205748,0.002459756515241107,False
+44,58877,8338,10,Kirsty Duncan,Liberal,Ontario,Etobicoke North,8348,0.0011978917105893627,0.002395783421178743,False
+44,88944,14318,15,Terry Sheehan,Liberal,Ontario,Sault Ste. Marie,14333,0.0010465359659526966,0.0020930719319054436,False
+44,93023,61461,63,Matthew Green,NDP,Ontario,Hamilton Centre,61524,0.001023990637799883,0.0020479812755997973,False
+44,25486,40051,40,Colin Carrie,Conservative,Ontario,Oshawa,40091,0.0009977301638771795,0.001995460327754328,False
+44,110649,66461,65,Adam Chambers,Conservative,Ontario,Simcoe North,66526,0.0009770615999759493,0.001954123199951918,False
+44,71454,85,109283,Pierre Paul-Hus,Conservative,Quebec,Charlesbourg—Haute-Saint-Charles,109368,0.9992228074025309,0.0015543851949382237,False
+44,107099,61831,46,Ya'ara Saks,Liberal,Ontario,York Centre,61877,0.0007434103140100522,0.0014868206280200802,False
+44,110330,107210,72,Ryan Williams,Conservative,Ontario,Bay of Quinte,107282,0.0006711284278816577,0.0013422568557632797,False
+44,110354,64668,41,Larry Brock,Conservative,Ontario,Brantford—Brant,64709,0.0006336058353552057,0.001267211670710422,False
+44,105854,95560,59,Taylor Bachrach,NDP,British Columbia,Skeena—Bulkley Valley,95619,0.0006170321797969023,0.0012340643595938339,False
+44,58775,98,174717,Alexandre Boulerice,NDP,Quebec,Rosemont—La Petite-Patrie,174815,0.9994394073735091,0.0011211852529817712,False
+44,89294,51976,25,Mel Arnold,Conservative,British Columbia,North Okanagan—Shuswap,52001,0.00048075998538489644,0.0009615199707697641,False
+44,105811,90614,43,Tako Van Popta,Conservative,British Columbia,Langley—Aldergrove,90657,0.00047431527626107196,0.000948630552522145,False
+44,496,21,50313,Stéphane Bergeron,Bloc Québécois,Quebec,Montarville,50334,0.9995827869829539,0.0008344260340922283,False
+44,104630,67,174986,Sébastien Lemire,Bloc Québécois,Quebec,Abitibi—Témiscamingue,175053,0.9996172587730573,0.0007654824538854132,False
+44,86261,93003,31,John Barlow,Conservative,Alberta,Foothills,93034,0.0003332115140701249,0.0006664230281402395,False
+44,88422,37,111339,Xavier Barsalou-Duval,Bloc Québécois,Quebec,Pierre-Boucher—Les Patriotes—Verchères,111376,0.9996677919839103,0.0006644160321793713,False
+44,88802,477503,150,Mark Gerretsen,Liberal,Ontario,Kingston and the Islands,477653,0.00031403550276037207,0.0006280710055207583,False
+44,105802,136508,41,Tracy Gray,Conservative,British Columbia,Kelowna—Lake Country,136549,0.00030025851525825894,0.0006005170305165564,False
+44,111007,97706,29,Frank Caputo,Conservative,British Columbia,Kamloops—Thompson—Cariboo,97735,0.0002967207244078375,0.0005934414488156792,False
+44,89198,76190,21,Shannon Stubbs,Conservative,Alberta,Lakeland,76211,0.00027555077351038563,0.0005511015470207603,False
+44,89098,77023,20,Cathay Wagantall,Conservative,Saskatchewan,Yorkton—Melville,77043,0.0002595952909414223,0.0005191905818828779,False
+44,58841,92257,20,Kyle Seeback,Conservative,Ontario,Dufferin—Caledon,92277,0.0002167387322951548,0.0004334774645903261,False
+44,88884,72416,15,Pam Damoff,Liberal,Ontario,Oakville North—Burlington,72431,0.00020709364774751144,0.00041418729549502764,False
+44,104648,33,172249,Kristina Michaud,Bloc Québécois,Quebec,Avignon—La Mitis—Matane—Matapédia,172282,0.999808453581918,0.00038309283616388967,False
+44,89130,91356,17,Pat Kelly,Conservative,Alberta,Calgary Rocky Ridge,91373,0.0001860505838705088,0.0003721011677410013,False
+44,59226,39822,7,Earl Dreeshen,Conservative,Alberta,Red Deer—Mountain View,39829,0.00017575133696552764,0.00035150267393102563,False
+44,105082,63114,11,Dave Epp,Conservative,Ontario,Chatham-Kent—Leamington,63125,0.00017425742574257426,0.0003485148514851266,False
+44,110306,16,98783,René Villemure,Bloc Québécois,Quebec,Trois-Rivières,98799,0.999838055041043,0.0003238899179140997,False
+44,105186,64432,10,Eric Melillo,Conservative,Ontario,Kenora,64442,0.00015517829986654667,0.00031035659973310814,False
+44,89249,81457,12,Todd Doherty,Conservative,British Columbia,Cariboo—Prince George,81469,0.0001472952902330948,0.0002945905804662141,False
+44,105598,77320,11,Brad Redekopp,Conservative,Saskatchewan,Saskatoon West,77331,0.0001422456712055967,0.0002844913424111528,False
+44,71902,132997,18,Michelle Rempel Garner,Conservative,Alberta,Calgary Nose Hill,133015,0.00013532308386272226,0.00027064616772543015,False
+44,105559,119454,15,Jeremy Patzer,Conservative,Saskatchewan,Cypress Hills—Grasslands,119469,0.00012555558345679632,0.0002511111669135646,False
+44,3306,68065,8,Dan Mazier,Conservative,Manitoba,Dauphin—Swan River—Neepawa,68073,0.0001175208966844417,0.000235041793368862,False
+44,105045,30982,3,Maninder Sidhu,Liberal,Ontario,Brampton East,30985,9.682104243989027e-05,0.00019364208487981927,False
+44,111116,107534,10,Lori Idlout,NDP,Nunavut,Nunavut,107544,9.298519675667633e-05,0.0001859703935133128,False
+44,84672,58029,5,Ted Falk,Conservative,Manitoba,Provencher,58034,8.61563910810904e-05,0.00017231278216223167,False
+44,109922,124063,10,Rick Perkins,Conservative,Nova Scotia,South Shore—St. Margarets,124073,8.059771263691537e-05,0.00016119542527381903,False
+44,89269,176261,11,Alistair MacGregor,NDP,British Columbia,Cowichan—Malahat—Langford,176272,6.240355813742398e-05,0.00012480711627482766,False
+44,104783,6,123133,Alain Therrien,Bloc Québécois,Quebec,La Prairie,123139,0.9999512745758858,9.745084822831984e-05,False
+44,88705,24891,1,Kamal Khera,Liberal,Ontario,Brampton West,24892,4.017354973485457e-05,8.034709946969087e-05,False
+44,35397,2,58626,Jacques Gourde,Conservative,Quebec,Lévis—Lotbinière,58628,0.999965886607082,6.822678583606745e-05,False
+44,88418,6,176387,Yves Perron,Bloc Québécois,Quebec,Berthier—Maskinongé,176393,0.999965985044758,6.80299104840465e-05,False
+44,30330,46378,1,Tony Baldinelli,Conservative,Ontario,Niagara Falls,46379,2.1561482567541346e-05,4.312296513508951e-05,False
+44,30552,1075770,10,Kevin Lamoureux,Liberal,Manitoba,Winnipeg North,1075780,9.295580880849245e-06,1.859116176172737e-05,False
+44,110604,113068,1,Michelle Ferreri,Conservative,Ontario,Peterborough—Kawartha,113069,8.844157107606859e-06,1.7688314215225098e-05,False
+44,33,9326,0,Lawrence MacAulay,Liberal,Prince Edward Island,Cardigan,9326,0.0,0.0,False
+44,376,0,46280,Mario Beaulieu,Bloc Québécois,Quebec,La Pointe-de-l'Île,46280,1.0,0.0,False
+44,413,0,12515,Louis Plamondon,Bloc Québécois,Quebec,Bécancour—Nicolet—Saurel,12515,1.0,0.0,False
+44,891,3755,0,Dave MacKenzie,Conservative,Ontario,Oxford,3755,0.0,0.0,False
+44,1787,61305,0,Judy A. Sgro,Liberal,Ontario,Humber River—Black Creek,61305,0.0,0.0,False
+44,1809,78619,0,Cheryl Gallant,Conservative,Ontario,Renfrew—Nipissing—Pembroke,78619,0.0,0.0,False
+44,7251,62721,0,Larry Maguire,Conservative,Manitoba,Brandon—Souris,62721,0.0,0.0,False
+44,9137,129232,0,Brian Masse,NDP,Ontario,Windsor West,129232,0.0,0.0,False
+44,13218,30566,0,Yvonne Jones,Liberal,Newfoundland and Labrador,Labrador,30566,0.0,0.0,False
+44,17210,46481,0,Rob Moore,Conservative,New Brunswick,Fundy Royal,46481,0.0,0.0,False
+44,25446,33872,0,Dean Allison,Conservative,Ontario,Niagara West,33872,0.0,0.0,False
+44,25475,113549,0,James Bezan,Conservative,Manitoba,Selkirk—Interlake—Eastman,113549,0.0,0.0,False
+44,30645,26469,0,Tim Uppal,Conservative,Alberta,Edmonton Mill Woods,26469,0.0,0.0,False
+44,31098,25300,0,Sukh Dhaliwal,Liberal,British Columbia,Surrey—Newton,25300,0.0,0.0,False
+44,35315,0,85743,Claude DeBellefeuille,Bloc Québécois,Quebec,Salaberry—Suroît,85743,1.0,0.0,False
+44,35600,29547,0,Ben Lobb,Conservative,Ontario,Huron—Bruce,29547,0.0,0.0,False
+44,35857,51478,0,Mike Lake,Conservative,Alberta,Edmonton—Wetaskiwin,51478,0.0,0.0,False
+44,35886,20191,0,Chris Warkentin,Conservative,Alberta,Grande Prairie—Mackenzie,20191,0.0,0.0,False
+44,35897,71796,0,Blaine Calkins,Conservative,Alberta,Red Deer—Lacombe,71796,0.0,0.0,False
+44,35904,67647,0,Ed Fast,Conservative,British Columbia,Abbotsford,67647,0.0,0.0,False
+44,59148,46688,0,Randy Hoback,Conservative,Saskatchewan,Prince Albert,46688,0.0,0.0,False
+44,59156,57622,0,Kelly Block,Conservative,Saskatchewan,Carlton Trail—Eagle Creek,57622,0.0,0.0,False
+44,63908,0,71465,Bernard Généreux,Conservative,Quebec,Montmagny—L'Islet—Kamouraska—Rivière-du-Loup,71465,1.0,0.0,False
+44,67632,10881,0,Don Stewart,Conservative,Ontario,Toronto—St. Paul's,10881,0.0,0.0,False
+44,71599,25640,0,Bryan May,Liberal,Ontario,Cambridge,25640,0.0,0.0,False
+44,71692,15641,0,Peter Fonseca,Liberal,Ontario,Mississauga East—Cooksville,15641,0.0,0.0,False
+44,71986,36872,0,Mark Strahl,Conservative,British Columbia,Chilliwack—Hope,36872,0.0,0.0,False
+44,71995,86021,0,Randall Garrison,NDP,British Columbia,Esquimalt—Saanich—Sooke,86021,0.0,0.0,False
+44,72035,50396,0,Bob Zimmer,Conservative,British Columbia,Prince George—Peace River—Northern Rockies,50396,0.0,0.0,False
+44,84882,34044,0,Corey Tochor,Conservative,Saskatchewan,Saskatoon—University,34044,0.0,0.0,False
+44,88283,20549,0,Ken McDonald,Liberal,Newfoundland and Labrador,Avalon,20549,0.0,0.0,False
+44,88308,5215,0,Robert Morrissey,Liberal,Prince Edward Island,Egmont,5215,0.0,0.0,False
+44,88323,29775,0,Darren Fisher,Liberal,Nova Scotia,Dartmouth—Cole Harbour,29775,0.0,0.0,False
+44,88368,9199,0,Wayne Long,Liberal,New Brunswick,Saint John—Rothesay,9199,0.0,0.0,False
+44,88485,0,165528,Gabriel Ste-Marie,Bloc Québécois,Quebec,Joliette,165528,1.0,0.0,False
+44,88530,0,135789,Denis Trudel,Bloc Québécois,Quebec,Longueuil—Saint-Hubert,135789,1.0,0.0,False
+44,88538,0,71712,Marilène Gill,Bloc Québécois,Quebec,Manicouagan,71712,1.0,0.0,False
+44,88552,0,95605,Luc Thériault,Bloc Québécois,Quebec,Montcalm,95605,1.0,0.0,False
+44,88595,0,96037,Monique Pauzé,Bloc Québécois,Quebec,Repentigny,96037,1.0,0.0,False
+44,88600,0,12949,Alain Rayes,Independent,Quebec,Richmond—Arthabaska,12949,1.0,0.0,False
+44,88605,0,85099,Rhéal Éloi Fortin,Bloc Québécois,Quebec,Rivière-du-Nord,85099,1.0,0.0,False
+44,88687,22224,0,Nathaniel Erskine-Smith,Liberal,Ontario,Beaches—East York,22224,0.0,0.0,False
+44,88703,21643,0,Sonia Sidhu,Liberal,Ontario,Brampton South,21643,0.0,0.0,False
+44,88742,68049,0,Karen Vecchio,Conservative,Ontario,Elgin—Middlesex—London,68049,0.0,0.0,False
+44,88748,39202,0,James Maloney,Liberal,Ontario,Etobicoke—Lakeshore,39202,0.0,0.0,False
+44,88761,24625,0,Lloyd Longfield,Liberal,Ontario,Guelph,24625,0.0,0.0,False
+44,88770,62155,0,Jamie Schmale,Conservative,Ontario,Haliburton—Kawartha Lakes—Brock,62155,0.0,0.0,False
+44,88860,81974,0,Chandra Arya,Liberal,Ontario,Nepean,81974,0.0,0.0,False
+44,88867,25072,0,Vance Badawey,Liberal,Ontario,Niagara Centre,25072,0.0,0.0,False
+44,88925,66105,0,Jennifer O'Connell,Liberal,Ontario,Pickering—Uxbridge,66105,0.0,0.0,False
+44,88929,50215,0,Majid Jowhari,Liberal,Ontario,Richmond Hill,50215,0.0,0.0,False
+44,88934,65251,0,Chris Bittle,Liberal,Ontario,St. Catharines,65251,0.0,0.0,False
+44,88950,30485,0,Salma Zahid,Liberal,Ontario,Scarborough Centre,30485,0.0,0.0,False
+44,88958,33081,0,Leslyn Lewis,Conservative,Ontario,Haldimand—Norfolk,33081,0.0,0.0,False
+44,89010,16539,0,Ali Ehsassi,Liberal,Ontario,Willowdale,16539,0.0,0.0,False
+44,89084,43071,0,Kevin Waugh,Conservative,Saskatchewan,Saskatoon—Grasswood,43071,0.0,0.0,False
+44,89095,34298,0,Robert Kitchen,Conservative,Saskatchewan,Souris—Moose Mountain,34298,0.0,0.0,False
+44,89109,32275,0,Martin Shields,Conservative,Alberta,Bow River,32275,0.0,0.0,False
+44,89116,14256,0,Len Webber,Conservative,Alberta,Calgary Confederation,14256,0.0,0.0,False
+44,89139,3643,0,Ron Liepert,Conservative,Alberta,Calgary Signal Hill,3643,0.0,0.0,False
+44,89167,16935,0,Matt Jeneroux,Conservative,Alberta,Edmonton Riverbend,16935,0.0,0.0,False
+44,89179,75832,0,Kelly McCauley,Conservative,Alberta,Edmonton West,75832,0.0,0.0,False
+44,89200,78650,0,Rachael Thomas,Conservative,Alberta,Lethbridge,78650,0.0,0.0,False
+44,89211,118986,0,Arnold Viersen,Conservative,Alberta,Peace River—Westlock,118986,0.0,0.0,False
+44,89219,114152,0,Michael Cooper,Conservative,Alberta,St. Albert—Edmonton,114152,0.0,0.0,False
+44,89236,45612,0,Terry Beech,Liberal,British Columbia,Burnaby North—Seymour,45612,0.0,0.0,False
+44,89263,165471,0,Gord Johns,NDP,British Columbia,Courtenay—Alberni,165471,0.0,0.0,False
+44,89274,41292,0,Ken Hardie,Liberal,British Columbia,Fleetwood—Port Kells,41292,0.0,0.0,False
+44,89339,42967,0,Randeep Sarai,Liberal,British Columbia,Surrey Centre,42967,0.0,0.0,False
+44,89346,134355,0,Jenny Kwan,NDP,British Columbia,Vancouver East,134355,0.0,0.0,False
+44,89354,124401,0,Rachel Blaney,NDP,British Columbia,North Island—Powell River,124401,0.0,0.0,False
+44,89374,4120,0,Michael McLeod,Liberal,Northwest Territories,Northwest Territories,4120,0.0,0.0,False
+44,89497,9407,0,Harjit S. Sajjan,Liberal,British Columbia,Vancouver South,9407,0.0,0.0,False
+44,94305,49028,0,Glen Motz,Conservative,Alberta,Medicine Hat—Cardston—Warner,49028,0.0,0.0,False
+44,98079,68385,0,Dane Lloyd,Conservative,Alberta,Sturgeon River—Parkland,68385,0.0,0.0,False
+44,98744,9534,0,Churence Rogers,Liberal,Newfoundland and Labrador,Bonavista—Burin—Trinity,9534,0.0,0.0,False
+44,98747,9014,0,Jean Yip,Liberal,Ontario,Scarborough—Agincourt,9014,0.0,0.0,False
+44,98749,56341,0,Rosemarie Falk,Conservative,Saskatchewan,Battlefords—Lloydminster,56341,0.0,0.0,False
+44,100521,0,35026,Richard Martel,Conservative,Quebec,Chicoutimi—Le Fjord,35026,1.0,0.0,False
+44,102275,132606,0,Michael Barrett,Conservative,Ontario,Leeds—Grenville—Thousand Islands and Rideau Lakes,132606,0.0,0.0,False
+44,102653,36610,0,Scot Davidson,Conservative,Ontario,York—Simcoe,36610,0.0,0.0,False
+44,104531,24386,0,Mike Kelloway,Liberal,Nova Scotia,Cape Breton—Canso,24386,0.0,0.0,False
+44,104571,30539,0,Jaime Battiste,Liberal,Nova Scotia,Sydney—Victoria,30539,0.0,0.0,False
+44,104622,0,57367,Sylvie Bérubé,Bloc Québécois,Quebec,Abitibi—Baie-James—Nunavik—Eeyou,57367,1.0,0.0,False
+44,104653,0,47701,Richard Lehoux,Conservative,Quebec,Beauce,47701,1.0,0.0,False
+44,104656,0,116849,Julie Vignola,Bloc Québécois,Quebec,Beauport—Limoilou,116849,1.0,0.0,False
+44,104669,0,84010,Yves-François Blanchet,Bloc Québécois,Quebec,Beloeil—Chambly,84010,1.0,0.0,False
+44,104678,0,87357,Louise Chabot,Bloc Québécois,Quebec,Thérèse-De Blainville,87357,1.0,0.0,False
+44,104705,0,78358,Maxime Blanchette-Joncas,Bloc Québécois,Quebec,Rimouski-Neigette—Témiscouata—Les Basques,78358,1.0,0.0,False
+44,104715,0,51406,Caroline Desbiens,Bloc Québécois,Quebec,Beauport—Côte-de-Beaupré—Île d'Orléans—Charlevoix,51406,1.0,0.0,False
+44,104741,0,139555,Martin Champoux,Bloc Québécois,Quebec,Drummond,139555,1.0,0.0,False
+44,104773,0,140894,Mario Simard,Bloc Québécois,Quebec,Jonquière,140894,1.0,0.0,False
+44,104786,0,116007,Alexis Brunelle-Duceppe,Bloc Québécois,Quebec,Lac-Saint-Jean,116007,1.0,0.0,False
+44,104806,0,74791,Marie-Hélène Gaudreau,Bloc Québécois,Quebec,Laurentides—Labelle,74791,1.0,0.0,False
+44,104922,0,64212,Luc Desilets,Bloc Québécois,Quebec,Rivière-des-Mille-Îles,64212,1.0,0.0,False
+44,104944,0,127276,Simon-Pierre Savard-Tremblay,Bloc Québécois,Quebec,Saint-Hyacinthe—Bagot,127276,1.0,0.0,False
+44,104947,0,133252,Christine Normandin,Bloc Québécois,Quebec,Saint-Jean,133252,1.0,0.0,False
+44,104973,0,207864,Andréanne Larouche,Bloc Québécois,Quebec,Shefford,207864,1.0,0.0,False
+44,105031,33501,0,Doug Shipley,Conservative,Ontario,Barrie—Springwater—Oro-Medonte,33501,0.0,0.0,False
+44,105052,20532,0,Arpan Khanna,Conservative,Ontario,Oxford,20532,0.0,0.0,False
+44,105091,7768,0,Han Dong,Independent,Ontario,Don Valley North,7768,0.0,0.0,False
+44,105120,35335,0,Chris Lewis,Conservative,Ontario,Essex,35335,0.0,0.0,False
+44,105191,41735,0,Anna Roberts,Conservative,Ontario,King—Vaughan,41735,0.0,0.0,False
+44,105210,54159,0,Lianne Rood,Conservative,Ontario,Lambton—Kent—Middlesex,54159,0.0,0.0,False
+44,105270,20015,0,Tony Van Bynen,Liberal,Ontario,Newmarket—Aurora,20015,0.0,0.0,False
+44,105410,13557,0,Terry Dowdall,Conservative,Ontario,Simcoe—Grey,13557,0.0,0.0,False
+44,105480,102797,0,Ryan Turnbull,Liberal,Ontario,Whitby,102797,0.0,0.0,False
+44,105511,69969,0,Marty Morantz,Conservative,Manitoba,Charleswood—St. James—Assiniboia—Headingley,69969,0.0,0.0,False
+44,105562,25901,0,Gary Vidal,Conservative,Saskatchewan,Desnethé—Missinippi—Churchill River,25901,0.0,0.0,False
+44,105581,100493,0,Warren Steinley,Conservative,Saskatchewan,Regina—Lewvan,100493,0.0,0.0,False
+44,105614,205402,0,Damien Kurek,Conservative,Alberta,Battle River—Crowfoot,205402,0.0,0.0,False
+44,105630,110135,0,Jasraj Singh Hallan,Conservative,Alberta,Calgary Forest Lawn,110135,0.0,0.0,False
+44,105751,49515,0,Gerald Soroka,Conservative,Alberta,Yellowhead,49515,0.0,0.0,False
+44,105807,28392,0,Rob Morrison,Conservative,British Columbia,Kootenay—Columbia,28392,0.0,0.0,False
+44,108395,42871,0,Branden Leslie,Conservative,Manitoba,Portage—Lisgar,42871,0.0,0.0,False
+44,109867,51555,0,Clifford Small,Conservative,Newfoundland and Labrador,Coast of Bays—Central—Notre Dame,51555,0.0,0.0,False
+44,109877,15925,0,Joanne Thompson,Liberal,Newfoundland and Labrador,St. John's East,15925,0.0,0.0,False
+44,109891,9140,0,Heath MacDonald,Liberal,Prince Edward Island,Malpeque,9140,0.0,0.0,False
+44,109951,41954,0,Jake Stewart,Conservative,New Brunswick,Miramichi—Grand Lake,41954,0.0,0.0,False
+44,110189,0,166759,Jean-Denis Garon,Bloc Québécois,Quebec,Mirabel,166759,1.0,0.0,False
+44,110300,0,95395,Nathalie Sinclair-Desgagné,Bloc Québécois,Quebec,Terrebonne,95395,1.0,0.0,False
+44,110339,8262,0,Shafqat Ali,Liberal,Ontario,Brampton Centre,8262,0.0,0.0,False
+44,110373,25304,0,Michael Coteau,Liberal,Ontario,Don Valley East,25304,0.0,0.0,False
+44,110415,38609,0,Dan Muys,Conservative,Ontario,Flamborough—Glanbrook,38609,0.0,0.0,False
+44,110438,15670,0,Chad Collins,Liberal,Ontario,Hamilton East—Stoney Creek,15670,0.0,0.0,False
+44,110487,12832,0,Valerie Bradford,Liberal,Ontario,Kitchener South—Hespeler,12832,0.0,0.0,False
+44,110513,13648,0,Paul Chiang,Liberal,Ontario,Markham—Unionville,13648,0.0,0.0,False
+44,110534,8541,0,Iqwinder Gaheer,Liberal,Ontario,Mississauga—Malton,8541,0.0,0.0,False
+44,110654,61582,0,Kevin Vuong,Independent,Ontario,Spadina—Fort York,61582,0.0,0.0,False
+44,110800,30585,0,Fraser Tolmie,Conservative,Saskatchewan,Moose Jaw—Lake Centre—Lanigan,30585,0.0,0.0,False
+44,110882,23198,0,George Chahal,Liberal,Alberta,Calgary Skyview,23198,0.0,0.0,False
+44,110889,135219,0,Blake Desjarlais,NDP,Alberta,Edmonton Griesbach,135219,0.0,0.0,False
+44,111048,15896,0,Wilson Miao,Liberal,British Columbia,Richmond Centre,15896,0.0,0.0,False
+44,111067,21946,0,Parm Bains,Liberal,British Columbia,Steveston—Richmond East,21946,0.0,0.0,False
+44,114349,12988,0,Charles Sousa,Liberal,Ontario,Mississauga—Lakeshore,12988,0.0,0.0,False
+44,116022,18753,0,Shuvaloy Majumdar,Conservative,Alberta,Calgary Heritage,18753,0.0,0.0,False
+44,119993,2951,0,Leila Dance,NDP,Manitoba,Elmwood—Transcona,2951,0.0,0.0,False
+44,120060,0,5513,Louis-Philippe Sauvé,Bloc Québécois,Quebec,LaSalle—Émard—Verdun,5513,1.0,0.0,False
+45,123144,4384,4295,Giovanna Mingarelli,Liberal,Ontario,Prescott—Russell—Cumberland,8679,0.49487268118446825,0.9897453623689365,True
+45,88384,14865,14493,Mélanie Joly,Liberal,Quebec,Ahuntsic-Cartierville,29358,0.4936644185571224,0.9873288371142448,True
+45,88468,46937,45635,Steven MacKinnon,Liberal,Quebec,Gatineau,92572,0.4929676360022469,0.9859352720044938,True
+45,122462,3642,3460,David Myles,Liberal,New Brunswick,Fredericton—Oromocto,7102,0.487186707969586,0.974373415939172,True
+45,115736,4998,4682,Anna Gainey,Liberal,Quebec,Notre-Dame-de-Grâce—Westmount,9680,0.4836776859504132,0.9673553719008264,True
+45,1813,7757,8289,Dominic LeBlanc,Liberal,New Brunswick,Beauséjour,16046,0.5165773401470771,0.9668453197058458,True
+45,88567,5063,5635,Rachel Bendayan,Liberal,Quebec,Outremont,10698,0.5267339689661619,0.9465320620676763,True
+45,88453,5815,7447,Anju Dhillon,Liberal,Quebec,Dorval—Lachine—LaSalle,13262,0.5615291811189865,0.8769416377620269,True
+45,122589,7527,5590,Eric St-Pierre,Liberal,Quebec,Honoré-Mercier,13117,0.4261645193260654,0.8523290386521308,True
+45,28286,17062,12016,Mark Carney,Liberal,Ontario,Nepean,29078,0.4132333723089621,0.8264667446179242,True
+45,88364,6611,4629,Ginette Petitpas Taylor,Liberal,New Brunswick,Moncton—Dieppe,11240,0.4118327402135231,0.8236654804270462,True
+45,88633,59545,41577,François-Philippe Champagne,Liberal,Quebec,Saint-Maurice—Champlain,101122,0.4111568204742786,0.8223136409485572,True
+45,122615,10558,15124,Claude Guay,Liberal,Quebec,LaSalle—Émard—Verdun,25682,0.5888949458764894,0.8222101082470212,True
+45,92209,3975,5786,Marie-France Lalonde,Liberal,Ontario,Orléans,9761,0.5927671345149063,0.8144657309701875,True
+45,96356,5234,7901,Mona Fortier,Liberal,Ontario,Ottawa—Vanier—Gloucester,13135,0.6015226494099734,0.7969547011800533,True
+45,88994,14914,9359,Julie Dabrusin,Liberal,Ontario,Toronto—Danforth,24273,0.3855724467515346,0.7711448935030693,True
+45,88660,2798,4855,Marc Miller,Liberal,Quebec,Ville-Marie—Le Sud-Ouest—Île-des-Soeurs,7653,0.6343917418006011,0.7312165163987978,True
+45,123305,5947,3367,Ginette Lavack,Liberal,Manitoba,St. Boniface—St. Vital,9314,0.3614988189821774,0.7229976379643548,True
+45,58621,1513,848,Alexandra Mendès,Liberal,Quebec,Brossard—Saint-Lambert,2361,0.3591698432867429,0.7183396865734858,False
+45,88649,5021,2798,Peter Schiefke,Liberal,Quebec,Vaudreuil,7819,0.3578462719017777,0.7156925438035554,True
+45,105009,6324,3236,Annie Koutrakis,Liberal,Quebec,Vimy,9560,0.3384937238493724,0.6769874476987447,True
+45,88478,5574,10899,Greg Fergus,Liberal,Quebec,Hull—Aylmer,16473,0.6616281187397559,0.6767437625204882,True
+45,25453,416,207,Francis Scarpaleggia,Liberal,Quebec,Lac-Saint-Louis,623,0.33226324237560195,0.6645264847512039,False
+45,122656,16329,36094,Carlos Leitão,Liberal,Quebec,Marc-Aurèle-Fortin,52423,0.6885145832935925,0.622970833412815,True
+45,88521,9834,4297,Sherry Romanado,Liberal,Quebec,Longueuil—Charles-LeMoyne—Greenfield Park,14131,0.30408322128653315,0.6081664425730663,True
+45,110225,4250,9899,Sophie Chatel,Liberal,Quebec,Pontiac—Kitigan Zibi,14149,0.6996254152236907,0.6007491695526186,True
+45,84665,8964,3717,Chrystia Freeland,Liberal,Ontario,University—Rosedale,12681,0.2931156848828957,0.5862313697657914,True
+45,122975,4460,1747,Gaétan Malette,Conservative,Ontario,Kapuskasing—Timmins—Mushkegowuk,6207,0.28145642017077493,0.5629128403415499,True
+45,110502,36758,13907,Arielle Kayabaga,Liberal,Ontario,London West,50665,0.27448929241093456,0.5489785848218691,True
+45,110124,13209,36868,Caroline Desrochers,Liberal,Quebec,Trois-Rivières,50077,0.7362262116340835,0.527547576731833,True
+45,122492,8706,2966,Mandy Gull-Masty,Liberal,Quebec,Abitibi—Baie-James—Nunavik—Eeyou,11672,0.25411240575736804,0.5082248115147361,True
+45,54157,4609,1457,Sameer Zuberi,Liberal,Quebec,Pierrefonds—Dollard,6066,0.24019122980547314,0.4803824596109463,True
+45,109915,30750,9480,Lena Metlege Diab,Liberal,Nova Scotia,Halifax West—Peggy's Cove,40230,0.23564504101416853,0.471290082028337,True
+45,96081,7195,2154,Anita Anand,Liberal,Ontario,Oakville East,9349,0.23039897315220878,0.4607979463044176,True
+45,96350,4524,1353,Emmanuella Lambropoulos,Liberal,Quebec,Saint-Laurent,5877,0.23021949974476774,0.4604389994895355,True
+45,90964,10554,3146,Danielle Martin,Liberal,Ontario,University—Rosedale,13700,0.22963503649635036,0.45927007299270073,True
+45,9486,14749,4156,David McGuinty,Liberal,Ontario,Ottawa South,18905,0.21983602221634488,0.4396720444326898,True
+45,88558,22657,6335,Anthony Housefather,Liberal,Quebec,Mount Royal,28992,0.2185085540838852,0.4370171081677704,True
+45,25524,118552,32791,Pierre Poilievre,Conservative,Alberta,Battle River—Crowfoot,151343,0.21666677679179083,0.4333335535835816,True
+45,88515,157,645,Fayçal El-Khoury,Liberal,Quebec,Laval—Les Îles,802,0.8042394014962594,0.3915211970074812,False
+45,123081,13974,3244,Pauline Rochefort,Liberal,Ontario,Nipissing—Timiskaming,17218,0.18840748054361714,0.3768149610872342,True
+45,88350,832,3717,Serge Cormier,Liberal,New Brunswick,Acadie—Bathurst,4549,0.8171026599252583,0.36579468014948335,False
+45,122933,29634,6560,Dominique O'Rourke,Liberal,Ontario,Guelph,36194,0.1812455103055755,0.362491020611151,True
+45,123208,10797,2363,Jim Bélanger,Conservative,Ontario,Sudbury East—Manitoulin—Nickel Belt,13160,0.17955927051671733,0.35911854103343466,True
+45,122684,1641,7501,Marjorie Michel,Liberal,Quebec,Papineau,9142,0.8204987967621965,0.359002406475607,True
+45,110663,6272,1329,Viviane Lapointe,Liberal,Ontario,Sudbury,7601,0.17484541507696355,0.3496908301539271,True
+45,104957,21724,4480,Patricia Lattanzio,Liberal,Quebec,Saint-Léonard—Saint-Michel,26204,0.17096626469241338,0.34193252938482677,True
+45,122637,2833,15474,Tim Watchorn,Liberal,Quebec,Les Pays-d'en-Haut,18307,0.8452504506472934,0.30949909870541314,True
+45,111109,15977,2708,Brendan Hanley,Liberal,Yukon,Yukon,18685,0.14492908750334493,0.28985817500668987,True
+45,49344,4755,766,Chris d'Entremont,Liberal,Nova Scotia,Acadie—Annapolis,5521,0.13874298134395943,0.2774859626879189,False
+45,71270,6815,1085,Sean Casey,Liberal,Prince Edward Island,Charlottetown,7900,0.13734177215189874,0.2746835443037975,True
+45,123675,18741,2636,Rebecca Alty,Liberal,Northwest Territories,Northwest Territories,21377,0.12331009963979979,0.24662019927959955,True
+45,14171,1304,10011,Steven Guilbeault,Liberal,Quebec,Laurier—Sainte-Marie,11315,0.8847547503314185,0.23049049933716304,True
+45,104555,80491,10137,Kody Blois,Liberal,Nova Scotia,Kings—Hants,90628,0.11185284900913625,0.22370569801827256,True
+45,123563,7801,947,Stephanie McLean,Liberal,British Columbia,Esquimalt—Saanich—Sooke,8748,0.1082533150434385,0.21650663008687698,False
+45,89408,2500,20920,Jean-Yves Duclos,Liberal,Quebec,Québec Centre,23420,0.8932536293766012,0.2134927412467975,True
+45,88316,46063,4990,Sean Fraser,Liberal,Nova Scotia,Central Nova,51053,0.09774156268975379,0.19548312537950752,True
+45,71738,5001,535,Anita Vandenbeld,Liberal,Ontario,Ottawa West—Nepean,5536,0.09664017341040462,0.1932803468208093,False
+45,122606,4095,39060,Jacques Ramsay,Liberal,Quebec,La Prairie—Atateken,43155,0.9051094890510949,0.1897810218978102,True
+45,123033,4245,439,Fares Al Soud,Liberal,Ontario,Mississauga Centre,4684,0.09372331340734415,0.18744662681468827,False
+45,88532,3155,31230,Joël Lightbound,Liberal,Quebec,Louis-Hébert,34385,0.9082448742184092,0.18351025156318168,True
+45,89300,1714,168,Jonathan Wilkinson,Liberal,British Columbia,North Vancouver—Capilano,1882,0.08926673751328375,0.17853347502656747,False
+45,123214,65621,5234,Karim Bardeesy,Liberal,Ontario,Taiaiako'n—Parkdale—High Park,70855,0.07386916943052713,0.14773833886105425,True
+45,35909,26398,2094,Marc Dalton,Conservative,British Columbia,Pitt Meadows—Maple Ridge,28492,0.07349431419345781,0.14698862838691562,True
+45,88535,4933,66901,Gérard Deltell,Conservative,Quebec,Louis-Saint-Laurent—Akiawenhrahk,71834,0.9313277835008492,0.13734443299830157,True
+45,58858,11472,841,Robert Oliphant,Liberal,Ontario,Don Valley West,12313,0.06830179485097052,0.13660358970194109,False
+45,110538,8894,620,Rechie Valdez,Liberal,Ontario,Mississauga—Streetsville,9514,0.06516712213579988,0.1303342442715998,False
+45,2897,153828,10313,Elizabeth May,Green,British Columbia,Saanich—Gulf Islands,164141,0.06283012775601464,0.1256602555120293,True
+45,115744,14965,977,Ben Carr,Liberal,Manitoba,Winnipeg South Centre,15942,0.06128465688119433,0.12256931376238867,False
+45,105121,9823,633,Yvan Baker,Liberal,Ontario,Etobicoke Centre,10456,0.06053940321346595,0.12107880642693192,False
+45,88715,9447,584,Karina Gould,Liberal,Ontario,Burlington,10031,0.058219519489582296,0.11643903897916463,False
+45,25488,19338,1174,Michael Chong,Conservative,Ontario,Wellington—Halton Hills North,20512,0.05723478939157566,0.11446957878315134,True
+45,110446,9137,539,Lisa Hepfner,Liberal,Ontario,Hamilton Mountain,9676,0.055704836709384045,0.11140967341876806,False
+45,71323,5787,330,John Williamson,Conservative,New Brunswick,New Brunswick Southwest,6117,0.053948013732221675,0.10789602746444338,False
+45,105242,17311,957,Adam van Koeverden,Liberal,Ontario,Burlington North—Milton West,18268,0.05238668710313116,0.10477337420626232,False
+45,89020,5760,318,Ahmed Hussen,Liberal,Ontario,York South—Weston—Etobicoke,6078,0.05231984205330701,0.10463968410661406,False
+45,72023,35531,1938,Taleeb Noormohamed,Liberal,British Columbia,Vancouver Granville,37469,0.0517227574795164,0.10344551495903276,True
+45,122437,10682,581,Braedon Clark,Liberal,Nova Scotia,Sackville—Bedford—Preston,11263,0.05158483530142946,0.10316967060285887,False
+45,96367,23487,1277,Stephanie Kusie,Conservative,Alberta,Calgary Midnapore,24764,0.05156679050234211,0.10313358100468417,True
+45,122756,973,17922,Madeleine Chenette,Liberal,Quebec,Thérèse-De Blainville,18895,0.9485048954749934,0.10299020905001322,False
+45,88938,39066,2104,Marilyn Gladu,Liberal,Ontario,Sarnia—Lambton—Bkejwanong,41170,0.05110517367014816,0.10221034734029633,True
+45,110918,25028,1314,Laila Goodridge,Conservative,Alberta,Fort McMurray—Cold Lake,26342,0.04988231721205679,0.09976463442411354,True
+45,123382,35454,1728,Corey Hogan,Liberal,Alberta,Calgary Confederation,37182,0.04647410037114733,0.0929482007422947,True
+45,71337,406,8490,Angelo Iacono,Liberal,Quebec,Alfred-Pellan,8896,0.9543615107913669,0.09127697841726623,False
+45,88984,31092,1480,Patty Hajdu,Liberal,Ontario,Thunder Bay—Superior North,32572,0.04543779933685374,0.09087559867370754,True
+45,105918,24147,1100,Patrick Weiler,Liberal,British Columbia,West Vancouver—Sunshine Coast—Sea to Sky Country,25247,0.04356953301382342,0.08713906602764687,True
+45,123583,4748,216,Jake Sawatzky,Liberal,British Columbia,New Westminster—Burnaby—Maillardville,4964,0.043513295729250605,0.08702659145850122,False
+45,72029,44451,1961,Dan Albas,Conservative,British Columbia,Okanagan Lake West—South Kelowna,46412,0.042252003792122725,0.08450400758424548,True
+45,89000,18796,806,Bardish Chagger,Liberal,Ontario,Waterloo,19602,0.04111825323946536,0.08223650647893077,False
+45,119705,44572,1879,Leslie Church,Liberal,Ontario,Toronto—St. Paul's,46451,0.04045122817592732,0.08090245635185467,True
+45,123644,35517,1488,Gregor Robertson,Liberal,British Columbia,Vancouver Fraserview—South Burnaby,37005,0.04021078232671261,0.0804215646534252,True
+45,105623,51632,2073,Greg McLean,Conservative,Alberta,Calgary Centre,53705,0.03859975793687739,0.07719951587375473,True
+45,122559,1207,31389,Marianne Dandurand,Liberal,Quebec,Compton—Stanstead,32596,0.9629709166768928,0.07405816664621434,True
+45,88674,36418,1214,John Brassard,Conservative,Ontario,Barrie South—Innisfil,37632,0.032259778911564625,0.06451955782312924,True
+45,122753,635,19679,Tatiana Auguste,Liberal,Quebec,Terrebonne,20314,0.9687407699123757,0.06251846017524865,False
+45,88541,1827,58805,Luc Berthold,Conservative,Quebec,Mégantic—L'Érable—Lotbinière,60632,0.9698673967541892,0.06026520649162159,True
+45,122428,19103,565,Shannon Miedema,Liberal,Nova Scotia,Halifax,19668,0.028726865975188122,0.057453731950376286,False
+45,104977,286,9983,Élisabeth Brière,Liberal,Quebec,Sherbrooke,10269,0.9721491868731132,0.055701626253773506,False
+45,110572,30575,822,Yasir Naqvi,Liberal,Ontario,Ottawa Centre,31397,0.026180845303691434,0.05236169060738283,False
+45,88917,1466,38,John Nater,Conservative,Ontario,Perth—Wellington,1504,0.02526595744680851,0.05053191489361697,False
+45,122773,20628,523,Jennifer McKelvie,Liberal,Ontario,Ajax,21151,0.024726963264148267,0.0494539265282965,False
+45,89226,133405,3355,Garnett Genuis,Conservative,Alberta,Sherwood Park—Fort Saskatchewan,136760,0.024532026908452763,0.049064053816905484,True
+45,110339,9113,229,Shafqat Ali,Liberal,Ontario,Brampton—Chinguacousy Park,9342,0.024512952258616997,0.04902590451723399,False
+45,123556,7534,188,Jill McKnight,Liberal,British Columbia,Delta,7722,0.024346024346024345,0.048692048692048684,False
+45,105437,7714,184,Marcus Powlowski,Liberal,Ontario,Thunder Bay—Rainy River,7898,0.023297037224613827,0.046594074449227696,False
+45,105521,22972,480,Raquel Dancho,Conservative,Manitoba,Kildonan—St. Paul,23452,0.020467337540508272,0.04093467508101656,False
+45,1589,5865,114,Hedy Fry,Liberal,British Columbia,Vancouver Centre,5979,0.019066733567486203,0.038133467134972454,False
+45,122850,9033,173,Bruce Fanjoy,Liberal,Ontario,Carleton,9206,0.0187920921138388,0.03758418422767762,False
+45,122552,263,14572,Nathalie Provost,Liberal,Quebec,Châteauguay—Les Jardins-de-Napierville,14835,0.9822716548702393,0.03545669025952147,False
+45,25454,31563,569,Andrew Scheer,Conservative,Saskatchewan,Regina—Qu'Appelle,32132,0.017708203659902902,0.035416407319805776,False
+45,123027,24137,428,Kristina Tesser Derksen,Liberal,Ontario,Milton East—Halton Hills South,24565,0.017423163036841036,0.0348463260736821,False
+45,1827,16960,290,Scott Reid,Conservative,Ontario,Lanark—Frontenac,17250,0.01681159420289855,0.033623188405797144,False
+45,89449,35341,581,Gary Anandasangaree,Liberal,Ontario,Scarborough—Guildwood—Rouge Park,35922,0.016173932409108624,0.032347864818217276,False
+45,111025,83017,1362,Tamara Kronis,Conservative,British Columbia,Nanaimo—Ladysmith,84379,0.01614145699759419,0.032282913995188345,True
+45,110459,9323,142,Jenna Sudds,Liberal,Ontario,Kanata,9465,0.015002641310089805,0.030005282620179652,False
+45,59235,24625,337,Blake Richards,Conservative,Alberta,Airdrie—Cochrane,24962,0.013500520791603236,0.027001041583206487,False
+45,122473,1341,100943,Guillaume Deschênes-Thériault,Liberal,New Brunswick,Madawaska—Restigouche,102284,0.9868894450744985,0.02622110985100301,True
+45,122533,736,60449,Abdelhaq Sari,Liberal,Quebec,Bourassa,61185,0.9879709079022636,0.024058184195472787,False
+45,122539,169,14115,Louis Villeneuve,Liberal,Quebec,Brome—Missisquoi,14284,0.9881685802296275,0.023662839540744995,False
+45,88369,27233,316,Richard Bragdon,Conservative,New Brunswick,Tobique—Mactaquac,27549,0.011470470797488112,0.022940941594976172,False
+45,123665,12354,143,Will Greaves,Liberal,British Columbia,Victoria,12497,0.011442746259102184,0.022885492518204376,False
+45,123192,26658,302,Chi Nguyen,Liberal,Ontario,Spadina—Harbourfront,26960,0.011201780415430266,0.02240356083086048,False
+45,122994,34607,392,Matt Strauss,Conservative,Ontario,Kitchener South—Hespeler,34999,0.011200320009143118,0.022400640018286233,False
+45,122913,92539,898,Andrew Lawton,Conservative,Ontario,Elgin—St. Thomas—London South,93437,0.00961075376991984,0.019221507539839644,False
+45,100521,65,6892,Richard Martel,Conservative,Quebec,Chicoutimi—Le Fjord,6957,0.9906568923386517,0.018686215322696542,False
+45,88827,22618,207,Peter Fragiskatos,Liberal,Ontario,London Centre,22825,0.009069003285870755,0.018138006571741472,False
+45,59325,34547,316,Don Davies,NDP,British Columbia,Vancouver Kingsway,34863,0.009064050712790064,0.01812810142558008,False
+45,105070,28429,250,Alex Ruff,Conservative,Ontario,Bruce—Grey—Owen Sound,28679,0.008717179817985286,0.01743435963597062,False
+45,88934,19924,157,Chris Bittle,Liberal,Ontario,St. Catharines,20081,0.007818335740251979,0.01563667148050396,False
+45,123229,10758,73,Evan Solomon,Liberal,Ontario,Toronto Centre,10831,0.006739913212076447,0.013479826424152908,False
+45,105340,18747,124,Scott Aitchison,Conservative,Ontario,Parry Sound—Muskoka,18871,0.006570928938583011,0.013141857877166041,False
+45,88394,95,16358,Stéphane Lauzon,Liberal,Quebec,Argenteuil—Papineau—Des Collines,16453,0.9942259770254664,0.01154804594906711,False
+45,105689,33348,189,Heather McPherson,NDP,Alberta,Edmonton Strathcona,33537,0.005635566687539136,0.011271133375078235,False
+45,89289,78796,422,Brad Vis,Conservative,British Columbia,Mission—Matsqui—Abbotsford,79218,0.005327072130071449,0.010654144260142884,False
+45,71762,38156,192,Costas Menegakis,Conservative,Ontario,Aurora—Oak Ridges—Richmond Hill,38348,0.005006780014603108,0.01001356002920617,False
+45,123092,17006,77,Sima Acan,Liberal,Ontario,Oakville West,17083,0.004507405022537025,0.009014810045074095,False
+45,105863,58384,263,Helena Konanz,Conservative,British Columbia,Similkameen—South Okanagan—West Kootenay,58647,0.0044844578580319535,0.008968915716063952,False
+45,122419,9023,39,Alana Hirtle,Liberal,Nova Scotia,Cumberland—Colchester,9062,0.004303685720591481,0.008607371441182954,False
+45,88601,132,32541,Linda Lapointe,Liberal,Quebec,Rivière-des-Mille-Îles,32673,0.9959599669451841,0.008080066109631856,False
+45,123552,40776,138,Jeff Kibble,Conservative,British Columbia,Cowichan—Malahat—Langford,40914,0.003372928581903505,0.006745857163807045,False
+45,102275,33282,99,Michael Barrett,Conservative,Ontario,Leeds—Grenville—Thousand Islands—Rideau Lakes,33381,0.0029657589646805067,0.005931517929360974,False
+45,110454,24011,71,Shelby Kramp-Neuman,Conservative,Ontario,Hastings—Lennox and Addington—Tyendinaga,24082,0.002948260111286438,0.005896520222572921,False
+45,122668,58,20941,Bienvenu-Olivier Ntumba,Liberal,Quebec,Mont-Saint-Bruno—L'Acadie,20999,0.9972379637125578,0.005524072574884409,False
+45,110791,9791,27,Buckley Belanger,Liberal,Saskatchewan,Desnethé—Missinippi—Churchill River,9818,0.002750050926869016,0.00550010185373806,False
+45,87121,35801,95,Leah Gazan,NDP,Manitoba,Winnipeg Centre,35896,0.002646534432805884,0.005293068865611761,False
+45,141713,6624,15,Doly Begum,Liberal,Ontario,Scarborough Southwest,6639,0.0022593764121102574,0.00451875282422054,False
+45,63908,31,14671,Bernard Généreux,Conservative,Quebec,Côte-du-Sud—Rivière-du-Loup—Kataskomiq—Témiscouata,14702,0.9978914433410421,0.004217113317915855,False
+45,88810,9617,20,Tim Louis,Liberal,Ontario,Kitchener—Conestoga,9637,0.0020753346477119434,0.004150669295423848,False
+45,122959,29162,59,John-Paul Danko,Liberal,Ontario,Hamilton West—Ancaster—Dundas,29221,0.002019095855720201,0.004038191711440375,False
+45,122443,25533,46,Jessica Fancy,Liberal,Nova Scotia,South Shore—St. Margarets,25579,0.0017983502091559482,0.003596700418311949,False
+45,59293,9484,17,Ron McKinnon,Liberal,British Columbia,Coquitlam—Port Coquitlam,9501,0.001789285338385433,0.0035785706767709202,False
+45,88849,9757,17,Iqra Khalid,Liberal,Ontario,Mississauga—Erin Mills,9774,0.0017393083691426233,0.0034786167382852007,False
+45,118689,22911,37,Jamil Jivani,Conservative,Ontario,Bowmanville—Oshawa North,22948,0.00161234094474464,0.0032246818894893226,False
+45,105045,15592,25,Maninder Sidhu,Liberal,Ontario,Brampton East,15617,0.0016008196196452584,0.00320163923929051,False
+45,104669,60,37574,Yves-François Blanchet,Bloc Québécois,Quebec,Beloeil—Chambly,37634,0.9984056969761386,0.003188606047722864,False
+45,89171,5766,8,Eleanor Olszewski,Liberal,Alberta,Edmonton Centre,5774,0.0013855213023900243,0.002771042604780005,False
+45,105082,21171,28,Dave Epp,Conservative,Ontario,Chatham-Kent—Leamington,21199,0.0013208170196707392,0.0026416340393414783,False
+45,114349,22255,28,Charles Sousa,Liberal,Ontario,Mississauga—Lakeshore,22283,0.0012565632993762062,0.0025131265987523577,False
+45,110373,15936,18,Michael Coteau,Liberal,Ontario,Scarborough—Woburn,15954,0.0011282437006393381,0.002256487401278706,False
+45,105422,30430,31,Eric Duncan,Conservative,Ontario,Stormont—Dundas—Glengarry,30461,0.001017694757230557,0.002035389514461139,False
+45,111007,63558,64,Frank Caputo,Conservative,British Columbia,Kamloops—Thompson—Nicola,63622,0.0010059413410455503,0.0020118826820910707,False
+45,110800,24076,24,Fraser Tolmie,Conservative,Saskatchewan,Moose Jaw—Lake Centre—Lanigan,24100,0.000995850622406639,0.001991701244813293,False
+45,122389,28186,26,Jonathan Rowe,Conservative,Newfoundland and Labrador,The Eastern Peninsulas,28212,0.0009215936480930101,0.001843187296186044,False
+45,105774,57500,51,Tamara Jansen,Conservative,British Columbia,Cloverdale—Langley City,57551,0.0008861705270108252,0.0017723410540216866,False
+45,88802,54448,44,Mark Gerretsen,Liberal,Ontario,Kingston and the Islands,54492,0.0008074579754826397,0.001614915950965301,False
+45,123520,10767,7,Wade Chang,Liberal,British Columbia,Burnaby Central,10774,0.0006497122702803044,0.0012994245405606453,False
+45,88698,49521,21,Ruby Sahota,Liberal,Ontario,Brampton North—Caledon,49542,0.00042388276613782245,0.0008477655322756128,False
+45,110649,31194,10,Adam Chambers,Conservative,Ontario,Simcoe North,31204,0.00032047173439302655,0.0006409434687860704,False
+45,88605,22,75314,Rhéal Éloi Fortin,Bloc Québécois,Quebec,Rivière-du-Nord,75336,0.9997079749389403,0.0005840501221194838,False
+45,58841,39911,11,Kyle Seeback,Conservative,Ontario,Dufferin—Caledon,39922,0.00027553729773057464,0.0005510745954611096,False
+45,105291,27238,7,Philip Lawrence,Conservative,Ontario,Northumberland—Clarke,27245,0.0002569278766746192,0.0005138557533492794,False
+45,123248,43365,10,Michael Guglielmin,Conservative,Ontario,Vaughan—Woodbridge,43375,0.00023054755043227666,0.0004610951008645614,False
+45,105630,35503,1,Jasraj Hallan,Conservative,Alberta,Calgary East,35504,2.8165840468679586e-05,5.63316809373271e-05,False
+45,30552,524406,12,Kevin Lamoureux,Liberal,Manitoba,Winnipeg North,524418,2.2882509753669782e-05,4.576501950737111e-05,False
+45,110665,70010,1,Melissa Lantsman,Conservative,Ontario,Thornhill,70011,1.4283469740469355e-05,2.856693948094513e-05,False
+45,376,0,32284,Mario Beaulieu,Bloc Québécois,Quebec,La Pointe-de-l'Île,32284,1.0,0.0,False
+45,413,0,1818,Louis Plamondon,Bloc Québécois,Quebec,Bécancour—Nicolet—Saurel—Alnôbak,1818,1.0,0.0,False
+45,1422,6516,0,Gurbux Saini,Liberal,British Columbia,Fleetwood—Port Kells,6516,0.0,0.0,False
+45,1787,21524,0,Judy A. Sgro,Liberal,Ontario,Humber River—Black Creek,21524,0.0,0.0,False
+45,1809,45540,0,Cheryl Gallant,Conservative,Ontario,Algonquin—Renfrew—Pembroke,45540,0.0,0.0,False
+45,3306,38421,0,Dan Mazier,Conservative,Manitoba,Riding Mountain,38421,0.0,0.0,False
+45,17210,13665,0,Rob Moore,Conservative,New Brunswick,Fundy Royal,13665,0.0,0.0,False
+45,25446,12525,0,Dean Allison,Conservative,Ontario,Niagara West,12525,0.0,0.0,False
+45,25475,58143,0,James Bezan,Conservative,Manitoba,Selkirk—Interlake—Eastman,58143,0.0,0.0,False
+45,30330,12627,0,Tony Baldinelli,Conservative,Ontario,Niagara Falls—Niagara-on-the-Lake,12627,0.0,0.0,False
+45,30645,8504,0,Tim Uppal,Conservative,Alberta,Edmonton Gateway,8504,0.0,0.0,False
+45,31098,18999,0,Sukh Dhaliwal,Liberal,British Columbia,Surrey Newton,18999,0.0,0.0,False
+45,31119,4402,0,Terry Duguid,Liberal,Manitoba,Winnipeg South,4402,0.0,0.0,False
+45,35315,0,79252,Claude DeBellefeuille,Bloc Québécois,Quebec,Vallée-du-Haut-Saint-Laurent,79252,1.0,0.0,False
+45,35397,0,20632,Jacques Gourde,Conservative,Quebec,Lévis—Lotbinière,20632,1.0,0.0,False
+45,35600,6431,0,Ben Lobb,Conservative,Ontario,Huron—Bruce,6431,0.0,0.0,False
+45,35857,13345,0,Mike Lake,Conservative,Alberta,Leduc—Wetaskiwin,13345,0.0,0.0,False
+45,35886,7590,0,Chris Warkentin,Conservative,Alberta,Grande Prairie,7590,0.0,0.0,False
+45,35897,43488,0,Blaine Calkins,Conservative,Alberta,Ponoka—Didsbury,43488,0.0,0.0,False
+45,58757,0,40722,Eric Lefebvre,Conservative,Quebec,Richmond—Arthabaska—des-Sources,40722,1.0,0.0,False
+45,58775,0,14937,Alexandre Boulerice,Independent,Quebec,Rosemont—La Petite-Patrie,14937,1.0,0.0,False
+45,59148,16917,0,Randy Hoback,Conservative,Saskatchewan,Prince Albert,16917,0.0,0.0,False
+45,59156,31707,0,Kelly Block,Conservative,Saskatchewan,Carlton Trail—Eagle Creek,31707,0.0,0.0,False
+45,59294,5490,0,Zoe Royer,Liberal,British Columbia,Port Moody—Coquitlam,5490,0.0,0.0,False
+45,71454,0,31852,Pierre Paul-Hus,Conservative,Quebec,Charlesbourg—Haute-Saint-Charles,31852,1.0,0.0,False
+45,71692,17649,0,Peter Fonseca,Liberal,Ontario,Mississauga East—Cooksville,17649,0.0,0.0,False
+45,71902,70325,0,Michelle Rempel Garner,Conservative,Alberta,Calgary Nose Hill,70325,0.0,0.0,False
+45,71986,7522,0,Mark Strahl,Conservative,British Columbia,Chilliwack—Hope,7522,0.0,0.0,False
+45,72035,17707,0,Bob Zimmer,Conservative,British Columbia,Prince George—Peace River—Northern Rockies,17707,0.0,0.0,False
+45,84672,28945,0,Ted Falk,Conservative,Manitoba,Provencher,28945,0.0,0.0,False
+45,84882,4068,0,Corey Tochor,Conservative,Saskatchewan,Saskatoon East,4068,0.0,0.0,False
+45,86261,28085,0,John Barlow,Conservative,Alberta,Foothills,28085,0.0,0.0,False
+45,88308,11319,0,Robert Morrissey,Liberal,Prince Edward Island,Egmont,11319,0.0,0.0,False
+45,88323,1943,0,Darren Fisher,Liberal,Nova Scotia,Dartmouth—Cole Harbour,1943,0.0,0.0,False
+45,88368,27087,0,Wayne Long,Liberal,New Brunswick,Saint John—Kennebecasis,27087,0.0,0.0,False
+45,88418,0,102431,Yves Perron,Bloc Québécois,Quebec,Berthier—Maskinongé,102431,1.0,0.0,False
+45,88422,0,85234,Xavier Barsalou-Duval,Bloc Québécois,Quebec,Pierre-Boucher—Les Patriotes—Verchères,85234,1.0,0.0,False
+45,88485,0,58804,Gabriel Ste-Marie,Bloc Québécois,Quebec,Joliette—Manawan,58804,1.0,0.0,False
+45,88538,0,53873,Marilène Gill,Bloc Québécois,Quebec,Côte-Nord—Kawawachikamach—Nitassinan,53873,1.0,0.0,False
+45,88552,0,29973,Luc Thériault,Bloc Québécois,Quebec,Montcalm,29973,1.0,0.0,False
+45,88687,5295,0,Nathaniel Erskine-Smith,Liberal,Ontario,Beaches—East York,5295,0.0,0.0,False
+45,88703,11384,0,Sonia Sidhu,Liberal,Ontario,Brampton South,11384,0.0,0.0,False
+45,88721,32171,0,Julie Dzerowicz,Liberal,Ontario,Davenport,32171,0.0,0.0,False
+45,88748,11125,0,James Maloney,Liberal,Ontario,Etobicoke—Lakeshore,11125,0.0,0.0,False
+45,88770,26961,0,Jamie Schmale,Conservative,Ontario,Haliburton—Kawartha Lakes,26961,0.0,0.0,False
+45,88944,5010,0,Terry Sheehan,Liberal,Ontario,Sault Ste. Marie—Algoma,5010,0.0,0.0,False
+45,88950,9356,0,Salma Zahid,Liberal,Ontario,Scarborough Centre—Don Valley East,9356,0.0,0.0,False
+45,88953,153,0,Shaun Chen,Liberal,Ontario,Scarborough North,153,0.0,0.0,False
+45,88958,20210,0,Leslyn Lewis,Conservative,Ontario,Haldimand—Norfolk,20210,0.0,0.0,False
+45,88961,195,0,Bill Blair,Liberal,Ontario,Scarborough Southwest,195,0.0,0.0,False
+45,89010,7779,0,Ali Ehsassi,Liberal,Ontario,Willowdale,7779,0.0,0.0,False
+45,89027,13542,0,Doug Eyolfson,Liberal,Manitoba,Winnipeg West,13542,0.0,0.0,False
+45,89080,12862,0,Michael Kram,Conservative,Saskatchewan,Regina—Wascana,12862,0.0,0.0,False
+45,89084,11165,0,Kevin Waugh,Conservative,Saskatchewan,Saskatoon South,11165,0.0,0.0,False
+45,89098,28048,0,Cathay Wagantall,Conservative,Saskatchewan,Yorkton—Melville,28048,0.0,0.0,False
+45,89130,50658,0,Pat Kelly,Conservative,Alberta,Calgary Crowfoot,50658,0.0,0.0,False
+45,89150,16607,0,Kerry Diotte,Conservative,Alberta,Edmonton Griesbach,16607,0.0,0.0,False
+45,89156,31345,0,Ziad Aboultaif,Conservative,Alberta,Edmonton Manning,31345,0.0,0.0,False
+45,89167,2177,0,Matt Jeneroux,Liberal,Alberta,Edmonton Riverbend,2177,0.0,0.0,False
+45,89179,51849,0,Kelly McCauley,Conservative,Alberta,Edmonton West,51849,0.0,0.0,False
+45,89198,31888,0,Shannon Stubbs,Conservative,Alberta,Lakeland,31888,0.0,0.0,False
+45,89200,34415,0,Rachael Thomas,Conservative,Alberta,Lethbridge,34415,0.0,0.0,False
+45,89211,43697,0,Arnold Viersen,Conservative,Alberta,Peace River—Westlock,43697,0.0,0.0,False
+45,89219,41463,0,Michael Cooper,Conservative,Alberta,St. Albert—Sturgeon River,41463,0.0,0.0,False
+45,89236,4458,0,Terry Beech,Liberal,British Columbia,Burnaby North—Seymour,4458,0.0,0.0,False
+45,89249,37810,0,Todd Doherty,Conservative,British Columbia,Cariboo—Prince George—Omineca,37810,0.0,0.0,False
+45,89259,26802,0,Scott Anderson,Conservative,British Columbia,Vernon—Lake Country—Monashee,26802,0.0,0.0,False
+45,89263,74316,0,Gord Johns,NDP,British Columbia,Courtenay—Alberni,74316,0.0,0.0,False
+45,89279,4668,0,Stephen Fuhr,Liberal,British Columbia,Kelowna,4668,0.0,0.0,False
+45,89294,28443,0,Mel Arnold,Conservative,British Columbia,Kamloops—Shuswap—Central Rockies,28443,0.0,0.0,False
+45,89339,11490,0,Randeep Sarai,Liberal,British Columbia,Surrey Centre,11490,0.0,0.0,False
+45,89346,68049,0,Jenny Kwan,NDP,British Columbia,Vancouver East,68049,0.0,0.0,False
+45,89407,0,8506,Joël Godin,Conservative,Quebec,Saint-Augustin—Portneuf—Jacques-Cartier,8506,1.0,0.0,False
+45,89464,7722,0,Rebecca Chartrand,Liberal,Manitoba,Churchill—Keewatinook Aski,7722,0.0,0.0,False
+45,94305,15713,0,Glen Motz,Conservative,Alberta,Medicine Hat—Cardston—Warner,15713,0.0,0.0,False
+45,98079,35603,0,Dane Lloyd,Conservative,Alberta,Parkland,35603,0.0,0.0,False
+45,98747,2932,0,Jean Yip,Liberal,Ontario,Scarborough—Agincourt,2932,0.0,0.0,False
+45,98749,19098,0,Rosemarie Falk,Conservative,Saskatchewan,Battlefords—Lloydminster—Meadow Lake,19098,0.0,0.0,False
+45,102653,19113,0,Scot Davidson,Conservative,Ontario,York—South Simcoe,19113,0.0,0.0,False
+45,104531,16857,0,Mike Kelloway,Liberal,Nova Scotia,Sydney—Glace Bay,16857,0.0,0.0,False
+45,104571,15443,0,Jaime Battiste,Liberal,Nova Scotia,Cape Breton—Canso—Antigonish,15443,0.0,0.0,False
+45,104630,0,71260,Sébastien Lemire,Bloc Québécois,Quebec,Abitibi—Témiscamingue,71260,1.0,0.0,False
+45,104705,0,48965,Maxime Blanchette-Joncas,Bloc Québécois,Quebec,Rimouski-Neigette—Mitis—Matapédia—Les Basques,48965,1.0,0.0,False
+45,104741,0,70154,Martin Champoux,Bloc Québécois,Quebec,Drummond,70154,1.0,0.0,False
+45,104773,0,84743,Mario Simard,Bloc Québécois,Quebec,Jonquière—Hébertville—Pays-des-Bleuets,84743,1.0,0.0,False
+45,104786,0,59266,Alexis Brunelle-Duceppe,Bloc Québécois,Quebec,Lac-Saint-Jean,59266,1.0,0.0,False
+45,104806,0,37168,Marie-Hélène Gaudreau,Bloc Québécois,Quebec,Laurentides—Labelle,37168,1.0,0.0,False
+45,104944,0,64702,Simon-Pierre Savard-Tremblay,Independent,Quebec,Saint-Hyacinthe—Bagot—Acton,64702,1.0,0.0,False
+45,104947,0,60019,Christine Normandin,Bloc Québécois,Quebec,Saint-Jean,60019,1.0,0.0,False
+45,104973,0,103545,Andréanne Larouche,Bloc Québécois,Quebec,Shefford,103545,1.0,0.0,False
+45,105031,11434,0,Doug Shipley,Conservative,Ontario,Barrie—Springwater—Oro-Medonte,11434,0.0,0.0,False
+45,105052,30961,0,Arpan Khanna,Conservative,Ontario,Oxford,30961,0.0,0.0,False
+45,105088,18016,0,Michael Ma,Liberal,Ontario,Markham—Unionville,18016,0.0,0.0,False
+45,105120,13416,0,Chris Lewis,Conservative,Ontario,Essex,13416,0.0,0.0,False
+45,105186,22977,0,Eric Melillo,Conservative,Ontario,Kenora—Kiiwetinoong,22977,0.0,0.0,False
+45,105191,17336,0,Anna Roberts,Conservative,Ontario,King—Vaughan,17336,0.0,0.0,False
+45,105210,16556,0,Lianne Rood,Conservative,Ontario,Middlesex—London,16556,0.0,0.0,False
+45,105229,2465,0,Helena Jaczek,Liberal,Ontario,Markham—Stouffville,2465,0.0,0.0,False
+45,105410,6727,0,Terry Dowdall,Conservative,Ontario,Simcoe—Grey,6727,0.0,0.0,False
+45,105480,97741,0,Ryan Turnbull,Liberal,Ontario,Whitby,97741,0.0,0.0,False
+45,105559,47130,0,Jeremy Patzer,Conservative,Saskatchewan,Swift Current—Grasslands—Kindersley,47130,0.0,0.0,False
+45,105581,39281,0,Warren Steinley,Conservative,Saskatchewan,Regina—Lewvan,39281,0.0,0.0,False
+45,105598,55519,0,Brad Redekopp,Conservative,Saskatchewan,Saskatoon West,55519,0.0,0.0,False
+45,105614,2939,0,Damien Kurek,Conservative,Alberta,Battle River—Crowfoot,2939,0.0,0.0,False
+45,105807,3078,0,Rob Morrison,Conservative,British Columbia,Columbia—Kootenay—Southern Rockies,3078,0.0,0.0,False
+45,105811,29435,0,Tako Van Popta,Conservative,British Columbia,Langley Township—Fraser Heights,29435,0.0,0.0,False
+45,107294,0,5587,Daniel Gobeil,Liberal,Quebec,Chicoutimi—Le Fjord,5587,1.0,0.0,False
+45,108395,46446,0,Branden Leslie,Conservative,Manitoba,Portage—Lisgar,46446,0.0,0.0,False
+45,109867,10542,0,Clifford Small,Conservative,Newfoundland and Labrador,Coast of Bays—Central—Notre Dame,10542,0.0,0.0,False
+45,109872,47967,0,Carol Anstey,Conservative,Newfoundland and Labrador,Long Range Mountains,47967,0.0,0.0,False
+45,109877,7398,0,Joanne Thompson,Liberal,Newfoundland and Labrador,St. John's East,7398,0.0,0.0,False
+45,109891,5825,0,Heath MacDonald,Liberal,Prince Edward Island,Malpeque,5825,0.0,0.0,False
+45,110009,0,16666,Dominique Vien,Conservative,Quebec,Bellechasse—Les Etchemins—Lévis,16666,1.0,0.0,False
+45,110189,0,145458,Jean-Denis Garon,Bloc Québécois,Quebec,Mirabel,145458,1.0,0.0,False
+45,110354,46636,0,Larry Brock,Conservative,Ontario,Brantford—Brant South,46636,0.0,0.0,False
+45,110365,45448,0,Connie Cody,Conservative,Ontario,Cambridge,45448,0.0,0.0,False
+45,110415,15597,0,Dan Muys,Conservative,Ontario,Flamborough—Glanbrook—Brant North,15597,0.0,0.0,False
+45,110441,28241,0,Ned Kuruc,Conservative,Ontario,Hamilton East—Stoney Creek,28241,0.0,0.0,False
+45,110534,3551,0,Iqwinder Gaheer,Liberal,Ontario,Mississauga—Malton,3551,0.0,0.0,False
+45,110706,10661,0,Kathy Borrelli,Conservative,Ontario,Windsor—Tecumseh—Lakeshore,10661,0.0,0.0,False
+45,111067,14989,0,Parm Bains,Liberal,British Columbia,Richmond East—Steveston,14989,0.0,0.0,False
+45,111116,23890,0,Lori Idlout,Liberal,Nunavut,Nunavut,23890,0.0,0.0,False
+45,116022,20634,0,Shuvaloy Majumdar,Conservative,Alberta,Calgary Heritage,20634,0.0,0.0,False
+45,119991,13225,0,Colin Reynolds,Conservative,Manitoba,Elmwood—Transcona,13225,0.0,0.0,False
+45,122369,2571,0,Paul Connors,Liberal,Newfoundland and Labrador,Avalon,2571,0.0,0.0,False
+45,122375,10020,0,Tom Osborne,Liberal,Newfoundland and Labrador,Cape Spear—Mount Pearl—Paradise,10020,0.0,0.0,False
+45,122380,4701,0,Philip Earle,Liberal,Newfoundland and Labrador,Labrador,4701,0.0,0.0,False
+45,122394,15249,0,Kent MacDonald,Liberal,Prince Edward Island,Cardigan,15249,0.0,0.0,False
+45,122476,12706,0,Mike Dawson,Conservative,New Brunswick,Miramichi—Grand Lake,12706,0.0,0.0,False
+45,122507,0,30960,Jason Groleau,Conservative,Quebec,Beauce,30960,1.0,0.0,False
+45,122518,0,48829,Steeve Lavoie,Liberal,Quebec,Beauport—Limoilou,48829,1.0,0.0,False
+45,122579,0,70191,Alexis Deschênes,Bloc Québécois,Quebec,Gaspésie—Les Îles-de-la-Madeleine—Listuguj,70191,1.0,0.0,False
+45,122587,0,5150,Marie-Gabrielle Ménard,Liberal,Quebec,Hochelaga—Rosemont-Est,5150,1.0,0.0,False
+45,122646,0,6630,Natilien Joseph,Liberal,Quebec,Longueuil—Saint-Hubert,6630,1.0,0.0,False
+45,122678,0,62366,Gabriel Hardy,Conservative,Quebec,Montmorency—Charlevoix,62366,1.0,0.0,False
+45,122709,0,70766,Patrick Bonin,Bloc Québécois,Quebec,Repentigny,70766,1.0,0.0,False
+45,122788,9125,0,Chris Malette,Liberal,Ontario,Bay of Quinte,9125,0.0,0.0,False
+45,122801,2356,0,Amandeep Sodhi,Liberal,Ontario,Brampton Centre,2356,0.0,0.0,False
+45,122825,18685,0,Amarjeet Gill,Conservative,Ontario,Brampton West,18685,0.0,0.0,False
+45,122899,29378,0,Maggie Chi,Liberal,Ontario,Don Valley North,29378,0.0,0.0,False
+45,122911,12313,0,Vince Gasparro,Liberal,Ontario,Eglinton—Lawrence,12313,0.0,0.0,False
+45,122925,7026,0,John Zerucelli,Liberal,Ontario,Etobicoke North,7026,0.0,0.0,False
+45,122946,8150,0,Aslam Rana,Liberal,Ontario,Hamilton Centre,8150,0.0,0.0,False
+45,122988,39245,0,Kelly DeRidder,Conservative,Ontario,Kitchener Centre,39245,0.0,0.0,False
+45,123006,28887,0,Kurt Holman,Conservative,Ontario,London—Fanshawe,28887,0.0,0.0,False
+45,123019,25380,0,Tim Hodgson,Liberal,Ontario,Markham—Thornhill,25380,0.0,0.0,False
+45,123060,45370,0,Sandra Cobena,Conservative,Ontario,Newmarket—Aurora,45370,0.0,0.0,False
+45,123073,33946,0,Fred Davies,Conservative,Ontario,Niagara South,33946,0.0,0.0,False
+45,123104,62312,0,Rhonda Kirkland,Conservative,Ontario,Oshawa,62312,0.0,0.0,False
+45,123133,5598,0,Emma Harrison,Liberal,Ontario,Peterborough,5598,0.0,0.0,False
+45,123141,28178,0,Juanita Nathan,Liberal,Ontario,Pickering—Brooklin,28178,0.0,0.0,False
+45,123153,47532,0,Vincent Ho,Conservative,Ontario,Richmond Hill South,47532,0.0,0.0,False
+45,123272,39965,0,Harb Gill,Conservative,Ontario,Windsor West,39965,0.0,0.0,False
+45,123276,35887,0,Roman Baber,Conservative,Ontario,North York,35887,0.0,0.0,False
+45,123282,61712,0,Jacob Mantle,Conservative,Ontario,York—Durham,61712,0.0,0.0,False
+45,123287,47831,0,Grant Jackson,Conservative,Manitoba,Brandon—Souris,47831,0.0,0.0,False
+45,123361,23205,0,Steven Bonk,Conservative,Saskatchewan,Souris—Moose Mountain,23205,0.0,0.0,False
+45,123372,32729,0,David Bexte,Conservative,Alberta,Bow River,32729,0.0,0.0,False
+45,123401,8152,0,Dalwinder Gill,Conservative,Alberta,Calgary McKnight,8152,0.0,0.0,False
+45,123415,17024,0,David McKenzie,Conservative,Alberta,Calgary Signal Hill,17024,0.0,0.0,False
+45,123418,10249,0,Amanpreet Gill,Conservative,Alberta,Calgary Skyview,10249,0.0,0.0,False
+45,123447,32286,0,Billy Morin,Conservative,Alberta,Edmonton Northwest,32286,0.0,0.0,False
+45,123455,18828,0,Jagsharan Singh Mahal,Conservative,Alberta,Edmonton Southeast,18828,0.0,0.0,False
+45,123500,14468,0,Burton Bailey,Conservative,Alberta,Red Deer,14468,0.0,0.0,False
+45,123513,25972,0,William Stevenson,Conservative,Alberta,Yellowhead,25972,0.0,0.0,False
+45,123517,26656,0,Sukhman Gill,Conservative,British Columbia,Abbotsford—South Langley,26656,0.0,0.0,False
+45,123586,20503,0,Aaron Gunn,Conservative,British Columbia,North Island—Powell River,20503,0.0,0.0,False
+45,123608,23089,0,Chak Au,Conservative,British Columbia,Richmond Centre—Marpole,23089,0.0,0.0,False
+45,123622,44121,0,Ellis Ross,Conservative,British Columbia,Skeena—Bulkley Valley,44121,0.0,0.0,False
+45,123625,11287,0,Ernie Klassen,Liberal,British Columbia,South Surrey—White Rock,11287,0.0,0.0,False
+45,123653,29492,0,Wade Grant,Liberal,British Columbia,Vancouver Quadra,29492,0.0,0.0,False
+45,142763,159,0,Tanveer Shahnawaz,Liberal,Ontario,Beaches—East York,159,0.0,0.0,False
+45,142764,2384,0,Braeden Caley,Liberal,British Columbia,North Vancouver—Capilano,2384,0.0,0.0,False

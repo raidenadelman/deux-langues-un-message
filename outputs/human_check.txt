@@ -1,0 +1,11 @@
+Human vs AI labels on 50 paragraphs:
+  attack     same answer 100% (95% interval 93% to 100%), kappa 1.00 (human yes 14, AI yes 14)
+
+ATTACK WORD LIST vs THE HUMAN LABELS
+text spoken  n  yes_labels  found  correct  precision  p_low  p_high  recall  r_low  r_high
+  en    all 50          14     10        9       0.90   0.60    0.98    0.64   0.39    0.84
+  en     EN 25           7      5        4       0.80   0.38    0.96    0.57   0.25    0.84
+  en     FR 25           7      5        5       1.00   0.57    1.00    0.71   0.36    0.92
+  fr    all 50          14      9        8       0.89   0.56    0.98    0.57   0.33    0.79
+  fr     EN 25           7      4        3       0.75   0.30    0.95    0.43   0.16    0.75
+  fr     FR 25           7      5        5       1.00   0.57    1.00    0.71   0.36    0.92

@@ -1,0 +1,37 @@
+hypothesis,measure,version,effect,se,low,high,mps,n,raw_rate_english,raw_rate_french,group
+H1,quebec,main,6.5019,1.0491,4.365,8.6388,33,30227,1.3448,14.625,Quebec MPs
+H1,quebec,french_file,6.597,1.0201,4.5192,8.6748,33,30227,,,Quebec MPs
+H1,quebec,same_speech,2.7131,0.58422,1.523,3.9031,33,6377,,,Quebec MPs
+H2,canadians,main,-4.0441,1.2745,-6.6401,-1.4481,33,30227,30.184,19.086,Quebec MPs
+H2,canadians,french_file,-5.5452,1.1882,-7.9655,-3.1249,33,30227,,,Quebec MPs
+H2,canadians,same_speech,-2.3192,1.4281,-5.2283,0.58981,33,6377,,,Quebec MPs
+H3,provinces,main,0.36366,0.47664,-0.60723,1.3345,33,30227,5.8692,6.5233,Quebec MPs
+H3,provinces,french_file,0.030191,0.49176,-0.9715,1.0319,33,30227,,,Quebec MPs
+H3,provinces,same_speech,-0.48085,0.90441,-2.3231,1.3614,33,6377,,,Quebec MPs
+H4,attack,main,-3.7727,1.8147,-7.4693,-0.076241,33,30227,19.832,23.558,Quebec MPs
+H4,attack,french_file,-5.0213,1.8295,-8.7479,-1.2947,33,30227,,,Quebec MPs
+H4,attack,same_speech,-1.784,1.0128,-3.8471,0.27897,33,6377,,,Quebec MPs
+H1,quebec,main,8.748,1.057,6.6423,10.854,76,1.0369e+05,0.75383,11.566,Other MPs
+H1,quebec,french_file,8.4193,1.0854,6.2571,10.581,76,1.0369e+05,,,Other MPs
+H1,quebec,same_speech,4.0461,1.0397,1.9745,6.1177,75,15537,,,Other MPs
+H2,canadians,main,-6.3494,1.3457,-9.0301,-3.6687,76,1.0369e+05,19.767,16.312,Other MPs
+H2,canadians,french_file,-8.3262,1.2454,-10.807,-5.8452,76,1.0369e+05,,,Other MPs
+H2,canadians,same_speech,-5.0074,1.1601,-7.3189,-2.6959,75,15537,,,Other MPs
+H3,provinces,main,1.2492,0.4478,0.35717,2.1413,76,1.0369e+05,4.3057,6.1542,Other MPs
+H3,provinces,french_file,1.3025,0.41149,0.48275,2.1222,76,1.0369e+05,,,Other MPs
+H3,provinces,same_speech,-0.91229,0.45103,-1.811,-0.013594,75,15537,,,Other MPs
+H4,attack,main,-7.359,1.002,-9.3552,-5.3628,76,1.0369e+05,29.783,18.99,Other MPs
+H4,attack,french_file,-8.877,0.77366,-10.418,-7.3358,76,1.0369e+05,,,Other MPs
+H4,attack,same_speech,-3.7639,0.75146,-5.2612,-2.2666,75,15537,,,Other MPs
+H1,quebec,main,-2.2461,1.4893,-5.2046,0.7125,,,,,Gap
+H1,quebec,french_file,-1.8223,1.4895,-4.7797,1.1351,,,,,Gap
+H1,quebec,same_speech,-1.333,1.1926,-3.6979,1.0319,,,,,Gap
+H2,canadians,main,2.3053,1.8534,-1.3749,5.9855,,,,,Gap
+H2,canadians,french_file,2.781,1.7213,-0.63715,6.1991,,,,,Gap
+H2,canadians,same_speech,2.6882,1.8399,-0.97782,6.3542,,,,,Gap
+H3,provinces,main,-0.88557,0.654,-2.1859,0.41472,,,,,Gap
+H3,provinces,french_file,-1.2723,0.64121,-2.5492,0.004668,,,,,Gap
+H3,provinces,same_speech,0.43144,1.0106,-1.5999,2.4628,,,,,Gap
+H4,attack,main,3.5863,2.073,-0.57277,7.7453,,,,,Gap
+H4,attack,french_file,3.8557,1.9864,-0.14793,7.8593,,,,,Gap
+H4,attack,same_speech,1.9799,1.2611,-0.53668,4.4964,,,,,Gap

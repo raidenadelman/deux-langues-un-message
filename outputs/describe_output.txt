@@ -1,0 +1,53 @@
+BILINGUAL MPs (>= 1000 original-language words in EACH language per Parliament)
+  MP-Parliaments with any speech: 1390 | bilingual: 389 | distinct bilingual people: 196
+  by Parliament: {42: 127, 43: 78, 44: 109, 45: 75}
+  by party: {'Liberal': 276, 'Conservative': 71, 'NDP': 31, 'Green': 6, 'Independent': 4, "People's Party": 1}
+  by province: {'Quebec': 140, 'Ontario': 122, 'British Columbia': 39, 'Alberta': 23, 'New Brunswick': 20, 'Nova Scotia': 17, 'Manitoba': 14, 'Saskatchewan': 4, 'Newfoundland and Labrador': 3, 'Prince Edward Island': 3, 'Yukon': 3, 'Northwest Territories': 1}
+
+  20 most balanced (MP-Parliament):
+ parliament                speaker_name   party      province  words_en  words_fr  french_share
+         44                Anju Dhillon Liberal        Quebec     10843     10899         0.501
+         44                Marc Garneau Liberal        Quebec      3670      3698         0.502
+         43                Mona Fortier Liberal       Ontario     13654     13866         0.504
+         45         Giovanna Mingarelli Liberal       Ontario      4384      4295         0.495
+         45                Mélanie Joly Liberal        Quebec     14865     14493         0.494
+         45            Steven MacKinnon Liberal        Quebec     46937     45635         0.493
+         43          Patricia Lattanzio Liberal        Quebec      3523      3639         0.508
+         44           Steven Guilbeault Liberal        Quebec     33433     35048         0.512
+         45                 David Myles Liberal New Brunswick      3642      3460         0.487
+         45                 Anna Gainey Liberal        Quebec      4998      4682         0.484
+         45             Dominic LeBlanc Liberal New Brunswick      7757      8289         0.517
+         44        Marie-France Lalonde Liberal       Ontario     21604     23477         0.521
+         44              Peter Schiefke Liberal        Quebec     10057      9233         0.479
+         43        Marie-France Lalonde Liberal       Ontario     14820     16243         0.523
+         44             Dominic LeBlanc Liberal New Brunswick     28427     25864         0.476
+         44            Steven MacKinnon Liberal        Quebec     25564     28127         0.524
+         45             Rachel Bendayan Liberal        Quebec      5063      5635         0.527
+         43             Annie Koutrakis Liberal        Quebec      3794      4387         0.536
+         44 François-Philippe Champagne Liberal        Quebec     35302     30017         0.460
+         42                Anju Dhillon Liberal        Quebec     10831     12974         0.545
+
+LANGUAGE SUMMARY (French share of words, by Parliament x main party)
+parliament         42     43     44     45
+party                                     
+Bloc Québécois  1.000  1.000  1.000  1.000
+Conservative    0.152  0.143  0.105  0.093
+Green           0.030  0.036  0.050  0.063
+Liberal         0.190  0.189  0.155  0.254
+NDP             0.341  0.118  0.094  0.045
+
+ORDER OF BUSINESS (French share of words)
+floor_language                       total  share
+oob                                              
+ORAL QUESTIONS                     8893865  0.337
+BUSINESS OF SUPPLY                   33934  0.330
+PRIVATE MEMBERS' BUSINESS          6572546  0.275
+STATEMENTS BY MEMBERS              3127535  0.246
+GOVERNMENT ORDERS                 38283651  0.239
+SPEECH FROM THE THRONE             1297586  0.238
+(NONE)                              322832  0.210
+ROUTINE PROCEEDINGS                4494669  0.196
+EMERGENCY DEBATE                   1133418  0.178
+ORDERS OF THE DAY                  1924305  0.158
+ADJOURNMENT PROCEEDINGS            2669811  0.143
+CONCURRENCE IN COMMITTEE REPORTS     31332  0.076

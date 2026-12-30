@@ -1,0 +1,69 @@
+{
+  "A_markers": {
+    "marker_total": 121686,
+    "marker_repeats_current_language": 4410,
+    "marker_literal_text": 349,
+    "marker_literal_contradicts_tag": 10,
+    "mp_speeches": 313816,
+    "mp_speeches_with_language_carried_over": 234012
+  },
+  "B_files": {
+    "paragraphs_compared": 1298557,
+    "disagree": 196
+  },
+  "C_profiles": {
+    "mps_with_min_words": 618,
+    "french_share_over_99pct": 67,
+    "french_share_1_to_99pct": 228,
+    "french_share_under_1pct": 323,
+    "bloc_words": 6664872,
+    "bloc_words_flagged_english": 516
+  },
+  "C_boundary": {
+    "EN_dominant": {
+      "mps": 295,
+      "starts_after_same_language": 55143,
+      "off_language_after_same": 80,
+      "starts_after_other_language": 12903,
+      "off_language_after_other": 188
+    },
+    "FR_dominant": {
+      "mps": 64,
+      "starts_after_same_language": 7432,
+      "off_language_after_same": 6,
+      "starts_after_other_language": 11155,
+      "off_language_after_other": 16
+    }
+  },
+  "D_announcements": {
+    "announcements_with_a_following_paragraph": 97,
+    "announced_language_flagged": 89
+  },
+  "E_translation": [
+    {
+      "distance": "0 first paragraph after a marker",
+      "n": 6000,
+      "agreement": 0.7155
+    },
+    {
+      "distance": "1 later paragraph, same speech",
+      "n": 6000,
+      "agreement": 0.746
+    },
+    {
+      "distance": "2 carried over 1-2 speeches",
+      "n": 6000,
+      "agreement": 0.7578333333333334
+    },
+    {
+      "distance": "3 carried over 3-10 speeches",
+      "n": 6000,
+      "agreement": 0.7805
+    },
+    {
+      "distance": "4 carried over more than 10 speeches",
+      "n": 1126,
+      "agreement": 0.7841918294849023
+    }
+  ]
+}

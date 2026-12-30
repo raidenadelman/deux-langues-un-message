@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up test fixture, not real Hansard. French twin of mini-E.XML; paragraph 11 deliberately has no id. -->
+<Hansard xml:lang="FR">
+  <ExtractedInformation>
+    <ExtractedItem Name="MetaDateNumYear">2023</ExtractedItem>
+    <ExtractedItem Name="MetaDateNumMonth">05</ExtractedItem>
+    <ExtractedItem Name="MetaDateNumDay">12</ExtractedItem>
+  </ExtractedInformation>
+  <HansardBody>
+    <Intro><ParaText id="1">La séance est ouverte à 10 heures.</ParaText></Intro>
+    <OrderOfBusiness id="100" Rubric="Other">
+      <OrderOfBusinessTitle>Ordres émanant du gouvernement</OrderOfBusinessTitle>
+      <SubjectOfBusiness id="200">
+        <Timestamp Hr="10" Mn="00">(1000)</Timestamp>
+        <FloorLanguage language="FR">[Français]</FloorLanguage>
+        <SubjectOfBusinessTitle>Projet de loi test</SubjectOfBusinessTitle>
+        <SubjectOfBusinessContent>
+          <Intervention Type="Debate" id="300">
+            <PersonSpeaking><Affiliation DbId="9001" Type="4">L'hon. Ann Minister (ministre des Tests, Lib.)</Affiliation></PersonSpeaking>
+            <Content>
+              <ParaText id="10">Premier paragraphe, prononcé en français.</ParaText>
+              <ParaText>Deuxième paragraphe, toujours en français.</ParaText>
+              <FloorLanguage language="EN">[Traduction]</FloorLanguage>
+              <ParaText id="12">Troisième paragraphe, passé à l'anglais.</ParaText>
+              <ParaText id="13"><B>Des voix :</B> Oh, oh!</ParaText>
+              <ParaText id="14"><B>L'hon. Ann Minister :</B> Comme je le disais, de nouveau en anglais.</ParaText>
+              <ParaText id="15"><Quote><QuotePara>Un passage cité seulement.</QuotePara></Quote></ParaText>
+            </Content>
+          </Intervention>
+          <Intervention Type="Debate" id="301">
+            <PersonSpeaking><Affiliation DbId="9002" Type="2">M. Bob Member (Testville, PCC)</Affiliation></PersonSpeaking>
+            <Content>
+              <ParaText id="20">Aucun marqueur ici : la langue est reportée, l'anglais.</ParaText>
+              <ParaText id="21"><B>Le Président :</B> À l'ordre, s'il vous plaît.</ParaText>
+              <ParaText id="21">Même id que le paragraphe précédent.</ParaText>
+            </Content>
+          </Intervention>
+          <FloorLanguage language="FR">[Français]</FloorLanguage>
+          <Intervention Type="Debate" id="302">
+            <PersonSpeaking><Affiliation DbId="9003" Type="2">Mme Claire Député (Ville-Test, BQ)</Affiliation></PersonSpeaking>
+            <Content>
+              <ParaText id="30">Un discours en français avec une <Quote><QuotePara>courte citation</QuotePara></Quote> dedans.</ParaText>
+            </Content>
+          </Intervention>
+        </SubjectOfBusinessContent>
+      </SubjectOfBusiness>
+    </OrderOfBusiness>
+  </HansardBody>
+</Hansard>

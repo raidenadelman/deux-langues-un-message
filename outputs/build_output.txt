@@ -1,0 +1,42 @@
+Parsing and aligning...
+  parsed 100/1171
+  parsed 200/1171
+  parsed 300/1171
+  parsed 400/1171
+  parsed 500/1171
+  parsed 600/1171
+  parsed 700/1171
+  parsed 800/1171
+  parsed 900/1171
+  parsed 1000/1171
+  parsed 1100/1171
+Sitting status: {'ok': 1171}
+XML date != calendar date: 0 sittings
+
+VALIDATION
+  duplicate (sitting, paragraph_seq) rows: 0
+  duplicate (sitting, intervention_id, paragraph_id) rows: 194 (known: ParaText ids are not unique; key is paragraph_seq)
+  MP (non-chair) paragraphs with floor_language EN/FR: 99.9998% (Text: 1, unknown: 2)
+  paragraphs dated outside their Parliament's span (from member list): 0
+    P42: span 2015-10-19..2019-10-20; sittings dated 2015-12-03..2019-06-20
+    P43: span 2019-10-21..2021-09-19; sittings dated 2019-12-05..2021-06-23
+    P44: span 2021-09-20..2025-04-27; sittings dated 2021-11-22..2024-12-17
+    P45: span 2025-04-28..2100-01-01; sittings dated 2025-05-26..2026-11-26
+
+COUNTS
+  sittings parsed: 1171 of 1171
+  kept paragraphs: 1,298,557   excluded: 54,612
+  exclusions by reason: {'quote_only': 34487, 'collective_interjection': 17894, 'bracketed_note': 1442, 'follows_collective_interjection': 544, 'empty_text': 245}
+  non-paragraph items skipped: {'heading': 64056, 'division_list': 2727, 'procedural_text': 16751, 'paratext_outside_intervention': 31766}
+  alignment methods (paragraphs): {'positional': 1276288, 'positional_missing_ids': 16930, 'id_fallback': 5339}
+  sittings by alignment method: {'positional': 1153, 'positional_missing_ids': 14, 'id_fallback': 4}
+  language disagreements EN vs FR file: 196
+  language markers: {'marker_total': 121686, 'marker_repeats_current_language': 4410, 'marker_literal_text': 349, 'marker_literal_contradicts_tag': 10}
+  MP paragraphs by analysis status: {'in analysis population': 1210049, 'third language': 656, 'speaker not linked to an MP': 596, 'EN and FR files disagree on language': 190, 'floor_language Text/unknown': 3}
+  chair paragraphs: 87,063   MP paragraphs: 1,211,494
+  MP paragraphs linked to a PersonId: 99.9508%
+  distinct non-chair (label, date) speakers: 134,893; unmatched: 24
+  match methods: {'full_name': 134478, 'last_name_unique': 164, 'first_name_and_surname_tokens': 102, 'riding': 93, 'full_name_same_parliament': 32, 'no_member_sitting_with_this_name': 17, 'empty_label': 7}
+  party source (MP paragraphs): {'hansard_label': 968069, 'hansard_label_same_day': 238271, 'member_list': 4558, 'none': 596}
+  floor_language (MP paragraphs): {'EN': 887511, 'FR': 323980, 'unknown': 2, 'Text': 1}
+  paragraphs by Parliament: {42: 476555, 43: 191695, 44: 446709, 45: 183598}

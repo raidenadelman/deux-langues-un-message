@@ -1,0 +1,171 @@
+Development population: 231,737 paragraphs, 144 bilingual MPs
+
+WORD LISTS vs AI LABELS (not human ones)
+sample     text   measure spoken   n  yes_labels  found  correct  precision  p_low  p_high  recall  r_low  r_high
+  tune original    quebec    all 100           5      5        5       1.00   0.57    1.00    1.00   0.57    1.00
+  tune original    quebec     EN  50           2      2        2       1.00   0.34    1.00    1.00   0.34    1.00
+  tune original    quebec     FR  50           3      3        3       1.00   0.44    1.00    1.00   0.44    1.00
+  tune original canadians    all 100          18     18       18       1.00   0.82    1.00    1.00   0.82    1.00
+  tune original canadians     EN  50          12     12       12       1.00   0.76    1.00    1.00   0.76    1.00
+  tune original canadians     FR  50           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  tune original provinces    all 100          11     11       11       1.00   0.74    1.00    1.00   0.74    1.00
+  tune original provinces     EN  50           7      7        7       1.00   0.65    1.00    1.00   0.65    1.00
+  tune original provinces     FR  50           4      4        4       1.00   0.51    1.00    1.00   0.51    1.00
+  tune original    attack    all 100          21     22       16       0.73   0.52    0.87    0.76   0.55    0.89
+  tune original    attack     EN  50          12     15       10       0.67   0.42    0.85    0.83   0.55    0.95
+  tune original    attack     FR  50           9      7        6       0.86   0.49    0.97    0.67   0.35    0.88
+  tune original   dollars    all 100           7      7        7       1.00   0.65    1.00    1.00   0.65    1.00
+  tune original   dollars     EN  50           4      4        4       1.00   0.51    1.00    1.00   0.51    1.00
+  tune original   dollars     FR  50           3      3        3       1.00   0.44    1.00    1.00   0.44    1.00
+  tune original  spending    all 100          12     11       10       0.91   0.62    0.98    0.83   0.55    0.95
+  tune original  spending     EN  50           7      6        6       1.00   0.61    1.00    0.86   0.49    0.97
+  tune original  spending     FR  50           5      5        4       0.80   0.38    0.96    0.80   0.38    0.96
+  tune original  negative    all 100          28     26       17       0.65   0.46    0.81    0.61   0.42    0.76
+  tune original  negative     EN  50          18     15       12       0.80   0.55    0.93    0.67   0.44    0.84
+  tune original  negative     FR  50          10     11        5       0.45   0.21    0.72    0.50   0.24    0.76
+  tune original    number    all 100          15     15       15       1.00   0.80    1.00    1.00   0.80    1.00
+  tune original    number     EN  50           8      8        8       1.00   0.68    1.00    1.00   0.68    1.00
+  tune original    number     FR  50           7      7        7       1.00   0.65    1.00    1.00   0.65    1.00
+  tune       en    quebec    all 100           5      5        5       1.00   0.57    1.00    1.00   0.57    1.00
+  tune       en    quebec     EN  50           2      2        2       1.00   0.34    1.00    1.00   0.34    1.00
+  tune       en    quebec     FR  50           3      3        3       1.00   0.44    1.00    1.00   0.44    1.00
+  tune       en canadians    all 100          18     18       18       1.00   0.82    1.00    1.00   0.82    1.00
+  tune       en canadians     EN  50          12     12       12       1.00   0.76    1.00    1.00   0.76    1.00
+  tune       en canadians     FR  50           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  tune       en provinces    all 100          11     11       11       1.00   0.74    1.00    1.00   0.74    1.00
+  tune       en provinces     EN  50           7      7        7       1.00   0.65    1.00    1.00   0.65    1.00
+  tune       en provinces     FR  50           4      4        4       1.00   0.51    1.00    1.00   0.51    1.00
+  tune       en    attack    all 100          21     20       15       0.75   0.53    0.89    0.71   0.50    0.86
+  tune       en    attack     EN  50          12     15       10       0.67   0.42    0.85    0.83   0.55    0.95
+  tune       en    attack     FR  50           9      5        5       1.00   0.57    1.00    0.56   0.27    0.81
+  tune       en   dollars    all 100           7      7        7       1.00   0.65    1.00    1.00   0.65    1.00
+  tune       en   dollars     EN  50           4      4        4       1.00   0.51    1.00    1.00   0.51    1.00
+  tune       en   dollars     FR  50           3      3        3       1.00   0.44    1.00    1.00   0.44    1.00
+  tune       en  spending    all 100          12     12       10       0.83   0.55    0.95    0.83   0.55    0.95
+  tune       en  spending     EN  50           7      6        6       1.00   0.61    1.00    0.86   0.49    0.97
+  tune       en  spending     FR  50           5      6        4       0.67   0.30    0.90    0.80   0.38    0.96
+  tune       en  negative    all 100          28     24       15       0.62   0.43    0.79    0.54   0.36    0.70
+  tune       en  negative     EN  50          18     15       12       0.80   0.55    0.93    0.67   0.44    0.84
+  tune       en  negative     FR  50          10      9        3       0.33   0.12    0.65    0.30   0.11    0.60
+  tune       en    number    all 100          15     15       15       1.00   0.80    1.00    1.00   0.80    1.00
+  tune       en    number     EN  50           8      8        8       1.00   0.68    1.00    1.00   0.68    1.00
+  tune       en    number     FR  50           7      7        7       1.00   0.65    1.00    1.00   0.65    1.00
+  tune       fr    quebec    all 100           5      5        5       1.00   0.57    1.00    1.00   0.57    1.00
+  tune       fr    quebec     EN  50           2      2        2       1.00   0.34    1.00    1.00   0.34    1.00
+  tune       fr    quebec     FR  50           3      3        3       1.00   0.44    1.00    1.00   0.44    1.00
+  tune       fr canadians    all 100          18     18       18       1.00   0.82    1.00    1.00   0.82    1.00
+  tune       fr canadians     EN  50          12     12       12       1.00   0.76    1.00    1.00   0.76    1.00
+  tune       fr canadians     FR  50           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  tune       fr provinces    all 100          11     11       11       1.00   0.74    1.00    1.00   0.74    1.00
+  tune       fr provinces     EN  50           7      7        7       1.00   0.65    1.00    1.00   0.65    1.00
+  tune       fr provinces     FR  50           4      4        4       1.00   0.51    1.00    1.00   0.51    1.00
+  tune       fr    attack    all 100          21     25       17       0.68   0.48    0.83    0.81   0.60    0.92
+  tune       fr    attack     EN  50          12     18       11       0.61   0.39    0.80    0.92   0.65    0.99
+  tune       fr    attack     FR  50           9      7        6       0.86   0.49    0.97    0.67   0.35    0.88
+  tune       fr   dollars    all 100           7      7        7       1.00   0.65    1.00    1.00   0.65    1.00
+  tune       fr   dollars     EN  50           4      4        4       1.00   0.51    1.00    1.00   0.51    1.00
+  tune       fr   dollars     FR  50           3      3        3       1.00   0.44    1.00    1.00   0.44    1.00
+  tune       fr  spending    all 100          12     10        9       0.90   0.60    0.98    0.75   0.47    0.91
+  tune       fr  spending     EN  50           7      5        5       1.00   0.57    1.00    0.71   0.36    0.92
+  tune       fr  spending     FR  50           5      5        4       0.80   0.38    0.96    0.80   0.38    0.96
+  tune       fr  negative    all 100          28     24       14       0.58   0.39    0.76    0.50   0.33    0.67
+  tune       fr  negative     EN  50          18     13        9       0.69   0.42    0.87    0.50   0.29    0.71
+  tune       fr  negative     FR  50          10     11        5       0.45   0.21    0.72    0.50   0.24    0.76
+  tune       fr    number    all 100          15     15       15       1.00   0.80    1.00    1.00   0.80    1.00
+  tune       fr    number     EN  50           8      8        8       1.00   0.68    1.00    1.00   0.68    1.00
+  tune       fr    number     FR  50           7      7        7       1.00   0.65    1.00    1.00   0.65    1.00
+  test original    quebec    all 240           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  test original    quebec     EN 120           0      0        0        NaN    NaN     NaN     NaN    NaN     NaN
+  test original    quebec     FR 120           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  test original canadians    all 240          43     44       43       0.98   0.88    1.00    1.00   0.92    1.00
+  test original canadians     EN 120          26     26       26       1.00   0.87    1.00    1.00   0.87    1.00
+  test original canadians     FR 120          17     18       17       0.94   0.74    0.99    1.00   0.82    1.00
+  test original provinces    all 240          15     12       12       1.00   0.76    1.00    0.80   0.55    0.93
+  test original provinces     EN 120           4      4        4       1.00   0.51    1.00    1.00   0.51    1.00
+  test original provinces     FR 120          11      8        8       1.00   0.68    1.00    0.73   0.43    0.90
+  test original    attack    all 240          71     62       51       0.82   0.71    0.90    0.72   0.60    0.81
+  test original    attack     EN 120          36     30       26       0.87   0.70    0.95    0.72   0.56    0.84
+  test original    attack     FR 120          35     32       25       0.78   0.61    0.89    0.71   0.55    0.84
+  test original   dollars    all 240          11     11       11       1.00   0.74    1.00    1.00   0.74    1.00
+  test original   dollars     EN 120           5      5        5       1.00   0.57    1.00    1.00   0.57    1.00
+  test original   dollars     FR 120           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  test original  spending    all 240          22     32       17       0.53   0.36    0.69    0.77   0.57    0.90
+  test original  spending     EN 120          10     17        9       0.53   0.31    0.74    0.90   0.60    0.98
+  test original  spending     FR 120          12     15        8       0.53   0.30    0.75    0.67   0.39    0.86
+  test original  negative    all 240          90     90       54       0.60   0.50    0.70    0.60   0.50    0.70
+  test original  negative     EN 120          46     37       22       0.59   0.43    0.74    0.48   0.34    0.62
+  test original  negative     FR 120          44     53       32       0.60   0.47    0.72    0.73   0.58    0.84
+  test original    number    all 240          41     48       41       0.85   0.73    0.93    1.00   0.91    1.00
+  test original    number     EN 120          22     27       22       0.81   0.63    0.92    1.00   0.85    1.00
+  test original    number     FR 120          19     21       19       0.90   0.71    0.97    1.00   0.83    1.00
+  test       en    quebec    all 240           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  test       en    quebec     EN 120           0      0        0        NaN    NaN     NaN     NaN    NaN     NaN
+  test       en    quebec     FR 120           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  test       en canadians    all 240          43     47       43       0.91   0.80    0.97    1.00   0.92    1.00
+  test       en canadians     EN 120          26     26       26       1.00   0.87    1.00    1.00   0.87    1.00
+  test       en canadians     FR 120          17     21       17       0.81   0.60    0.92    1.00   0.82    1.00
+  test       en provinces    all 240          15     11       11       1.00   0.74    1.00    0.73   0.48    0.89
+  test       en provinces     EN 120           4      4        4       1.00   0.51    1.00    1.00   0.51    1.00
+  test       en provinces     FR 120          11      7        7       1.00   0.65    1.00    0.64   0.35    0.85
+  test       en    attack    all 240          71     66       53       0.80   0.69    0.88    0.75   0.63    0.83
+  test       en    attack     EN 120          36     30       26       0.87   0.70    0.95    0.72   0.56    0.84
+  test       en    attack     FR 120          35     36       27       0.75   0.59    0.86    0.77   0.61    0.88
+  test       en   dollars    all 240          11     11       11       1.00   0.74    1.00    1.00   0.74    1.00
+  test       en   dollars     EN 120           5      5        5       1.00   0.57    1.00    1.00   0.57    1.00
+  test       en   dollars     FR 120           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  test       en  spending    all 240          22     34       17       0.50   0.34    0.66    0.77   0.57    0.90
+  test       en  spending     EN 120          10     17        9       0.53   0.31    0.74    0.90   0.60    0.98
+  test       en  spending     FR 120          12     17        8       0.47   0.26    0.69    0.67   0.39    0.86
+  test       en  negative    all 240          90     89       53       0.60   0.49    0.69    0.59   0.49    0.68
+  test       en  negative     EN 120          46     37       22       0.59   0.43    0.74    0.48   0.34    0.62
+  test       en  negative     FR 120          44     52       31       0.60   0.46    0.72    0.70   0.56    0.82
+  test       en    number    all 240          41     49       40       0.82   0.69    0.90    0.98   0.87    1.00
+  test       en    number     EN 120          22     27       22       0.81   0.63    0.92    1.00   0.85    1.00
+  test       en    number     FR 120          19     22       18       0.82   0.61    0.93    0.95   0.75    0.99
+  test       fr    quebec    all 240           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  test       fr    quebec     EN 120           0      0        0        NaN    NaN     NaN     NaN    NaN     NaN
+  test       fr    quebec     FR 120           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  test       fr canadians    all 240          43     47       43       0.91   0.80    0.97    1.00   0.92    1.00
+  test       fr canadians     EN 120          26     29       26       0.90   0.74    0.96    1.00   0.87    1.00
+  test       fr canadians     FR 120          17     18       17       0.94   0.74    0.99    1.00   0.82    1.00
+  test       fr provinces    all 240          15     13       12       0.92   0.67    0.99    0.80   0.55    0.93
+  test       fr provinces     EN 120           4      5        4       0.80   0.38    0.96    1.00   0.51    1.00
+  test       fr provinces     FR 120          11      8        8       1.00   0.68    1.00    0.73   0.43    0.90
+  test       fr    attack    all 240          71     64       51       0.80   0.68    0.88    0.72   0.60    0.81
+  test       fr    attack     EN 120          36     32       26       0.81   0.65    0.91    0.72   0.56    0.84
+  test       fr    attack     FR 120          35     32       25       0.78   0.61    0.89    0.71   0.55    0.84
+  test       fr   dollars    all 240          11     11       11       1.00   0.74    1.00    1.00   0.74    1.00
+  test       fr   dollars     EN 120           5      5        5       1.00   0.57    1.00    1.00   0.57    1.00
+  test       fr   dollars     FR 120           6      6        6       1.00   0.61    1.00    1.00   0.61    1.00
+  test       fr  spending    all 240          22     34       18       0.53   0.37    0.69    0.82   0.61    0.93
+  test       fr  spending     EN 120          10     19       10       0.53   0.32    0.73    1.00   0.72    1.00
+  test       fr  spending     FR 120          12     15        8       0.53   0.30    0.75    0.67   0.39    0.86
+  test       fr  negative    all 240          90     88       51       0.58   0.48    0.68    0.57   0.46    0.66
+  test       fr  negative     EN 120          46     35       19       0.54   0.38    0.70    0.41   0.28    0.56
+  test       fr  negative     FR 120          44     53       32       0.60   0.47    0.72    0.73   0.58    0.84
+  test       fr    number    all 240          41     45       40       0.89   0.77    0.95    0.98   0.87    1.00
+  test       fr    number     EN 120          22     24       21       0.88   0.69    0.96    0.95   0.78    0.99
+  test       fr    number     FR 120          19     21       19       0.90   0.71    0.97    1.00   0.83    1.00
+
+ENGLISH LIST vs FRENCH LIST ON THE SAME PARAGRAPHS
+  measure     n  share_yes_en_list  share_yes_fr_list  same_answer  kappa
+   quebec 20000              0.027              0.027        0.998  0.967
+canadians 20000              0.182              0.185        0.980  0.934
+provinces 20000              0.046              0.046        0.994  0.931
+   attack 20000              0.222              0.229        0.950  0.857
+  dollars 20000              0.070              0.070        0.996  0.970
+ spending 20000              0.132              0.151        0.958  0.826
+ negative 20000              0.295              0.279        0.859  0.656
+   number 20000              0.220              0.224        0.970  0.913
+
+Human vs AI labels on 50 paragraphs:
+  attack     same answer 100% (95% interval 93% to 100%), kappa 1.00 (human yes 14, AI yes 14)
+
+ATTACK WORD LIST vs THE HUMAN LABELS
+text spoken  n  yes_labels  found  correct  precision  p_low  p_high  recall  r_low  r_high
+  en    all 50          14     10        9       0.90   0.60    0.98    0.64   0.39    0.84
+  en     EN 25           7      5        4       0.80   0.38    0.96    0.57   0.25    0.84
+  en     FR 25           7      5        5       1.00   0.57    1.00    0.71   0.36    0.92
+  fr    all 50          14      9        8       0.89   0.56    0.98    0.57   0.33    0.79
+  fr     EN 25           7      4        3       0.75   0.30    0.95    0.43   0.16    0.75
+  fr     FR 25           7      5        5       1.00   0.57    1.00    0.71   0.36    0.92
