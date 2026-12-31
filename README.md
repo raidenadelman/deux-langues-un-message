@@ -10,7 +10,6 @@ These are associations, not proof of cause.
 The pattern isn't limited to MPs from Quebec: MPs from elsewhere show it too (exploratory, run after the main results).
 
 I fixed four hypotheses, the word lists, the model and the decision rules in advance (26 December 2026), then tested them once on held-out data: two supported, one inconclusive, one wrong. **Read the [write-up](WRITEUP.md).**
-The pre-registration and the dated working history are in a private repository. Commit IDs in `outputs/` refer to it.
 
 ## Rebuild the data
 `data/processed/paragraphs.parquet` (about 740 MB) and the raw XML (about 1.4 GB) are too big for GitHub. To recreate them:
